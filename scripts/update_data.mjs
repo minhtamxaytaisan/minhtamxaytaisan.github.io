@@ -1,4 +1,4 @@
-// Lấy số liệu kinh doanh 5 quý gần nhất bằng thư viện vnstock-js (npm),
+// Giá theo ngày: DNSE (dự phòng VietCap). Số liệu kinh doanh 5 quý gần nhất: vnstock-js (npm),
 // lưu vào data/fin.json cho trang web đọc. Chạy tự động bằng GitHub Actions.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -275,6 +275,20 @@ const WORKERS = 3, CALL_GAP = 350, TIME_BUDGET_MS = 4.5 * 3600e3, ROTATE_DAYS = 
 const T0 = Date.now();
 const clip = (o) => { try { const s = JSON.stringify(o, null, 1); return s.length > 4000 ? s.slice(0, 4000) + '…' : JSON.parse(s); } catch { return String(o).slice(0, 2000); } };
 
+// Giá cổ phiếu theo ngày từ DNSE (nguồn chính). Giá DNSE tính theo nghìn đồng -> đổi ra đồng.
+export async function dnseBars(sym, fromSec) {
+  const to = Math.floor(Date.now() / 1000) + 86400;
+  const url = `https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?from=${fromSec}&to=${to}&symbol=${encodeURIComponent(sym)}&resolution=1D`;
+  const r = await fetch(url, { headers: { accept: 'application/json' } });
+  if (!r.ok) throw new Error('DNSE HTTP ' + r.status);
+  const j = await r.json();
+  if (!Array.isArray(j?.t) || !j.t.length || !Array.isArray(j.c)) throw new Error('DNSE không có dữ liệu');
+  const k = Math.max(...j.c.slice(-20).map(Number)) < 1000 ? 1000 : 1;
+  const n = (x) => (x == null || Number.isNaN(Number(x)) ? null : Math.round(Number(x) * k * 100) / 100);
+  return j.t.map((t, i) => [new Date((t + 7 * 3600) * 1000).toISOString().slice(0, 10), n(j.o?.[i]) ?? n(j.c[i]), n(j.h?.[i]) ?? n(j.c[i]), n(j.l?.[i]) ?? n(j.c[i]), n(j.c[i]), Number(j.v?.[i]) || 0])
+    .filter((b) => b[4] != null).sort((a, b) => (a[0] < b[0] ? -1 : 1));
+}
+
 async function retry(fn, tries = 3) {
   let err;
   for (let i = 0; i < tries; i++) {
@@ -390,10 +404,20 @@ async function main() {
       const rec = { ...old, s: t, n: symbols[t]?.n || old.n, ex: symbols[t]?.ex || old.ex, ind: symbols[t]?.ind || old.ind, g: GROUP[t] || old.g || 'other' };
       const st = vn.stock(t);
       try {
+        // Ưu tiên DNSE; lần đầu chuyển nguồn thì lấy lại toàn bộ lịch sử để không trộn hai nguồn giá
         const fresh = old.bars?.length > 50 && (Date.now() - new Date(old.bars.at(-1)[0]).getTime()) < 25 * 86400e3;
-        let raw; try { raw = await retry(() => st.history(fresh ? '1mo' : 'max')); } catch { raw = await retry(() => st.history('5y')); }
-        if (k < 2) debug[t + '_hist'] = clip(Array.isArray(raw) ? raw.slice(-2) : raw);
-        let bars = toBars(raw); if (fresh) bars = mergeBars(old.bars, bars);
+        let bars = [];
+        try {
+          const same = fresh && old.src === 'dnse';
+          const nb = await retry(() => dnseBars(t, same ? Math.floor(Date.now() / 1000) - 40 * 86400 : Math.floor(Date.parse('2010-01-01') / 1000)));
+          bars = same ? mergeBars(old.bars, nb) : nb; rec.src = 'dnse';
+        } catch (e) {
+          errors[t + '_dnse'] = String(e.message || e).slice(0, 120);
+          const fb = fresh && old.src !== 'dnse';
+          let raw; try { raw = await retry(() => st.history(fb ? '1mo' : 'max')); } catch { raw = await retry(() => st.history('5y')); }
+          if (k < 2) debug[t + '_hist'] = clip(Array.isArray(raw) ? raw.slice(-2) : raw);
+          bars = toBars(raw); if (fb) bars = mergeBars(old.bars, bars); rec.src = 'vietcap';
+        }
         if (bars.length) { rec.bars = compactBars(bars); pxCount++; }
       } catch (e) { errors[t] = 'giá: ' + String(e.message || e).slice(0, 150); }
       // BCTC: mã cốt lõi mỗi ngày, các mã khác xoay vòng 7 ngày (hoặc tất cả khi --mode=full)
