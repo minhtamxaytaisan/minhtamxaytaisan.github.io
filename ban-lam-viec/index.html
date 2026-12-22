@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bàn làm việc đầu tư</title>
+<meta name="claude:search" content="Trang tổng hợp vĩ mô và tóm tắt báo cáo định giá cổ phiếu Việt Nam, chia theo 11 ngành GICS. Người xem bấm mở rộng hoặc thu gọn từng mục, lọc theo ngành và tìm theo mã cổ phiếu. Giao diện nền xanh rêu đậm, điểm nhấn xanh bạc hà và đỏ, chữ Be Vietnam Pro. Giống một bản tin thị trường kiêm sổ tay phân tích ngành.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#06231A;--ink:#F2FAF6;--mute:#A9C6B9;--line:rgba(255,255,255,.12);--g:#7FE0B5;--mist:#0E3326;--card:#0A2C21;--up:#7FE0B5;--dn:#FF6B5E;--brand:#006A44;--deep:#00422A;--red:#D62D20}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-weight:800;line-height:1.1;margin:0}
+a{color:var(--up)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:22px 0 14px}
+.top h1{font-size:clamp(30px,5vw,46px)}
+.top p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.top .brand{margin:0 0 6px;color:var(--g);font-weight:700;font-size:14px}
+.hero{background:linear-gradient(135deg,var(--brand),var(--deep));color:var(--ink);padding:22px 0 24px;border-block:1px solid rgba(127,224,181,.25)}
+.hero h2{font-size:clamp(22px,3.4vw,32px);max-width:900px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:18px}
+.kpi{background:rgba(6,35,26,.72);border:1px solid rgba(127,224,181,.22);border-radius:12px;padding:12px 14px;color:var(--ink)}
+.kpi b{display:block;font-family:"Be Vietnam Pro",sans-serif;font-weight:800;font-size:26px;line-height:1.1}
+.kpi span{font-size:13px;color:var(--mute)}
+.kpi i{font-style:normal;font-size:13px;font-weight:600}
+.kpi .d{color:#FF8A80}.kpi .u{color:#7FE0B5}
+</style>
+<header class="wrap top">
+  <p class="brand"><a href="../" style="color:inherit;text-decoration:none">← Minh Tâm - Xây Tài Sản</a></p>
+  <h1>Bàn làm việc đầu tư</h1>
+  <p>Vĩ mô • Lãi suất • Fed • Dầu • Vàng • Định giá cổ phiếu theo 11 ngành GICS. <span id="upd">Số liệu cập nhật đến sáng 12/12/2026</span>, có ghi nguồn từng dòng.</p>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h2 id="htitle">Fed tăng lãi suất lần thứ hai trong năm, dầu rơi hơn 6% — VN-Index lùi về 1.660 điểm, khối ngoại tiếp tục bán ròng</h2>
+    <div class="kpis" id="kpis">
+      <div class="kpi"><span>Lãi suất Fed</span><b>4,00–4,25%</b><i class="d">+0,25 điểm % (9/12)</i></div>
+      <div class="kpi"><span>VN-Index (11/12)</span><b>1.660,10</b><i class="d">−11,93 điểm (−0,71%)</i></div>
+      <div class="kpi"><span>Dầu Brent (11/12)</span><b>84,77 $</b><i class="d">−6% trong phiên</i></div>
+      <div class="kpi"><span>Vàng thế giới</span><b>3.731 $/oz</b><i class="u">phục hồi sáng 12/12</i></div>
+      <div class="kpi"><span>Vàng miếng SJC (bán)</span><b>136,0 tr</b><i class="u">+0,7 tr/lượng (11h23)</i></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:10px}
+.tab{border:0;background:transparent;color:var(--mute);font-weight:600;padding:10px 14px;border-radius:999px;min-height:44px}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.sp{flex:1}
+.ctl{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px;border-radius:999px;min-height:44px;font-size:14px}
+</style>
+<nav class="bar">
+  <div class="wrap" role="tablist">
+    <button class="tab" role="tab" id="t-vi-mo" data-v="vi-mo">Vĩ mô</button>
+    <button class="tab" role="tab" id="t-nganh" data-v="nganh">Ngành &amp; cổ phiếu</button>
+    <button class="tab" role="tab" id="t-noi-bo" data-v="noi-bo">Giao dịch nội bộ</button>
+    <span class="sp"></span>
+    <button class="ctl" id="openAll">Mở rộng tất cả</button>
+    <button class="ctl" id="closeAll">Thu gọn tất cả</button>
+  </div>
+</nav>
+
+<style>
+main{padding:18px 0 40px}
+details.p{border:1px solid var(--line);border-radius:14px;background:var(--card);margin:0 0 12px}
+details.p>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;gap:12px;align-items:center;min-height:56px}
+details.p>summary::-webkit-details-marker{display:none}
+details.p>summary::after{content:"+";margin-inline-start:auto;font:700 22px "Be Vietnam Pro",sans-serif;color:var(--g)}
+details.p[open]>summary::after{content:"−"}
+summary h3{font-size:19px}
+summary small{color:var(--mute);font-size:13px;display:block;margin-top:2px}
+.body{padding:0 16px 16px}
+.rows{display:grid;gap:0}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:4px 16px;padding:11px 0;border-top:1px solid var(--line)}
+.row .k{font-weight:600}
+.row .v{font-family:"Be Vietnam Pro",sans-serif;font-weight:700;font-size:18px;text-align:end}
+.row .n{grid-column:1/-1;color:var(--mute);font-size:14px}
+.row .n a{font-size:13px}
+.note{background:var(--mist);border-radius:10px;padding:12px 14px;margin-top:12px;font-size:15px}
+.note b{display:block;margin-bottom:4px}
+.note ul{margin:0;padding-inline-start:18px}
+.tag{font-size:12px;color:var(--mute);margin-top:8px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}.row .v{text-align:start}}
+</style>
+<main class="wrap">
+  <section id="vi-mo" hidden></section>
+  <section id="nganh" hidden>
+    <style>
+    .tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+    .tools input{flex:1 1 220px;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);min-height:44px}
+    .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+    .chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 12px;font-size:14px;min-height:40px}
+    .chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#00422A;font-weight:600}
+    .cnt{background:var(--mist);color:var(--ink);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:600}
+    .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+    .box h4{margin:12px 0 6px;font-size:15px}
+    .box ul{margin:0;padding-inline-start:18px}
+    .empty{border:1.5px dashed var(--line);border-radius:12px;padding:14px;color:var(--mute);font-size:14px;margin-top:12px}
+    details.s{border:1px solid var(--line);border-radius:12px;margin-top:10px;background:var(--bg)}
+    details.s>summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+    details.s>summary::-webkit-details-marker{display:none}
+    .tk{font:700 20px "Be Vietnam Pro",sans-serif}
+    .rec{font-weight:600;font-size:13px;border-radius:6px;padding:2px 8px;background:var(--mist)}
+    .meta{color:var(--mute);font-size:13px}
+    .old{color:var(--dn);font-weight:600;font-size:12px}
+    .tools select{font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);min-height:44px}
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:4px 0 12px}
+    .stats div{background:var(--mist);border-radius:10px;padding:10px 12px}
+    .stats b{display:block;font:700 22px "Be Vietnam Pro",sans-serif}
+    .stats span{font-size:13px;color:var(--mute)}
+    .top3{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+    .top3 span{border:1px solid var(--g);border-radius:999px;padding:4px 10px;font-size:14px}
+    .pos{color:var(--up);font-weight:600}.neg{color:var(--dn);font-weight:600}
+    .rep{border-top:1px solid var(--line);padding:10px 0}
+    .rep h5{margin:0 0 6px;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 12px}
+    .rep ul{margin:0;padding-inline-start:18px;font-size:15px}
+    .rep li{margin-bottom:4px}
+    .more{margin-top:10px}
+    .ass{border-inline-start:4px solid var(--g);background:var(--mist);border-radius:10px;padding:12px 14px;margin:0 0 12px}
+    .ass h4{margin:0 0 6px;font-size:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+    .st{font-size:13px;border-radius:999px;padding:2px 10px;color:#fff}.st.up{background:#006A44}.st.mid{background:#4b6b5e}.st.down{background:#D62D20}
+    .ass p{margin:0 0 8px}.ass ul{margin:0 0 8px;padding-inline-start:18px}.ass b.l{display:block;font-size:14px;margin-top:6px}
+    #ov .ass{border-color:var(--ink)}
+    h4.sub{margin:16px 0 4px;font-size:16px}
+    #sum{color:var(--mute);font-size:14px;margin:0 0 12px}
+    </style>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Tìm mã (VD: HPG) hoặc từ khóa (VD: margin)…" aria-label="Tìm mã cổ phiếu hoặc từ khóa">
+      <select id="sort" aria-label="Sắp xếp"><option value="up">Upside cao nhất</option><option value="d">Báo cáo mới nhất</option><option value="n">Nhiều báo cáo nhất</option><option value="tk">Theo mã A–Z</option></select>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div id="ov"></div>
+    <p id="sum">Đang tải dữ liệu báo cáo…</p>
+    <div id="sectors"></div>
+  </section>
+
+  <section id="noi-bo" hidden>
+    <style>
+    table{width:100%;border-collapse:collapse;font-size:14px}
+    th,td{text-align:start;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+    th{font-weight:600;color:var(--mute)}
+    td.r{text-align:end;white-space:nowrap}
+    @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+    </style>
+    <div class="tools"><input id="qi" type="search" placeholder="Lọc theo mã hoặc tên người giao dịch…" aria-label="Lọc giao dịch nội bộ"></div>
+    <p class="meta">Đăng ký mua/bán của người nội bộ, người có liên quan và cổ phiếu quỹ (theo file của bạn chỉ cập nhật giao dịch từ 500.000 cp). Đơn vị: cổ phiếu.</p>
+    <table class="stack"><thead><tr><th>Mã</th><th>Người đăng ký</th><th>Mua</th><th>Bán</th><th>Thời gian</th><th>Đã thực hiện</th><th>Ghi chú</th></tr></thead><tbody id="insb"></tbody></table>
+  </section>
+
+  <style>
+  .src{margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:var(--mute)}
+  .src h3{font-size:17px;color:var(--ink);margin-bottom:8px}
+  .src ol{padding-inline-start:20px;margin:0}
+  </style>
+  <section class="src">
+    <h3>Ghi chú</h3>
+    <p>Các con số lấy từ báo chí, cơ quan thống kê và ngân hàng, ghi rõ nguồn ở từng dòng. Phần "Gợi ý diễn giải" là nhận định để tham khảo khi trao đổi với khách, không phải số liệu, cũng không phải khuyến nghị đầu tư. Dữ liệu định giá, báo cáo ngành, báo cáo vĩ mô và giao dịch nội bộ lấy từ 6 file "Tóm tắt Khuyến nghị báo cáo các CTCK" (tháng 7–12/2026) của bạn, giữ nguyên số liệu và nội dung, ghi rõ CTCK và ngày phát hành. Phân ngành GICS do tôi gán cho từng mã. Upside là mức tính tại ngày báo cáo, không phải theo giá hôm nay.</p>
+  </section>
+</main>
+
+<script>
+{
+const MACRO=[
+ {id:"m-tt",t:"Thị trường chứng khoán Việt Nam",s:"Phiên 11/12 và tuần 7–11/12/2026",open:true,rows:[
+  ["VN-Index đóng cửa 11/12","1.660,10","Giảm 11,93 điểm (−0,71%). Ngân hàng, chứng khoán, dầu khí, vật liệu bị bán mạnh; nhóm năng lượng giảm 3,12%.","https://dientuungdung.vn/chung-khoan-1112-vn-index-giam-gan-12-diem-dau-khi-dan-dau-da-giam-20248.html","Điện tử & Ứng dụng"],
+  ["Cả tuần 7–11/12","+0,03%","Gần như đi ngang so với tuần trước (1.659,55), có lúc lùi về gần 1.630 điểm.","https://danviet.vn/chung-khoan-tuan-qua-vn-index-di-ngang-khoi-ngoai-ban-rong-hon-2000-ti-dong-d1481996.html","Dân Việt"],
+  ["Khối ngoại phiên 11/12 (HOSE)","−~745 tỷ","HDB bị bán ròng gần 521 tỷ, sau đó là PNJ và STB. Chiều mua dẫn đầu là FPT (109 tỷ).","https://www.sggp.org.vn/vn-index-giam-gan-12-diem-co-phieu-pnj-van-tang-tran-post886323.html","SGGP"],
+  ["Khối ngoại cả tuần (HOSE+HNX)","−~2.200 tỷ","Bán ròng tập trung ở cổ phiếu ngân hàng và bất động sản (thống kê của Vietstock).","https://danviet.vn/chung-khoan-tuan-qua-vn-index-di-ngang-khoi-ngoai-ban-rong-hon-2000-ti-dong-d1481996.html","Dân Việt"]],
+  note:{h:"Gợi ý diễn giải",li:["Fed tăng lãi suất, USD mạnh lên là bối cảnh của việc khối ngoại bán ròng liên tục.","Dầu giảm mạnh tác động trực tiếp lên nhóm dầu khí (đã giảm 3,12% trong phiên 11/12)."]}},
+ {id:"m-vn",t:"Kinh tế Việt Nam",s:"GDP, lạm phát, tín dụng, FDI",rows:[
+  ["GDP quý III/2026","+9,95%","Cao hơn quý I (8,15%) và quý II (8,81%). GDP 9 tháng tăng 9,01%.","https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/","Cục Thống kê"],
+  ["Dự báo GDP 2026","7,5–9,5%","Standard Chartered 9,5%; UOB 9,2%; IMF 8,2%; ADB 7,8%; AMRO 7,5%.","https://vneconomy.vn/uob-nang-du-bao-tang-truong-gdp-viet-nam-nam-2026-len-92.htm","VnEconomy, Cục Thống kê"],
+  ["CPI bình quân 11 tháng","+4,44%","Mục tiêu khoảng 4,5%. Lạm phát cơ bản +4,19%. Riêng tháng 11, CPI giảm 1,41% so với tháng trước do xăng dầu giảm; so với cùng kỳ tăng 3,14%.","https://vietstock.vn/2026/12/cpi-thang-112026-giam-141-lam-phat-co-ban-giam-011-so-voi-thang-truoc-761-1520198.htm","Vietstock / Cục Thống kê"],
+  ["Tăng trưởng tín dụng đến cuối tháng 11","+14,4%","Dư nợ khoảng 21,2 triệu tỷ đồng; mục tiêu cả năm 15%.","https://vtv.vn/tin-dung-tien-sat-muc-tieu-tang-truong-15-100261207165931044.htm","VTV / NHNN"],
+  ["FDI giải ngân 11 tháng","26,8 tỷ USD","Cao nhất 5 năm. Vốn FDI đăng ký 58,11 tỷ USD, tăng 72,5%.","https://thoibaotaichinhvietnam.vn/gia-xang-dau-giam-keo-cpi-thang-11-giam-1-41-207903.html","Thời báo Tài chính"],
+  ["Cán cân thương mại 11 tháng","Nhập siêu 7,81 tỷ USD","Mức nhập siêu đã thu hẹp lại.","https://thanhnien.vn/lam-phat-tang-419-nhap-sieu-thu-hep-con-781-ti-usd-185261203115405946.htm","Thanh Niên"]],
+  note:{h:"Gợi ý diễn giải",li:["Tăng trưởng cao kèm lạm phát sát trần mục tiêu khiến dư địa nới lỏng tiền tệ hẹp lại.","Tín dụng sắp chạm mục tiêu 15%, nên dư địa cho vay tháng 12 có giới hạn. Đây là điểm cần theo dõi với nhóm ngân hàng."]}},
+ {id:"m-ls",t:"Lãi suất & tỷ giá trong nước",s:"Huy động, liên ngân hàng, USD/VND",rows:[
+  ["Lãi suất huy động 12 tháng tại quầy (cuối T11)","5,4–5,64%","Nhóm NHTM nhà nước khoảng 5,4%, nhóm lớn 5,64%, nhóm nhỏ 5,45%/năm. Mặt bằng gần như đi ngang trong tháng 11.","https://baomoi.com/lai-suat-huy-dong-di-ngang-trong-thang-11-c56706929.epi","VnEconomy"],
+  ["Ví dụ tháng 12","BIDV 5,5% / VPBank 7,1%","BIDV cao nhất 5,5% tại quầy, 6,8% online. VPBank online kỳ hạn 15–18 tháng 7,1%.","https://thuonggiaonline.vn/dien-bien-ty-gia-va-lai-suat-thoi-gian-toi-se-ra-sao-post574945.html","Thương Gia"],
+  ["Liên ngân hàng kỳ hạn 1 tuần","5,27% (TB tháng 11)","Khảo sát dự báo tháng 12 ở mức 5,45%/năm.","https://thoibaotaichinhvietnam.vn/du-bao-ty-gia-usd-vnd-va-lai-suat-lien-ngan-hang-cung-tang-trong-thang-12-208223.html","Thời báo Tài chính"],
+  ["OMO (kênh cầm cố)","4,5%/năm","NHNN giữ mức lãi suất này, điều tiết thanh khoản bằng khối lượng và kỳ hạn (phiên 2/11).","https://kinhtechungkhoan.vn/ngan-hang-nha-nuoc-bom-rong-dau-thang-11-lai-suat-qua-dem-van-la-tam-diem","Kinh tế Chứng khoán"],
+  ["Tỷ giá trung tâm (4/12)","25.700","Biên độ ±5%. Giá USD bán ra ở nhiều ngân hàng đã vượt 26.500 trong đầu tháng 12.","https://tapchikinhtetaichinh.vn/lai-suat-ty-gia-hom-nay-lai-suat-uu-dai-vuot-9-nam-usd-tiep-tuc-tang-174483.html","Tạp chí Kinh tế Tài chính"],
+  ["Dự báo USD/VND cuối 2026","26.400–26.600","Dự báo của MBS; TPS dự báo giá bán USD tháng 12 trong vùng 26.200–26.600.","https://thuonggiaonline.vn/dien-bien-ty-gia-va-lai-suat-thoi-gian-toi-se-ra-sao-post574945.html","Thương Gia"]],
+  note:{h:"Gợi ý diễn giải",li:["Chênh lệch lãi suất VND–USD thu hẹp sau khi Fed tăng lãi suất, nên áp lực tỷ giá vẫn còn.","Lãi suất huy động khó giảm sâu thêm, đây là yếu tố cần cân nhắc khi định giá cổ phiếu (chi phí vốn)."]}},
+ {id:"m-fed",t:"Fed & kinh tế Mỹ",s:"Cuộc họp FOMC ngày 8–9/12/2026",rows:[
+  ["Lãi suất quỹ liên bang","4,00–4,25%","Tăng 0,25 điểm %, bỏ phiếu 12–0. Đây là lần tăng thứ hai trong năm (lần đầu ngày 16/9; tháng 10 giữ nguyên).","https://www.vlsi.kr/vi/fomc-december-2026-vi/","VLSI"],
+  ["Dot plot cuối 2027 (trung vị)","4,6%","Fed phát tín hiệu tăng thêm hai lần trong năm 2027.","https://www.vlsi.kr/vi/fomc-december-2026-vi/","VLSI"],
+  ["Lạm phát lõi dự báo 2027","2,7%","Cao hơn mức 2,5% dự báo hồi tháng 9. Chủ tịch Warsh cho rằng tăng lãi suất giúp đưa lạm phát về mục tiêu 2%.","https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html","CNBC"]],
+  note:{h:"Gợi ý diễn giải",li:["Fed đang ở chu kỳ thắt chặt: USD mạnh, dòng vốn có xu hướng rút khỏi thị trường mới nổi.","Dầu giảm có thể làm dịu lạm phát Mỹ, từ đó giảm bớt sức ép phải tăng tiếp. Đây là biến số cần theo dõi đầu 2027."]}},
+ {id:"m-dau",t:"Giá dầu thế giới",s:"Brent, WTI và xăng dầu trong nước",rows:[
+  ["Brent (chốt phiên 11/12)","84,77 $/thùng","Giảm 6%, có lúc giảm hơn 7,1%, mức giảm trong ngày mạnh nhất hơn một tháng.","https://vietnamplus.vn/ky-vong-cham-dut-xung-dot-voi-iran-keo-gia-dau-giam-manh-post1154159.vnp","VietnamPlus"],
+  ["WTI (chốt phiên 11/12)","77,20 $/thùng","Cả tuần: Brent giảm hơn 6%, WTI giảm hơn 7%, tuần giảm thứ hai liên tiếp.","https://vov.vn/thi-truong/gia-xang-dau-hom-nay-1212-gia-dau-giam-truoc-ap-luc-ton-kho-tang-post1357678.vov","VOV"],
+  ["Nguyên nhân chính","Kỳ vọng hạ nhiệt Iran","Diễn biến chính trị tại Mỹ và Israel làm tăng kỳ vọng xung đột với Iran hạ nhiệt; thêm vào đó là tồn kho Mỹ tăng và lo ngại dư cung.","https://thanhnien.vn/gia-xang-dau-hom-nay-12122026-the-gioi-lao-doc-6-185261212094205629.htm","Thanh Niên"],
+  ["Xăng dầu trong nước (kỳ 10/12)","Xăng tăng nhẹ, diesel −982 đ/l","Xăng tăng lại sau 7 kỳ giảm liên tiếp.","https://thethao247.vn/395-gia-xang-dau-hom-nay-12-12-dau-the-gioi-giam-manh-cuoi-tuan-c123-d450732.html","Thể Thao 247"]],
+  note:{h:"Gợi ý diễn giải",li:["Ngành hưởng lợi khi dầu giảm: hàng không, vận tải, nhựa/hóa chất đầu vào.","Ngành chịu áp lực: thăm dò khai thác, dịch vụ dầu khí, lọc hóa dầu (tùy biên lọc)."]}},
+ {id:"m-vang",t:"Vàng thế giới & trong nước",s:"Giao ngay, SJC, chênh lệch, dự báo 2027",rows:[
+  ["Vàng thế giới (sáng 12/12)","3.731 $/oz","Phục hồi sau khi có lúc xuống 3.641 $, thấp nhất kể từ 4/12. Cả tuần vẫn giảm khoảng 1,7%.","https://nguoiquansat.vn/gia-vang-phuc-hoi-hoi-dong-vang-the-gioi-neu-kich-ban-tang-20-nam-2027-333054.html","Người Quan Sát / Reuters"],
+  ["Vàng miếng SJC (11h23, 12/12)","132,0 – 136,0 tr","Mua vào – bán ra, đơn vị triệu đồng/lượng; tăng 0,7 triệu ở cả hai chiều. Đầu ngày niêm yết 131,3 – 135,3.","https://baolamdong.vn/gia-vang","Báo Lâm Đồng"],
+  ["Chênh lệch SJC – thế giới","~17,5 tr/lượng","Vàng thế giới quy đổi khoảng 118,5 triệu đồng/lượng (chưa thuế, phí), so với SJC 135,3 triệu lúc 9h28.","https://www.phunuvagiadinh.vn/doi-song-165/gia-vang-hom-nay-ngay-12122026-quay-au-bat-tang-cao-hon-the-gioi-tren-17-trieu-ong-775158","Phụ nữ & Gia đình"],
+  ["Hội đồng Vàng Thế giới (WGC) – triển vọng 2027","Nghiêng về phục hồi","Vàng có thể tăng 10–20% nếu USD yếu đi. Kịch bản xấu: thủng vùng đáy 3.400–3.500 $ nếu lãi suất Mỹ cao kéo dài và USD tiếp tục mạnh.","https://dantri.com.vn/kinh-doanh/gia-vang-tang-tro-lai-xuat-hien-du-bao-co-the-tang-them-10-20-20261212075043514.htm","Dân Trí"]],
+  note:{h:"Gợi ý diễn giải",li:["Vàng biến động mạnh theo kỳ vọng lãi suất Fed và đồng USD.","Chênh lệch trong nước cao là rủi ro riêng với người mua vàng miếng; PNJ đã giảm khoảng 81% so với cuối tháng 6/2026 (Thương Trường) – cần đọc kỹ nguyên nhân trước khi nói về mã này."]}}
+];
+
+const SECTORS=[
+ {id:"energy",n:"Năng lượng",en:"Energy",ex:"Dầu khí, than",drv:["Giá dầu Brent, giá khí","Tiến độ dự án thượng nguồn (Lô B – Ô Môn…)","Biên lọc dầu"],kpi:["Sản lượng khai thác","Backlog hợp đồng","EV/EBITDA, P/E"]},
+ {id:"materials",n:"Nguyên vật liệu",en:"Materials",ex:"Thép, hóa chất, phân bón, vật liệu xây dựng",drv:["Giá thép, quặng, than cốc","Đầu tư công, BĐS","Giá ure, DAP"],kpi:["Sản lượng tiêu thụ","Biên lợi nhuận gộp","EV/EBITDA, P/B"]},
+ {id:"industrials",n:"Công nghiệp",en:"Industrials",ex:"Xây dựng, KCN, cảng, logistics, hàng không",drv:["Giải ngân đầu tư công","Dòng vốn FDI","Sản lượng container, giá cước"],kpi:["Giá trị backlog","Diện tích đất KCN cho thuê","P/E, EV/EBITDA"]},
+ {id:"discretionary",n:"Hàng tiêu dùng không thiết yếu",en:"Consumer Discretionary",ex:"Bán lẻ, ô tô, dệt may, trang sức",drv:["Sức mua, thu nhập","Đơn hàng xuất khẩu","Giá vàng (với trang sức)"],kpi:["Tăng trưởng doanh thu cùng cửa hàng (SSSG)","Số cửa hàng","P/E"]},
+ {id:"staples",n:"Hàng tiêu dùng thiết yếu",en:"Consumer Staples",ex:"Thực phẩm, đồ uống, sữa, thủy sản",drv:["Giá nguyên liệu đầu vào","Tiêu dùng nội địa","Xuất khẩu nông, thủy sản"],kpi:["Biên lợi nhuận gộp","Thị phần","P/E, tỷ suất cổ tức"]},
+ {id:"health",n:"Chăm sóc sức khỏe",en:"Health Care",ex:"Dược phẩm, bệnh viện, thiết bị y tế",drv:["Kênh đấu thầu bệnh viện (ETC)","Giá nguyên liệu dược nhập khẩu"],kpi:["Tỷ trọng kênh ETC/OTC","Biên lợi nhuận","P/E"]},
+ {id:"financials",n:"Tài chính",en:"Financials",ex:"Ngân hàng, chứng khoán, bảo hiểm",drv:["Tăng trưởng tín dụng","Lãi suất huy động, cho vay","Thanh khoản thị trường"],kpi:["NIM, nợ xấu (NPL), tỷ lệ bao phủ","ROE, CASA","P/B"]},
+ {id:"realestate",n:"Bất động sản",en:"Real Estate",ex:"Nhà ở, BĐS KCN, BĐS thương mại",drv:["Lãi suất vay mua nhà","Pháp lý dự án","Tín dụng BĐS, trái phiếu"],kpi:["Doanh số bán (pre-sales)","Người mua trả trước","RNAV, P/B"]},
+ {id:"it",n:"Công nghệ thông tin",en:"Information Technology",ex:"Phần mềm, dịch vụ CNTT, bán lẻ thiết bị số",drv:["Đơn hàng xuất khẩu phần mềm","Chuyển đổi số, AI"],kpi:["Doanh thu ký mới","Tăng trưởng khách hàng nước ngoài","P/E, PEG"]},
+ {id:"comm",n:"Dịch vụ viễn thông",en:"Communication Services",ex:"Viễn thông, truyền thông, quảng cáo",drv:["Hạ tầng 5G, data center","Chi tiêu quảng cáo"],kpi:["ARPU","Capex","EV/EBITDA"]},
+ {id:"utilities",n:"Tiện ích",en:"Utilities",ex:"Điện, nước, khí",drv:["Thủy văn (với thủy điện)","Giá điện, giá khí","Quy hoạch điện, cơ chế giá"],kpi:["Sản lượng điện","Tỷ lệ nợ/vốn chủ","EV/EBITDA, tỷ suất cổ tức"]}
+];
+
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n==null?"–":Number(n).toLocaleString("vi-VN");
+const pct=u=>u==null?"":`<span class="${u>=0?"pos":"neg"}">${u>0?"+":""}${String(u).replace(".",",")}%</span>`;
+const vd=d=>d?d.slice(8,10)+"/"+d.slice(5,7)+"/"+d.slice(0,4):"";
+const now=new Date();const today=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}-${String(now.getDate()).padStart(2,"0")}`;
+const daysAgo=d=>(new Date(today)-new Date(d))/864e5;
+
+let LIVE=null;
+function drawMacro(){const MM=(LIVE&&LIVE.macro)||MACRO;
+document.getElementById("vi-mo").innerHTML=MM.map(m=>`
+<details class="p" id="${m.id}"${m.open?" open":""}>
+ <summary><div><h3>${m.t}</h3><small>${m.s}</small></div></summary>
+ <div class="body">
+  <div class="rows">${m.rows.map(r=>`<div class="row"><div class="k">${r[0]}</div><div class="v">${r[1]}</div><div class="n">${r[2]} <a href="${r[3]}" target="_blank" rel="noopener">${r[4]}</a></div></div>`).join("")}</div>
+  <div class="note"><b>${m.note.h}</b><ul>${m.note.li.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+ </div>
+</details>`).join("")+`<details class="p" id="m-ctck"><summary><div><h3>Báo cáo vĩ mô &amp; chiến lược của các CTCK</h3><small id="mc-s">Từ file tổng hợp của bạn</small></div></summary><div class="body"><div class="tools"><input id="qm" type="search" placeholder="Lọc: Morning Take, ETF, trái phiếu, CPI…" aria-label="Lọc báo cáo vĩ mô"></div><div id="mnotes"></div></div></details>`;
+document.getElementById("qm").addEventListener("input",()=>{lim=20;D&&drawMacroNotes()});
+if(LIVE){if(LIVE.updated)document.getElementById("upd").textContent="Số liệu vĩ mô cập nhật lúc "+LIVE.updated;if(LIVE.hero){document.getElementById("htitle").textContent=LIVE.hero.title;document.getElementById("kpis").innerHTML=LIVE.hero.kpis.map(k=>`<div class="kpi"><span>${esc(k.l)}</span><b>${esc(k.v)}</b><i class="${k.c==="u"?"u":"d"}">${esc(k.d)}</i></div>`).join("")}}}
+
+const OVERVIEW={h:"Bức tranh chung trước khi đi vào từng ngành",li:[
+"VN-Index giảm 5,1% trong tháng 11, là tháng giảm thứ ba liên tiếp; lũy kế 11 tháng giảm 7,4% (VCI, 03/12). Phiên 11/12 đóng cửa 1.660,10 điểm.",
+"Các CTCK nhìn năm 2027 khá thận trọng ở nửa đầu năm: SHS định giá hợp lý VN-Index 1.900 điểm, vùng dao động cơ sở 1.550–1.950 (09/12). HSC cho rằng nửa cuối 2027 có thể là bước ngoặt nhờ dòng vốn liên quan FTSE và cơ chế CCP (08/12).",
+"Rủi ro lớn nhất: Mỹ đề xuất thuế Mục 301 tối đa 35% với Việt Nam (mức 20% nếu đạt thỏa thuận). Ngành chịu tác động mạnh nhất: dệt may, giày dép, thâm dụng lao động (VCI, SHS).",
+"Mặt bằng vốn còn đắt: lãi suất niêm yết thấp hơn thực tế, ngân hàng vẫn phát hành chứng chỉ tiền gửi và trái phiếu ở mức 8–10% (HSC, 08/12).",
+"Dòng vốn ngoại: bán ròng liên tục; các quỹ ETF bị rút 32,7 triệu USD trong tuần 30/11–04/12 (HSC). Theo bản tin tự động 11/12, lũy kế khối ngoại bán ròng từ đầu năm khoảng 137.300 tỷ.",
+"Sự kiện sàn: phiên cuối của HNX là 23/12/2026; 299 mã chuyển sang giao dịch trên HOSE từ 28/12/2026 (SSI)."]};
+
+const ASSESS={
+energy:{st:"Trung tính, chọn lọc",c:"mid",sum:"Năm 2026 là năm lãi lớn của dầu khí nhờ giá dầu tăng mạnh. Hiện các CTCK chuyển trọng tâm sang các dự án thượng nguồn (Lô B – Ô Môn), vì giá dầu và biên lọc dầu đang giảm.",
+ pos:["Petrovietnam dự kiến giải ngân 14,23 tỷ USD cho thăm dò, khai thác giai đoạn 2026–2030, gấp 2,3 lần giai đoạn trước (MBS).","PVS, PVD hưởng lợi từ Lô B, Lạc Đà Vàng, Sư Tử Trắng 2B. PVS được 5 CTCK định giá trong 90 ngày.","PVT: VCI dự báo lợi nhuận 2027 tăng 16% nhờ giá cước thuê tàu của BSR và sản lượng vận chuyển."],
+ neg:["IEA dự báo thị trường dầu chuyển sang dư cung từ Q4/2026, nên biên lọc dầu (crack spread) giảm. Điều này bất lợi cho BSR, HSC chỉ còn upside 10,9%.","Giá dầu vừa giảm hơn 6% trong phiên 11/12 do kỳ vọng căng thẳng với Iran hạ nhiệt."],
+ rec:["11/12: nhóm dầu khí giảm 3,16%; GAS, BSR nằm trong nhóm kéo chỉ số giảm mạnh nhất (bản tin tự động).","10/12: dầu khí và công nghệ dẫn đầu thị trường. 09/12: phiên sáng dầu khí giảm 3,14%."],
+ watch:"Giá Brent, tiến độ dòng khí đầu tiên Lô B, biên lọc dầu diesel và xăng."},
+materials:{st:"Tích cực với thép, thận trọng với phân bón",c:"up",sum:"Phân hóa rõ. Thép hưởng lợi từ đầu tư công và thuế chống bán phá giá HRC Trung Quốc. Phân bón và hóa chất chịu áp lực chi phí đầu vào.",
+ pos:["Tiêu thụ thép 9T2026 tăng 19% lên 30,02 triệu tấn; HSC dự báo tăng 19,5% năm 2026 và 10,2% năm 2027.","HPG là đơn vị hưởng lợi chính: thị phần HRC tăng lên 42,5% trong Q3/2026; 4 CTCK định giá trong 90 ngày, giá mục tiêu 30.400–37.300.","Cao su có thu nhập từ chuyển đổi đất sang KCN: PHR, DPR, GVR (GVR dự kiến chuyển khoảng 19.700 ha đến năm 2045)."],
+ neg:["Phân bón: giá khí đầu vào tăng khoảng 22%, giá urê giảm. DPM lãi Q3 giảm 83%, DCM được dự phóng lãi Q4 giảm 56%. Cơ chế CBAM của EU gây áp lực.","DGC giảm 47% lợi nhuận 9 tháng và đang có rủi ro pháp lý (SHS không khuyến nghị). VCS bị DSC định giá thấp hơn thị giá 25%."],
+ rec:["10/12: khối ngoại mua mạnh HPG (bản tin tự động)."],
+ watch:"Giá HRC và quặng, chính sách phòng vệ thương mại, giá urê và giá khí đầu vào."},
+industrials:{st:"Tích cực chọn lọc",c:"up",sum:"Câu chuyện chính là đầu tư công và FDI. Tuy vậy, nhóm xây dựng dùng đòn bẩy cao, còn mảng hàng không phải chịu chi phí từ sân bay mới.",
+ pos:["Giải ngân đầu tư phát triển đạt 72,3% kế hoạch năm, tăng 46,5% so với cùng kỳ (VCI, 08/12).","CTD có backlog 77.082 tỷ, bằng 1,8 lần kế hoạch doanh thu 2027; 4 CTCK định giá.","Cảng biển (GMD, PHP, VSC): hàng hóa chuyển về cảng nước sâu, giá xếp dỡ tăng khoảng 10% (SHS). GMD được 5 CTCK định giá."],
+ neg:["Nhóm xây dựng: chi phí lãi vay bằng 50,1% lợi nhuận gộp; riêng CII và HHV chiếm 57,1% dư nợ (SHS, 10/12).","ACV: Long Thành làm tăng khấu hao và lãi vay, nguy cơ mất thị phần vào Gia Bình từ 2029; HSC định giá thấp hơn thị giá 10,4%. SCS: lợi nhuận dự báo giảm 10% năm 2027 và 47% năm 2028.","Rủi ro thuế quan Mỹ đối với hàng xuất khẩu qua cảng."],
+ rec:[],
+ watch:"Tiến độ giải ngân đầu tư công, vốn FDI, thuế Mục 301, lịch vận hành Long Thành."},
+discretionary:{st:"Tích cực với bán lẻ, thận trọng với dệt may",c:"up",sum:"Bán lẻ là điểm sáng được nhiều CTCK đồng thuận nhất. Dệt may và các mã có sự kiện quản trị cần thận trọng.",
+ pos:["MWG có 6 CTCK định giá trong 90 ngày, upside 44–106% tại ngày báo cáo; BHX dự kiến đạt 7.304 cửa hàng cuối 2027.","Kênh bán lẻ hiện đại mới chiếm 12,3% doanh số tạp hóa năm 2025, HSC dự báo lên 16,1% năm 2030; BHX và WCM nắm 84% phân khúc mini-mart.","FRT: lợi nhuận Q3 gấp đôi, Long Châu đóng góp khoảng 69% doanh thu. DMX đặt mục tiêu lãi 10 nghìn tỷ năm 2026."],
+ neg:["Dệt may (TNG, MSH, TCM, STK, ADS): xuất khẩu 7 tháng chỉ tăng 1,8%, đối mặt thuế Mục 301 có thể lên 35%.","Rủi ro sự kiện: PNJ có biến động nhân sự cấp cao; DRC có cựu TGĐ bị khởi tố; VEA bị Kiểm toán Nhà nước yêu cầu trích lập 1.562 tỷ.","Giá mục tiêu PNJ lệch rất lớn giữa các CTCK (HSC 50.400 so với VCI 13.800), cần đọc kỹ ngày báo cáo."],
+ rec:["09/12: nhóm du lịch dẫn dắt thị trường cùng chứng khoán và BĐS (bản tin tự động)."],
+ watch:"Sức mua mùa cao điểm cuối năm và Tết, tốc độ mở cửa hàng BHX, kết quả đàm phán thuế với Mỹ."},
+staples:{st:"Trung tính",c:"mid",sum:"Tiêu dùng thiết yếu tăng chậm và chủ yếu nhờ tăng giá bán. Thủy sản và chăn nuôi chịu áp lực, còn các thương hiệu lớn vẫn giữ được tăng trưởng.",
+ pos:["VNM: doanh thu 9T tăng 15%, lãi ròng tăng 30,3%; có 8 CTCK định giá, nhiều nhất trong nhóm.","MCH tăng ổn định (doanh thu 10T +13%); QNS có mảng sữa đậu nành tốt.","MSN được HSC định giá với upside 91%, nhờ mảng vonfram (MSR) và WCM."],
+ neg:["FMCG chỉ tăng 4,3% và chủ yếu nhờ giá, sản lượng gần như đi ngang (HSC).","Thủy sản: thuế chống bán phá giá cá tra tăng mạnh, chi phí nguyên liệu cao (VHC, ANV giảm lãi).","Chăn nuôi heo dư cung (BAF bị HSC định giá thấp hơn thị giá 6,8%, DBC lãi Q3 giảm 41,6%). Bia chịu áp lực thuế tiêu thụ đặc biệt (SAB)."],
+ rec:[],
+ watch:"Sức mua Tết, giá nguyên liệu, thuế với Mỹ (thủy sản), giá heo hơi."},
+health:{st:"Ít dữ liệu",c:"mid",sum:"Chỉ có 2 mã và 2 báo cáo ngành. Chưa đủ để đánh giá chung, nên xem như thông tin tham khảo.",
+ pos:["Từ 15/01/2027, danh mục thuốc có ít nhất 3 nhà sản xuất trong nước đạt EU-GMP tăng từ 93 lên 279 loại, có lợi cho doanh nghiệp nội (SHS).","Doanh nghiệp có kết quả tích cực: IMP, DBD, DMC (HSC)."],
+ neg:["Lợi nhuận Q3 của 6 doanh nghiệp dược niêm yết giảm 17,2%, chủ yếu do DHG giảm 53% (HSC).","TNH lỗ 9 tháng 111 tỷ; HSC định giá thấp hơn thị giá 10,5%."],
+ rec:[],
+ watch:"Kết quả đấu thầu kênh bệnh viện, tiến độ nhà máy mới."},
+financials:{st:"Trung tính, phân hóa mạnh",c:"mid",sum:"Đây là ngành có nhiều báo cáo nhất. Các ngân hàng quốc doanh và ngân hàng lớn được định giá upside cao, nhưng toàn ngành đang chịu áp lực chi phí vốn và nợ xấu. Chứng khoán vừa trải qua quý lợi nhuận giảm mạnh.",
+ pos:["Upside cao và có nhiều CTCK cùng định giá: CTG (4 CTCK), MBB (4), VCB (3), TCB (4), ACB (2).","Chứng khoán: kỳ vọng nâng hạng FTSE thu hút khoảng 2,2 tỷ USD trong năm 2027, cùng làn sóng IPO khoảng 61.000 tỷ (SHS). HSC chọn SSI, TCX.","Bảo hiểm phi nhân thọ tăng tốt; MIG là lựa chọn hàng đầu của HSC."],
+ neg:["Ngân hàng: NIM toàn ngành dự kiến đi ngang, nợ xấu tăng, tăng trưởng phân hóa (HSC, 02/12).","Một số mã bị định giá thấp hơn thị giá: LPB (−32,9%), MSB (−14,6%), STB (HSC −10,3%). STB có NPL cộng nợ nhóm 2 là 9,86%.","Chứng khoán: lợi nhuận toàn ngành Q3 giảm 47,9% so với cùng kỳ, môi giới giảm 86,9% (VDS). Bảo hiểm nhân thọ tiếp tục suy yếu."],
+ rec:["11/12: HDB bị khối ngoại bán ròng 520,8 tỷ, chủ yếu qua thỏa thuận; VCB thuộc nhóm kéo chỉ số giảm. 10/12: HDB xuất hiện mẫu nến Bullish Engulfing.","09/12: VCB, VCI có mẫu nến đảo chiều tăng; nhóm chứng khoán dẫn dắt thị trường (bản tin tự động)."],
+ watch:"Chi phí huy động (CD, trái phiếu 8–10%), nợ xấu Q4, thanh khoản thị trường, lộ trình FTSE."},
+realestate:{st:"Thận trọng với nhà ở, tích cực chọn lọc với KCN miền Bắc",c:"down",sum:"Nhà ở đang bị lãi vay cao kìm nhu cầu, trong khi nguồn cung tăng nhanh. KCN được FDI hỗ trợ nhưng sắp có nhiều nguồn cung mới. Lợi nhuận ngành tập trung chủ yếu ở VHM.",
+ pos:["FDI đăng ký 10T/2026 đạt 54,85 tỷ USD (+74%); hấp thụ đất KCN 9T đạt 613 ha (+32%), trong đó miền Bắc chiếm 450 ha.","VHM được 4 CTCK định giá; nhóm Vingroup có các đại đô thị hỗ trợ doanh số đến 2027.","KDH, SIP, VRE có upside cao theo báo cáo gần nhất."],
+ neg:["Tỷ lệ hấp thụ căn hộ sơ cấp Q3 chỉ 39% tại Hà Nội và 25% tại TP.HCM; giao dịch Q3 giảm 32,7%, thấp nhất kể từ Q2/2021 (SHS).","Lãi suất vay mua nhà thả nổi có nơi lên 13–15%/năm. Tồn kho toàn ngành 629 nghìn tỷ, tăng 29%.","KCN: nguồn cung mới khoảng 4.600 ha/năm giai đoạn 2026–2028, vượt nhu cầu; KCN miền Nam chịu áp lực thuế Mỹ (HSC)."],
+ rec:["09/12: VIC, VHM, VCB góp 18,24 điểm; khối ngoại mua ròng VIC 166,9 tỷ; VHM, BCM có mẫu nến đảo chiều tăng. 10/12: VIC góp 3,99 điểm (bản tin tự động)."],
+ watch:"Lãi suất vay mua nhà, tốc độ bán hàng (presales), pháp lý dự án, vốn FDI."},
+it:{st:"Thận trọng, ngoại trừ phân phối",c:"down",sum:"AI làm giá dịch vụ CNTT giảm. Mảng xuất khẩu phần mềm (FPT, CMG) chậm lại, trong khi phân phối thiết bị (DGW) tăng mạnh.",
+ pos:["FPT: mảng CNTT trong nước tăng 29,8% nhờ hợp đồng Chính phủ và AI Factory; 5 CTCK định giá.","DGW: lãi 9T tăng 102%; ELC có backlog 3.800 tỷ."],
+ neg:["HSC cho rằng tác động ròng của AI lên dịch vụ CNTT hiện vẫn tiêu cực; đã hạ giá mục tiêu FPT 23% và CMG 29%.","FPT: mảng nước ngoài chỉ tăng 8,2% trong Q3 do Nhật Bản chậm lại. Giá mục tiêu chênh lệch lớn (VCBS 51.580 so với VCI 77.800)."],
+ rec:["Khối ngoại mua ròng FPT liên tục: +101,1 tỷ (09/12), +81,3 tỷ (10/12), +108,9 tỷ (11/12). Ngày 10/12 nhóm công nghệ dẫn đầu (bản tin tự động)."],
+ watch:"Chi tiêu CNTT của Nhật Bản, doanh thu AI, tỷ giá JPY."},
+comm:{st:"Tích cực (1 mã)",c:"up",sum:"Thị trường viễn thông trong nước thiếu động lực, nên tăng trưởng đến từ nước ngoài qua VGI.",
+ pos:["VGI mở rộng sang Cộng hòa Dominica, dự kiến khai thác thương mại từ 10/2027; HSC giữ khuyến nghị Mua.","Doanh thu ở châu Phi (+21%) và Mỹ Latinh (+27%) tăng tốt."],
+ neg:["Lợi nhuận Q3 giảm 22,8% do lãi vay và lỗ tỷ giá; HSC hạ 8% dự báo lợi nhuận FY26–28."],
+ rec:[],
+ watch:"Tỷ giá ở các thị trường mới nổi, tiến độ thị trường mới."},
+utilities:{st:"Tích cực",c:"up",sum:"Thiếu điện kéo dài và giá thị trường điện tăng có lợi cho nhiệt điện và khí. Thủy điện chịu tác động của El Niño.",
+ pos:["Sản lượng điện 10T2026 tăng 9,8%; giá thị trường bình quân (FMP) tăng 62% (MBS). Điện khí tăng 40% nhờ Nhơn Trạch 3&4.","HSC chọn POW và REE là lựa chọn hàng đầu; POW đã vượt kế hoạch sản lượng năm.","Luật Điện lực sửa đổi được thông qua ngày 21/11/2026, hiệu lực 01/06/2027, giúp đẩy nhanh dự án và cơ chế giá (VCI). GAS được 4 CTCK định giá."],
+ neg:["El Niño làm giảm sản lượng thủy điện (HDG lãi Q3 giảm 43%, GEG giảm mạnh).","TDM: giá nước bán sỉ giảm 15,4%, upside chỉ 4,4%."],
+ rec:["11/12: GAS thuộc nhóm kéo chỉ số giảm mạnh nhất (bản tin tự động)."],
+ watch:"Thủy văn, giá khí và LNG, giá bán lẻ điện, nghị định hướng dẫn Luật Điện lực."}
+};
+
+let D=null,cur="all",lim=20;
+const chips=document.getElementById("chips");
+chips.innerHTML=[{id:"all",n:"Tất cả"},...SECTORS].map(s=>`<button class="chip" data-s="${s.id}" aria-pressed="${s.id==="all"}">${s.n}</button>`).join("");
+
+const noteHTML=n=>`<details class="s"><summary><span class="tk" style="font-size:16px">${esc(n.t)}</span><span class="meta">${esc(n.s)} • ${vd(n.d)}</span></summary><div class="body"><ul>${n.l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></details>`;
+
+function stat(tk){const S=D.stocks[tk],r=S.r,lt=r.find(x=>x.tp)||r[0];
+ const recent={};r.filter(x=>x.tp&&daysAgo(x.d)<=90).forEach(x=>{if(!recent[x.s])recent[x.s]=x.tp});
+ const tps=Object.values(recent);
+ return {tk,sec:S.sec,n:r.length,d:r[0].d,lt,up:lt.tp?lt.up:null,cs:tps.length,mn:tps.length?Math.min(...tps):null,mx:tps.length?Math.max(...tps):null,avg:tps.length?Math.round(tps.reduce((a,b)=>a+b,0)/tps.length/100)*100:null}}
+
+function card(s){return `<details class="s stk" data-tk="${s.tk}"><summary><span class="tk">${s.tk}</span>
+ <span>Giá mục tiêu <b>${fmt(s.lt.tp)}</b> ${pct(s.up)}</span>
+ <span class="meta">${esc(s.lt.s)} • ${vd(s.lt.d)} • ${s.n} báo cáo</span>
+ ${s.cs>1?`<span class="meta">${s.cs} CTCK (90 ngày): ${fmt(s.mn)} – ${fmt(s.mx)}, TB ${fmt(s.avg)}</span>`:""}</summary><div class="body"></div></details>`}
+
+function fill(el,q){const r=D.stocks[el.dataset.tk].r;
+ el.querySelector(".body").innerHTML=r.map(x=>`<div class="rep"><h5><span>${vd(x.d)}</span><span>${esc(x.s)}</span>${x.tp?`<span>Giá mục tiêu ${fmt(x.tp)}</span>`:"<span class='meta'>Không nêu giá mục tiêu</span>"}${x.tp?pct(x.up):""}${daysAgo(x.d)>180?`<span class="old">Trên 6 tháng</span>`:""}</h5><ul>${x.l.map(l=>`<li>${esc(l)}</li>`).join("")}</ul></div>`).join("")+`<p class="tag">Upside tính tại ngày phát hành báo cáo, theo số liệu trong file.</p>`}
+
+function assess(id){const a0=ASSESS[id];if(!a0)return "";const a={...a0,rec:(LIVE&&LIVE.rec&&LIVE.rec[id])||a0.rec};const L=(t,x)=>x&&x.length?`<b class="l">${t}</b><ul>${x.map(i=>`<li>${i}</li>`).join("")}</ul>`:"";
+ return `<div class="ass"><h4>Đánh giá chung <span class="st ${a.c}">${a.st}</span></h4><p>${a.sum}</p>${L("Điểm tích cực",a.pos)}${L("Rủi ro",a.neg)}${L("Diễn biến gần đây",a.rec)}<b class="l">Cần theo dõi</b><p>${a.watch}</p><p class="tag">Tổng hợp từ báo cáo CTCK trong file của bạn và bản tin tự động. Không phải khuyến nghị đầu tư.</p></div>`}
+function drawSectors(){
+ const q=document.getElementById("q").value.trim().toLowerCase(),so=document.getElementById("sort").value;
+ const all=Object.keys(D.stocks).map(stat);
+ const hit=s=>!q||s.tk.toLowerCase().startsWith(q)||(q.length>=3&&D.stocks[s.tk].r.some(x=>x.l.some(l=>l.toLowerCase().includes(q))));
+ const cmp={up:(a,b)=>(b.up??-999)-(a.up??-999),d:(a,b)=>b.d.localeCompare(a.d),n:(a,b)=>b.n-a.n,tk:(a,b)=>a.tk.localeCompare(b.tk)}[so];
+ let shown=0;
+ const html=SECTORS.filter(s=>cur==="all"||s.id===cur).map(s=>{
+  const base=all.filter(x=>x.sec===s.id),list=base.filter(hit).sort(cmp),notes=D.notes.filter(n=>n.sec===s.id);
+  shown+=list.length;
+  if(q&&!list.length)return "";
+  const rec=base.filter(x=>x.up!=null&&daysAgo(x.lt.d)<=90),med=rec.length?rec.map(x=>x.up).sort((a,b)=>a-b)[Math.floor(rec.length/2)]:null;
+  const top=[...rec].sort((a,b)=>b.up-a.up).slice(0,3);
+  return `<details class="p" id="sec-${s.id}"${cur!=="all"||q?" open":""}>
+  <summary><div><h3>${s.n}</h3><small>${s.en} • ${s.ex}</small></div><span class="cnt">${base.length} mã</span>${ASSESS[s.id]?`<span class="st ${ASSESS[s.id].c}">${ASSESS[s.id].st}</span>`:""}</summary>
+  <div class="body">
+   ${assess(s.id)}
+   <div class="stats"><div><b>${base.length}</b><span>mã có báo cáo</span></div><div><b>${base.reduce((a,x)=>a+x.n,0)}</b><span>báo cáo T7–T12</span></div><div><b>${med==null?"–":String(med).replace(".",",")+"%"}</b><span>upside trung vị (90 ngày)</span></div></div>
+   ${top.length?`<div class="top3">${top.map(t=>`<span><b>${t.tk}</b> ${pct(t.up)} · ${esc(t.lt.s)}</span>`).join("")}</div><p class="tag">Upside cao nhất theo báo cáo gần nhất có giá mục tiêu, trong 90 ngày.</p>`:""}
+   <div class="two"><div class="box"><h4>Động lực chính của ngành</h4><ul>${s.drv.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+   <div class="box"><h4>Chỉ tiêu cần theo dõi</h4><ul>${s.kpi.map(x=>`<li>${x}</li>`).join("")}</ul></div></div>
+   ${notes.length?`<h4 class="sub">Báo cáo ngành (${notes.length})</h4>${notes.map(noteHTML).join("")}`:""}
+   <h4 class="sub">Cổ phiếu (${list.length})</h4>
+   ${list.length?list.map(card).join(""):`<div class="empty">Chưa có báo cáo định giá cho ngành này.</div>`}
+  </div></details>`}).join("");
+ const OV=(LIVE&&LIVE.overview)||OVERVIEW;document.getElementById("ov").innerHTML=cur==="all"&&!q?`<div class="ass"><h4>${OV.h}</h4><ul>${OV.li.map(x=>`<li>${x}</li>`).join("")}</ul><p class="tag">Tổng hợp từ báo cáo CTCK trong file của bạn và bản tin tự động 09–11/12/2026. Không phải khuyến nghị đầu tư.</p></div>`:"";
+ document.getElementById("sectors").innerHTML=html||`<div class="empty">Không tìm thấy mã hoặc từ khóa này.</div>`;
+ document.getElementById("sum").textContent=`${shown} mã • ${D.meta.files.length} file tổng hợp khuyến nghị. Mỗi mã chỉ giữ báo cáo trong vòng 6 tháng tính từ báo cáo mới nhất của mã đó. Phân ngành theo GICS do tôi gán.`;
+ document.querySelectorAll(".stk").forEach(el=>el.addEventListener("toggle",()=>{if(el.open&&!el.dataset.f){el.dataset.f=1;fill(el)}}));
+}
+function drawMacroNotes(){const q=document.getElementById("qm").value.trim().toLowerCase();
+ const L=D.notes.filter(n=>n.sec==="macro"&&(!q||(n.t+" "+n.s+" "+n.l.join(" ")).toLowerCase().includes(q)));
+ document.getElementById("mc-s").textContent=`${L.length} báo cáo từ file tổng hợp của bạn, mới nhất trước`;
+ document.getElementById("mnotes").innerHTML=L.slice(0,lim).map(noteHTML).join("")+(L.length>lim?`<button class="ctl more" id="mmore">Xem thêm ${Math.min(20,L.length-lim)} báo cáo</button>`:"");
+ const b=document.getElementById("mmore");if(b)b.onclick=()=>{lim+=20;drawMacroNotes()}}
+function drawIns(){const q=document.getElementById("qi").value.trim().toLowerCase();
+ const n=v=>typeof v==="number"?fmt(v):esc(v);
+ document.getElementById("insb").innerHTML=D.ins.filter(x=>!q||(x.tk+" "+x.who).toLowerCase().includes(q)).map(x=>`<tr><td data-l="Mã"><b>${esc(x.tk)}</b></td><td data-l="Người đăng ký">${esc(x.who)}</td><td data-l="Mua" class="r">${n(x.b)}</td><td data-l="Bán" class="r">${n(x.s)}</td><td data-l="Thời gian">${esc(x.t)}</td><td data-l="Đã thực hiện" class="r">${n(x.done)}</td><td data-l="Ghi chú">${esc(x.n)}</td></tr>`).join("")}
+
+chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cur=b.dataset.s;chips.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b));if(D)drawSectors()});
+document.getElementById("q").addEventListener("input",()=>D&&drawSectors());
+document.getElementById("sort").addEventListener("change",()=>D&&drawSectors());
+document.getElementById("qi").addEventListener("input",()=>D&&drawIns());
+
+const setAll=v=>document.querySelectorAll("main section:not([hidden]) details").forEach(d=>{d.open=v;if(v&&d.classList.contains("stk")&&!d.dataset.f){d.dataset.f=1;fill(d)}});
+document.getElementById("openAll").onclick=()=>setAll(true);
+document.getElementById("closeAll").onclick=()=>setAll(false);
+
+const V=["vi-mo","nganh","noi-bo"];
+function show(){const h=location.hash.slice(1),v=V.includes(h)?h:"vi-mo";
+ V.forEach(id=>{document.getElementById(id).hidden=id!==v;document.getElementById("t-"+id).setAttribute("aria-selected",id===v)})}
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{location.hash=t.dataset.v;show()});
+window.addEventListener("hashchange",show);show();
+
+const getJ=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()});
+function merge(parts){const S={},N=[],I=[],ks=new Set(),kn=new Set(),ki=new Set();let files=[];
+ parts.forEach(p=>{files=files.concat(p.meta&&p.meta.files||[]);
+  Object.entries(p.stocks||{}).forEach(([tk,v])=>{S[tk]=S[tk]||{sec:v.sec,r:[]};if(v.sec)S[tk].sec=v.sec;v.r.forEach(x=>{const k=tk+"|"+x.s+"|"+x.d+"|"+(x.l[0]||"").slice(0,80);if(!ks.has(k)){ks.add(k);S[tk].r.push(x)}})});
+  (p.notes||[]).forEach(n=>{const k=n.t+"|"+n.s+"|"+n.d+"|"+(n.l[0]||"").slice(0,80);if(!kn.has(k)){kn.add(k);N.push(n)}});
+  (p.ins||[]).forEach(x=>{const k=[x.tk,x.who,x.b,x.s,x.t].join("|");if(!ki.has(k)){ki.add(k);I.push(x)}})});
+ Object.values(S).forEach(v=>{v.r.sort((a,b)=>b.d.localeCompare(a.d));const c=new Date(v.r[0].d);c.setMonth(c.getMonth()-6);const cs=c.toISOString().slice(0,10);v.r=v.r.filter(x=>x.d>=cs)});
+ N.sort((a,b)=>b.d.localeCompare(a.d));I.sort((a,b)=>(b.m||0)-(a.m||0));
+ return {stocks:S,notes:N,ins:I,meta:{files:[...new Set(files)]}}}
+getJ("live.json").catch(()=>null).then(l=>{LIVE=l;drawMacro();
+ return getJ("manifest.json").then(m=>m.files).catch(()=>["data.json"])}).then(fs=>Promise.all(fs.map(f=>getJ(f).catch(()=>null)))).then(ps=>{D=merge(ps.filter(Boolean));drawSectors();drawMacroNotes();drawIns()}).catch(()=>{document.getElementById("sum").textContent="Không tải được dữ liệu báo cáo. Hãy tải lại trang."});
+}
+</script>
+</body>
+</html>
