@@ -1,7 +1,7 @@
 {
- "updated": "22/12/2026 07:55",
+ "updated": "23/12/2026 05:10",
  "hero": {
-  "title": "Phiên 21/12: VN-Index mất 24,67 điểm (−1,50%) về 1.618,66, khối ngoại bán ròng 765 tỷ trên HOSE (chủ yếu thỏa thuận VJC) — lợi suất Mỹ 10 năm vượt 5%, vàng thế giới lùi về ~3.624 $, Brent giữ trên 90 $",
+  "title": "Phiên 22/12: VN-Index nhích 0,93 điểm lên 1.619,59, ngắt chuỗi 5 phiên giảm, khối ngoại mua ròng 385 tỷ — lợi suất Mỹ 10 năm giữ trên 5% trước báo cáo PCE, vàng thế giới lùi về ~3.609 $, Brent quanh 90,6 $",
   "kpis": [
    {
     "l": "Lãi suất Fed",
@@ -10,27 +10,27 @@
     "c": "d"
    },
    {
-    "l": "VN-Index (21/12)",
-    "v": "1.618,66",
-    "d": "−24,67 điểm (−1,50%)",
-    "c": "d"
+    "l": "VN-Index (22/12)",
+    "v": "1.619,59",
+    "d": "+0,93 điểm (+0,06%)",
+    "c": "u"
    },
    {
     "l": "Dầu Brent (chốt 21/12)",
     "v": "90,61 $",
-    "d": "+0,66%; 7h10 22/12 giữ 90,61 $",
-    "c": "u"
+    "d": "Sáng 22/12 ~90,6 $ (−0,06%)",
+    "c": "d"
    },
    {
     "l": "Vàng thế giới",
-    "v": "~3.624 $/oz",
-    "d": "−~35 $ trong 24h, 6h30 22/12",
+    "v": "~3.609 $/oz",
+    "d": "−0,17%, 4h30 23/12",
     "c": "d"
    },
    {
     "l": "Vàng miếng SJC (bán)",
-    "v": "135,5 tr",
-    "d": "Không đổi (sáng 22/12)",
+    "v": "134,5 tr",
+    "d": "−1 tr, giá gần nhất lúc 4h30 23/12",
     "c": "d"
    }
   ]
@@ -39,51 +39,51 @@
   {
    "id": "m-tt",
    "t": "Thị trường chứng khoán Việt Nam",
-   "s": "Phiên 21/12 và lịch tuần 21–25/12/2026",
+   "s": "Phiên 22/12 và lịch tuần 21–25/12/2026",
    "open": true,
    "rows": [
     [
-     "VN-Index đóng cửa 21/12",
-     "1.618,66",
-     "Giảm 24,67 điểm (−1,50%), phiên giảm thứ năm liên tiếp; 31/35 nhóm ngành giảm. VN30 −26,81 về 1.709,03; HNX-Index −1,07 về 238,68; HOSE 258 mã giảm, 57 mã tăng.",
-     "https://thoibaotaichinhvietnam.vn/chung-khoan-ngay-21-12-ap-luc-ban-gia-tang-vn-index-giam-diem-manh-trong-phien-dau-tuan-208825.html",
-     "Thời báo Tài chính"
+     "VN-Index đóng cửa 22/12",
+     "1.619,59",
+     "Tăng 0,93 điểm (+0,06%), ngắt chuỗi 5 phiên giảm; trong phiên có lúc xuống dưới 1.595. VN30 +3,04 lên 1.712,07; HNX-Index +2,33% lên 244,24; UPCoM −0,23% về 119,39.",
+     "https://www.vietnamplus.vn/chung-khoan-hoi-phuc-sau-5-phien-giam-lien-tiep-co-phieu-chung-khoan-khoi-sac-post1156167.vnp",
+     "Vietnam+"
     ],
     [
-     "Thanh khoản HOSE 21/12",
-     "14.722 tỷ",
-     "733 triệu cổ phiếu, tăng 9% so với phiên trước.",
-     "https://thoibaotaichinhvietnam.vn/chung-khoan-ngay-21-12-ap-luc-ban-gia-tang-vn-index-giam-diem-manh-trong-phien-dau-tuan-208825.html",
-     "Thời báo Tài chính"
+     "Thanh khoản 22/12",
+     "14.559 tỷ",
+     "Giảm 1,11% so với phiên trước; thỏa thuận hơn 5.239 tỷ. VIX khớp hơn 33 triệu cổ phiếu, SSI 18,4 triệu, SHS 16,8 triệu.",
+     "https://www.vietnamplus.vn/chung-khoan-hoi-phuc-sau-5-phien-giam-lien-tiep-co-phieu-chung-khoan-khoi-sac-post1156167.vnp",
+     "Vietnam+"
+    ],
+    [
+     "Khối ngoại phiên 22/12",
+     "+385 tỷ (toàn thị trường)",
+     "HOSE mua ròng 360 tỷ, HNX 25 tỷ. Mua ròng mạnh nhất FPT (91,2 tỷ), VPB (80,8 tỷ), ACB (58 tỷ), SSI (53,2 tỷ); bán ròng VIC (50,6 tỷ), CTG (21,8 tỷ), BSR (21,2 tỷ).",
+     "https://cafef.vn/phien-22-12-khoi-ngoai-dao-chieu-mua-rong-gan-400-ty-dong-gom-manh-mot-co-phieu-hot-188261222151556006.chn",
+     "CafeF"
     ],
     [
      "Khối ngoại phiên 21/12",
      "−765 tỷ (HOSE)",
-     "Phần lớn qua thỏa thuận VJC. Bán ròng mạnh nhất VJC (−525 tỷ), HDB (−102 tỷ), TCB (−100 tỷ); mua ròng FPT (+114 tỷ), VNM (+100 tỷ), SSI (+48 tỷ). HNX bán ròng 4 tỷ.",
+     "Phần lớn qua thỏa thuận VJC (−525 tỷ); HDB −102 tỷ, TCB −100 tỷ; mua ròng FPT +114 tỷ, VNM +100 tỷ.",
      "https://thoibaotaichinhvietnam.vn/chung-khoan-ngay-21-12-ap-luc-ban-gia-tang-vn-index-giam-diem-manh-trong-phien-dau-tuan-208825.html",
-     "Thời báo Tài chính"
-    ],
-    [
-     "Khối ngoại phiên 18/12",
-     "+143 tỷ (toàn thị trường)",
-     "HOSE mua ròng 108 tỷ; mua ròng mạnh nhất ACB (+92,7 tỷ); bán ròng mạnh nhất VIC (−141,7 tỷ).",
-     "https://thoibaotaichinhvietnam.vn/chung-khoan-ngay-18-12-vn-index-dao-chieu-cuoi-phien-noi-dai-chuoi-giam-208732.html",
      "Thời báo Tài chính"
     ],
     [
      "Sự kiện tuần 21–25/12",
      "HNX phiên cuối 23/12",
-     "Phiên cuối của HNX là 23/12/2026; 299 mã chuyển sang HOSE từ 28/12/2026 (SSI).",
-     "https://thoibaotaichinhvietnam.vn/chung-khoan-ngay-18-12-vn-index-dao-chieu-cuoi-phien-noi-dai-chuoi-giam-208732.html",
-     "Thời báo Tài chính, SSI"
+     "Hôm nay 23/12 là phiên cuối của 299 cổ phiếu trên HNX; chuyển sang giao dịch trên HOSE từ 28/12.",
+     "https://www.vietnamplus.vn/chung-khoan-hoi-phuc-sau-5-phien-giam-lien-tiep-co-phieu-chung-khoan-khoi-sac-post1156167.vnp",
+     "Vietnam+"
     ]
    ],
    "note": {
     "h": "Gợi ý diễn giải",
     "li": [
-     "Phiên 21/12 giảm rộng (258 mã giảm/57 mã tăng) với thanh khoản tăng 9%: áp lực bán lan rộng, dẫn dắt bởi ngân hàng (VPB −4,3%, TCB −3,71%) và VHM, VCB.",
-     "Khối ngoại bán ròng 765 tỷ nhưng phần lớn là thỏa thuận VJC; khớp lệnh vẫn mua ròng FPT, VNM, SSI — cần tách riêng giao dịch thỏa thuận khi đọc dòng vốn.",
-     "Y tế, chăn nuôi, nước & môi trường là số ít ngành tăng: dòng tiền tìm đến nhóm phòng thủ trước kỳ chuyển sàn HNX."
+     "Cú rút chân về dưới 1.595 rồi hồi về 1.619 cho thấy vùng 1.600 có lực đỡ, nhưng độ rộng vẫn nghiêng về bên bán và thanh khoản giảm nên đà hồi chưa vững.",
+     "Khối ngoại quay lại mua ròng 385 tỷ, tập trung FPT, VPB, ACB, SSI — dòng vốn ngoại chọn lọc nhóm công nghệ, ngân hàng tư nhân và chứng khoán.",
+     "Nhóm chứng khoán dẫn sóng (BSI, FTS, TVS tăng trần) nhờ kỳ vọng dòng vốn ETF theo FTSE năm 2027; đây là kỳ vọng trung hạn, chưa phải dòng tiền thực."
     ]
    }
   },
@@ -146,7 +146,7 @@
   {
    "id": "m-ls",
    "t": "Lãi suất & tỷ giá trong nước",
-   "s": "Huy động, liên ngân hàng, USD/VND (cập nhật 17–22/12)",
+   "s": "Huy động, liên ngân hàng, USD/VND (cập nhật 18–22/12; số 23/12 chưa niêm yết)",
    "rows": [
     [
      "Lãi suất huy động 12 tháng (21/12)",
@@ -156,25 +156,32 @@
      "VietnamBiz"
     ],
     [
-     "Liên ngân hàng (17/12)",
-     "Qua đêm 2,16%",
-     "1 tuần 3,05%, 1 tháng 7,46%, 3 tháng 8,17%/năm: kỳ ngắn hạ nhiệt mạnh, kỳ dài vẫn cao.",
-     "https://vietstock.vn/2026/12/tuan-14-1812-nhnn-tiep-tuc-rut-rong-gan-15200-ty-lai-suat-lien-ngan-hang-qua-dem-giam-ve-2-757-1525674.htm",
-     "Vietstock"
+     "Liên ngân hàng (cuối tuần 18/12)",
+     "Qua đêm 1,5%",
+     "1 tuần 1,9%, 2 tuần 8,1%, 1 tháng 8,4%/năm: kỳ rất ngắn rẻ, nhưng kỳ vay vượt sang năm 2027 trên 8%.",
+     "https://cafef.vn/lai-suat-qua-dem-giam-sau-ve-15-cac-ngan-hang-van-phai-tra-lai-tren-8-de-co-von-qua-nam-moi-188261221105951309.chn",
+     "CafeF"
     ],
     [
      "OMO & bơm/hút ròng tuần 14–18/12",
-     "4,5% · rút ròng 15.169 tỷ",
-     "NHNN bơm mới 26.627 tỷ, đáo hạn 41.796 tỷ; lưu hành OMO khoảng 151.853 tỷ.",
-     "https://vietstock.vn/2026/12/tuan-14-1812-nhnn-tiep-tuc-rut-rong-gan-15200-ty-lai-suat-lien-ngan-hang-qua-dem-giam-ve-2-757-1525674.htm",
-     "Vietstock"
+     "4,5% · hút ròng ~15.170 tỷ",
+     "NHNN cho vay mới 26.627 tỷ, đáo hạn 41.797 tỷ; không phát hành tín phiếu.",
+     "https://cafef.vn/lai-suat-qua-dem-giam-sau-ve-15-cac-ngan-hang-van-phai-tra-lai-tren-8-de-co-von-qua-nam-moi-188261221105951309.chn",
+     "CafeF"
     ],
     [
      "Tỷ giá trung tâm (22/12)",
      "25.720",
-     "Giảm 5 đồng so với 25.725 ngày 21/12 (mức kỷ lục). Vietcombank mua 25.930 – bán 26.340 đồng/USD.",
-     "https://thuongtruong.com.vn/news/ty-gia-ngoai-te-hom-nay-2212-usd-suy-yeu-ty-gia-trung-tam-giam-5-dong-173538.html",
-     "Thương Trường"
+     "Giảm 5 đồng so với 25.725 ngày 21/12 (mức kỷ lục). Vietcombank bán ra 26.340 đồng/USD; DXY 106,12 (−0,17%).",
+     "https://index.vn/tin-tuc/ty-gia-ngay-hom-nay-22-12-2026-usd-ngan-hang-tang-dxy-dieu-chinh-ve-106-12-diem",
+     "Index.vn"
+    ],
+    [
+     "Triển vọng lãi suất 2027",
+     "Dư địa giảm hẹp",
+     "MBS: lãi suất cho vay có thể nhích lên nửa đầu 2027, chi phí vốn tăng đến nửa đầu 2027; TPS: giảm chậm, chọn lọc, phụ thuộc chính sách Mỹ và tỷ giá (22/12).",
+     "https://cafef.vn/lai-suat-nam-2027-co-con-du-dia-de-giam-188261222144419545.chn",
+     "CafeF"
     ],
     [
      "Dự báo USD/VND cuối 2026",
@@ -187,15 +194,15 @@
    "note": {
     "h": "Gợi ý diễn giải",
     "li": [
-     "Tỷ giá trung tâm đảo chiều giảm nhẹ sau đỉnh kỷ lục nhưng giá bán USD tại Vietcombank đã lên 26.340: áp lực tỷ giá cuối năm vẫn còn.",
-     "Lãi suất qua đêm giảm về khoảng 2% trong khi kỳ 1–3 tháng trên 7%: thanh khoản ngắn hạn dồi dào nhưng chi phí vốn dài hạn vẫn đắt."
+     "Lãi suất qua đêm chỉ 1,5% nhưng kỳ 2 tuần–1 tháng trên 8%: ngân hàng đang trả giá cao cho vốn qua năm mới, mặt bằng chi phí vốn chưa hạ.",
+     "Tỷ giá trung tâm giảm nhẹ sau đỉnh kỷ lục nhưng giá bán USD ngân hàng vẫn trên 26.300: áp lực tỷ giá cuối năm còn hiện hữu."
     ]
    }
   },
   {
    "id": "m-fed",
    "t": "Fed & kinh tế Mỹ",
-   "s": "FOMC 8–9/12/2026 và thị trường Mỹ phiên 21/12",
+   "s": "FOMC 8–9/12/2026, lợi suất 22/12 và PCE 23/12",
    "rows": [
     [
      "Lãi suất quỹ liên bang",
@@ -219,60 +226,60 @@
      "CNBC"
     ],
     [
-     "Lợi suất TPCP Mỹ 10 năm (21/12)",
-     "5,02%",
-     "Tăng từ 4,98% (18/12), vượt lại mốc 5%. Chỉ số Chicago Fed tháng 11 −0,15.",
-     "https://dailyletter.us/story/10-year-treasury-yield-closes-5-02-percent-chicago-fed-index-falls-minus-0",
-     "Daily Letter"
-    ],
-    [
-     "Dữ liệu sắp tới",
-     "PCE Mỹ 23/12",
-     "Thị trường chờ lạm phát PCE dự kiến công bố 23/12; DXY 106,15 (−0,03%), tăng 2,24% trong một tháng.",
-     "https://tuoitre.vn/gia-vang-hom-nay-22-12-vang-the-gioi-cham-day-gan-3-tuan-sjc-van-bat-dong-100261222064313666.htm",
-     "Tuổi Trẻ"
+     "Lợi suất TPCP Mỹ 10 năm (22/12)",
+     "5,022%",
+     "8h33 sáng 22/12 giờ New York (CNBC), từ 5,02% đóng cửa 21/12 (Bộ Tài chính Mỹ): giữ trên mốc 5%.",
+     "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-22-2026",
+     "The Mortgage Reports"
     ],
     [
      "Kỳ vọng FOMC tháng 1/2027",
-     "~83% khả năng tăng",
-     "Xác suất tăng lãi suất tháng 1/2027 giữ quanh 83% (21/12).",
-     "https://dailyletter.us/story/10-year-treasury-yield-closes-5-02-percent-chicago-fed-index-falls-minus-0",
-     "Daily Letter"
+     "~85% khả năng tăng",
+     "FedWatch: khoảng 85% khả năng tăng 0,25 điểm % vào tháng 1/2027 (21/12).",
+     "https://www.vietnamplus.vn/gia-vang-the-gioi-roi-gan-xuong-day-gan-ba-tuan-do-loi-suat-trai-phieu-my-tang-post1156033.vnp",
+     "Vietnam+"
+    ],
+    [
+     "Dữ liệu sắp tới",
+     "PCE, GDP Mỹ 23/12",
+     "Thu nhập & chi tiêu cá nhân (PCE), GDP, đơn hàng lâu bền công bố 8h30 sáng 23/12 giờ New York, tức 20h30 tối nay giờ Việt Nam.",
+     "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-22-2026",
+     "The Mortgage Reports"
     ]
    ],
    "note": {
     "h": "Gợi ý diễn giải",
     "li": [
      "Fed đang ở chu kỳ thắt chặt và thị trường đã tính trước lần tăng tháng 1/2027: USD mạnh, dòng vốn có xu hướng rút khỏi thị trường mới nổi.",
-     "Lợi suất 10 năm vượt 5% cùng dầu trên 90 $ khiến thị trường đặt cược Fed tiếp tục thắt chặt; báo cáo PCE 23/12 là phép thử kế tiếp."
+     "PCE tối nay là phép thử: số cao sẽ củng cố kịch bản tăng lãi suất tháng 1, gây áp lực lên vàng và tỷ giá; số thấp có thể giúp lợi suất hạ nhiệt."
     ]
    }
   },
   {
    "id": "m-dau",
    "t": "Giá dầu thế giới",
-   "s": "Brent, WTI chốt phiên 21/12 và kỳ điều hành xăng dầu 24/12",
+   "s": "Brent, WTI chốt 21/12, giao dịch sáng 22/12; kỳ điều hành xăng dầu 24/12",
    "rows": [
     [
      "Brent (chốt 21/12)",
      "90,61 $/thùng",
-     "+0,66% (Reuters); 7h10 sáng 22/12 giữ 90,61 $. Tăng khoảng 49% từ đầu năm.",
-     "https://vietnamnet.vn/gia-xang-dau-hom-nay-22-12-the-gioi-tang-trong-nuoc-dieu-chinh-2587338.html",
-     "VietNamNet"
+     "+0,66%; sáng 22/12 (giờ Ấn Độ) quanh 90,6 $ (−0,06%). Chưa có giá chốt phiên 22/12 trong lần cập nhật này.",
+     "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6",
+     "HDFC Sky, VietNamNet"
     ],
     [
      "WTI (chốt 21/12)",
      "81,94 $/thùng",
-     "+0,85%; 7h10 sáng 22/12 ở 81,8 $. Tăng hơn 43% từ đầu năm.",
-     "https://vietnamnet.vn/gia-xang-dau-hom-nay-22-12-the-gioi-tang-trong-nuoc-dieu-chinh-2587338.html",
-     "VietNamNet"
+     "+0,85%; sáng 22/12 quanh 81,6 $ (−0,1%).",
+     "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6",
+     "HDFC Sky"
     ],
     [
      "Nguyên nhân chính",
-     "Rủi ro nguồn cung Trung Đông",
-     "Tấn công tàu dầu và hạ tầng dầu khí ở Saudi Arabia, căng thẳng Houthi; lưu lượng qua eo Hormuz thấp hơn tháng 10–11, lấn át áp lực dư cung.",
-     "https://vietnamnet.vn/gia-xang-dau-hom-nay-22-12-the-gioi-tang-trong-nuoc-dieu-chinh-2587338.html",
-     "VietNamNet"
+     "Rủi ro Hormuz vs nguồn cung Saudi",
+     "Tàu hàng và tàu chở dầu bị tấn công ở eo Hormuz (21/12) đẩy lo ngại nguồn cung; xuất khẩu dầu Saudi tăng hạn chế đà lên. Dự trữ chiến lược Mỹ thấp nhất từ 1982.",
+     "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6",
+     "HDFC Sky"
     ],
     [
      "Xăng dầu trong nước (kỳ 17/12; kỳ tới 24/12)",
@@ -285,7 +292,7 @@
    "note": {
     "h": "Gợi ý diễn giải",
     "li": [
-     "Brent giữ trên 90 $ trong khi giá trong nước vừa giảm kỳ 17/12: kỳ điều hành 24/12 nhiều khả năng đảo chiều tăng nếu dầu giữ mức này.",
+     "Brent giữ quanh 90 $ trong khi giá trong nước vừa giảm kỳ 17/12: kỳ điều hành 24/12 nhiều khả năng đảo chiều tăng nếu dầu giữ mức này.",
      "Ngành chịu áp lực khi dầu tăng: hàng không, vận tải, nhựa/hóa chất đầu vào; hưởng lợi: thăm dò khai thác, dịch vụ dầu khí, vận tải dầu."
     ]
    }
@@ -293,28 +300,28 @@
   {
    "id": "m-vang",
    "t": "Vàng thế giới & trong nước",
-   "s": "Thế giới, SJC, chênh lệch (sáng 22/12), dự báo 2027",
+   "s": "Thế giới (4h30 23/12), SJC giá gần nhất, dự báo 2027",
    "rows": [
     [
-     "Vàng thế giới (6h30 22/12)",
-     "~3.624 $/oz",
-     "Giảm khoảng 35 $ trong 24 giờ; có lúc xuống 3.613 $, thấp nhất từ 2/12, do lợi suất Mỹ 10 năm vượt 5%.",
-     "https://tuoitre.vn/gia-vang-hom-nay-22-12-vang-the-gioi-cham-day-gan-3-tuan-sjc-van-bat-dong-100261222064313666.htm",
-     "Tuổi Trẻ"
+     "Vàng thế giới (4h30 23/12)",
+     "~3.609 $/oz",
+     "−0,17% so với hôm qua (Kitco). Phiên 21/12 giảm 1% về 3.619,62 $, có lúc 3.612,89 $ – thấp nhất từ 2/12 – do lợi suất Mỹ 10 năm vượt 5%.",
+     "https://congthuong.vn/gia-vang-hom-nay-23-12-vang-the-gioi-chuc-thung-day-485019.html",
+     "Công Thương, Vietnam+"
     ],
     [
-     "Vàng miếng SJC (sáng 22/12)",
-     "131,5 – 135,5 tr",
-     "Mua vào – bán ra, triệu đồng/lượng; không đổi hai phiên liên tiếp. Nhẫn SJC 131,3–135,3.",
-     "https://tuoitre.vn/gia-vang-hom-nay-22-12-vang-the-gioi-cham-day-gan-3-tuan-sjc-van-bat-dong-100261222064313666.htm",
-     "Tuổi Trẻ"
+     "Vàng miếng SJC (giá gần nhất, 4h30 23/12)",
+     "130,5 – 134,5 tr",
+     "Mua vào – bán ra, triệu đồng/lượng; giảm 1 triệu mỗi chiều so với sáng 22/12. Nhẫn SJC 130,3–134,3. Giá hôm nay thường niêm yết khoảng 8h30.",
+     "https://congthuong.vn/gia-vang-hom-nay-23-12-vang-the-gioi-chuc-thung-day-485019.html",
+     "Công Thương"
     ],
     [
      "Chênh lệch SJC – thế giới",
      "~20,3 tr/lượng",
-     "Thế giới quy đổi theo tỷ giá Vietcombank khoảng 115,2 triệu đồng/lượng (chưa thuế, phí).",
-     "https://tuoitre.vn/gia-vang-hom-nay-22-12-vang-the-gioi-cham-day-gan-3-tuan-sjc-van-bat-dong-100261222064313666.htm",
-     "Tuổi Trẻ"
+     "Thế giới quy đổi khoảng 114,2 triệu đồng/lượng (chưa thuế, phí).",
+     "https://congthuong.vn/gia-vang-hom-nay-23-12-vang-the-gioi-chuc-thung-day-485019.html",
+     "Công Thương"
     ],
     [
      "Hội đồng Vàng Thế giới (WGC) – triển vọng 2027",
@@ -327,8 +334,8 @@
    "note": {
     "h": "Gợi ý diễn giải",
     "li": [
-     "Vàng giảm khi lợi suất Mỹ vượt 5%; chuyên gia xem 3.613 $ là hỗ trợ ngắn hạn, thanh khoản mỏng dịp lễ có thể khuếch đại biến động.",
-     "Chênh lệch trong nước cao là rủi ro riêng với người mua vàng miếng; PNJ đã giảm khoảng 81% so với cuối tháng 6/2026 (Thương Trường) – cần đọc kỹ nguyên nhân trước khi nói về mã này."
+     "Vàng chịu sức ép khi lợi suất Mỹ trên 5% và kỳ vọng Fed tăng lãi suất tháng 1 lên ~85%; PCE tối nay có thể tạo biến động mạnh.",
+     "Chênh lệch SJC – thế giới vẫn khoảng 20 triệu/lượng: rủi ro riêng với người mua vàng miếng khi giá trong nước điều chỉnh theo thế giới."
     ]
    }
   }
@@ -336,62 +343,58 @@
  "overview": {
   "h": "Bức tranh chung trước khi đi vào từng ngành",
   "li": [
-   "VN-Index giảm 5,1% trong tháng 11, là tháng giảm thứ ba liên tiếp; lũy kế 11 tháng giảm 7,4% (VCI, 03/12). Phiên 21/12 đóng cửa 1.618,66 điểm (−1,50%), phiên giảm thứ năm liên tiếp (Thời báo Tài chính).",
+   "VN-Index giảm 5,1% trong tháng 11, là tháng giảm thứ ba liên tiếp; lũy kế 11 tháng giảm 7,4% (VCI, 03/12). Phiên 22/12 nhích lên 1.619,59 điểm (+0,06%), ngắt chuỗi 5 phiên giảm sau khi có lúc thủng 1.595 (Vietnam+).",
    "Các CTCK nhìn năm 2027 khá thận trọng ở nửa đầu năm: SHS định giá hợp lý VN-Index 1.900 điểm, vùng dao động cơ sở 1.550–1.950 (09/12). HSC cho rằng nửa cuối 2027 có thể là bước ngoặt nhờ dòng vốn liên quan FTSE và cơ chế CCP (08/12).",
    "Rủi ro lớn nhất: Mỹ đề xuất thuế Mục 301 tối đa 35% với Việt Nam (mức 20% nếu đạt thỏa thuận). Ngành chịu tác động mạnh nhất: dệt may, giày dép, thâm dụng lao động (VCI, SHS).",
-   "15/12: Việt Nam – Mỹ ký Tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng tại G20 (bản tin tự động 15/12) — cần theo dõi nội dung chi tiết vì liên quan trực tiếp đến mức thuế Mục 301.",
-   "Mặt bằng vốn còn đắt: lãi suất niêm yết thấp hơn thực tế, ngân hàng vẫn phát hành chứng chỉ tiền gửi và trái phiếu ở mức 8–10% (HSC, 08/12).",
-   "Dòng vốn ngoại: bán ròng kéo dài — tuần 7–11/12 khoảng 2.200 tỷ; phiên 18/12 mua ròng 143 tỷ, phiên 21/12 bán ròng 765 tỷ trên HOSE, chủ yếu thỏa thuận VJC (Thời báo Tài chính). Lũy kế năm khoảng 137.300 tỷ (bản tin tự động 11/12).",
-   "Sự kiện sàn: phiên cuối của HNX là 23/12/2026, 299 mã chuyển sang giao dịch trên HOSE từ 28/12/2026 (SSI); HoSE dự kiến đưa 131/412 mã vào bảng Chính từ 28/12 (bản tin tự động 16/12)."
+   "Mặt bằng vốn còn đắt: lãi suất liên ngân hàng kỳ 2 tuần–1 tháng trên 8% (CafeF, 18/12); MBS dự báo chi phí vốn còn tăng đến nửa đầu 2027 (CafeF, 22/12).",
+   "Dòng vốn ngoại đảo chiều liên tục: tuần 7–11/12 bán ròng khoảng 2.200 tỷ; 21/12 bán ròng 765 tỷ trên HOSE (chủ yếu thỏa thuận VJC), 22/12 mua ròng 385 tỷ, tập trung FPT, VPB, ACB, SSI (CafeF).",
+   "Môi trường quốc tế: Fed đã tăng lãi suất lên 4,00–4,25%, thị trường đặt ~85% khả năng tăng tiếp tháng 1/2027; lợi suất Mỹ 10 năm trên 5% — PCE công bố tối 23/12 giờ Việt Nam.",
+   "Sự kiện sàn: hôm nay 23/12 là phiên cuối của 299 cổ phiếu HNX, chuyển sang giao dịch trên HOSE từ 28/12/2026 (SSI, Vietnam+)."
   ]
  },
  "rec": {
   "energy": [
+   "22/12: dầu khí giảm sâu nhất thị trường — BSR −3,99% (lấy đi 0,84 điểm, bị khối ngoại bán ròng 21,2 tỷ), PVT −3,6%, PLX −1,4% (Vietnam+, CafeF).",
    "21/12: khai khoáng thuộc nhóm ngành giảm mạnh nhất phiên dù Brent chốt 90,61 $ (Thời báo Tài chính).",
    "18/12: dầu khí tăng mạnh, PVT và PVP tăng trần khi Brent vượt 90 $ (Thời báo Tài chính, VnBusiness)."
   ],
   "materials": [
    "21/12: hóa chất cơ bản thuộc nhóm giảm mạnh nhất (Thời báo Tài chính).",
-   "18/12: HPG nằm trong nhóm được khối ngoại mua ròng mạnh nhất (Thời báo Tài chính).",
-   "17/12: xây dựng & vật liệu +0,60%, là một trong hai ngành tăng (bản tin tự động)."
+   "18/12: HPG nằm trong nhóm được khối ngoại mua ròng mạnh nhất (Thời báo Tài chính)."
   ],
   "industrials": [
-   "21/12: khối ngoại bán ròng VJC 525 tỷ, phần lớn qua giao dịch thỏa thuận (Thời báo Tài chính).",
-   "17/12: GEE xuất hiện mẫu nến Shooting Star tại MA50, KL 2,6 lần TB20 (lên 67.500đ rồi đóng 63.900đ); khối ngoại mua ròng GMD khoảng 24 tỷ (bản tin tự động).",
-   "16/12: VJC thuộc nhóm VHM, VPL, VJC, TCB lấy đi 4,45 điểm; HVN ký thỏa thuận hơn 7 tỷ USD với đối tác Mỹ (bản tin tự động)."
+   "22/12: VJC −1,53% (lấy đi 0,33 điểm), GMD −1,05% (Vietnam+).",
+   "21/12: khối ngoại bán ròng VJC 525 tỷ, phần lớn qua giao dịch thỏa thuận (Thời báo Tài chính)."
   ],
   "discretionary": [
-   "18/12: phụ tùng ô tô và du lịch thuộc nhóm ngành giảm mạnh nhất (Thời báo Tài chính).",
-   "17/12: du lịch & giải trí −1,82%; VPL cùng VHM, MCH, TCB lấy đi 5,55 điểm (bản tin tự động).",
-   "16/12: du lịch & giải trí −3,15%; PNJ tăng trần phiên thứ 4 liên tiếp (bản tin tự động)."
+   "22/12: PNJ +3,01%, MWG +1,04%, FRT +0,82%; VPL góp +0,67 điểm cho VN-Index (Vietnam+).",
+   "18/12: phụ tùng ô tô và du lịch thuộc nhóm ngành giảm mạnh nhất (Thời báo Tài chính)."
   ],
   "staples": [
-   "21/12: khối ngoại mua ròng VNM 100 tỷ; chăn nuôi thuộc nhóm ít ỏi tăng điểm (Thời báo Tài chính).",
-   "17/12: ANV xuất hiện mẫu nến Dark Cloud Cover tại vùng đỉnh 60 phiên, MA200, KL 1,5 lần TB20; MCH thuộc nhóm kéo chỉ số giảm; VNM giao dịch không hưởng quyền cổ tức 1.500đ (bản tin tự động).",
-   "15/12: VHC xuất hiện mẫu nến Bullish Engulfing tại vùng đáy 60 phiên, MA50, KL 1,4 lần TB20 (bản tin tự động)."
+   "22/12: MCH tăng 3,1%, góp +0,97 điểm, dẫn đầu lực kéo chỉ số; khối ngoại mua ròng VNM, MSN, MCH từ 16–29,8 tỷ mỗi mã (Vietnam+, CafeF).",
+   "21/12: khối ngoại mua ròng VNM 100 tỷ; chăn nuôi thuộc nhóm ít ỏi tăng điểm (Thời báo Tài chính)."
   ],
   "health": [
    "21/12: y tế là nhóm tăng mạnh nhất trong phiên 31/35 ngành giảm (Thời báo Tài chính)."
   ],
   "financials": [
-   "21/12: ngân hàng giảm mạnh, VPB −4,3%, TCB −3,71%, LPB −3,51%, BID và VCB khoảng −3%, NVB giảm sàn; khối ngoại bán ròng HDB 102 tỷ, TCB 100 tỷ, mua ròng SSI 48 tỷ (Thời báo Tài chính).",
-   "18/12: khối ngoại mua ròng ACB 92,7 tỷ, BID; bán ròng MBB, TCB, SHB; dịch vụ tài chính thuộc nhóm giảm mạnh nhất (Thời báo Tài chính).",
-   "17/12: OCB xuất hiện mẫu nến Inverted Hammer tại vùng đáy 60 phiên, MA50, MA200, KL 1,3 lần TB20; khối ngoại bán ròng TCB, ACB; NCB phát hành riêng lẻ tăng thêm 33.000 tỷ vốn, BIDV nâng vốn điều lệ lên hơn 91.754 tỷ (bản tin tự động)."
+   "22/12: chứng khoán dẫn sóng — BSI, FTS, TVS tăng trần, CTS +5,53%, VIX +1,74%, SSI +1,68%; khối ngoại mua ròng SSI 53,2 tỷ, SHS 17,4 tỷ (Vietnam+, CafeF).",
+   "22/12: ngân hàng phân hóa — BAB +9,49%, KLB +5,71%, VPB +0,79%; BID, CTG, LPB, TCB giảm; khối ngoại mua ròng VPB 80,8 tỷ, ACB 58 tỷ, bán ròng CTG 21,8 tỷ (Vietnam+, CafeF).",
+   "21/12: ngân hàng giảm mạnh, VPB −4,3%, TCB −3,71%, LPB −3,51%, BID và VCB khoảng −3%; khối ngoại bán ròng HDB 102 tỷ, TCB 100 tỷ (Thời báo Tài chính)."
   ],
   "realestate": [
+   "22/12: DXG +2,93%, NVL +1,03%; VIC, VHM, KBC, KDH đứng giá; khối ngoại bán ròng VIC 50,6 tỷ (Vietnam+, CafeF).",
    "21/12: VHM nằm trong nhóm ảnh hưởng tiêu cực nhất; DXS −6,46%, TIG giảm sàn, DIG, TCH, KDH, DXG, HDC, BCM giảm trên 4% (Thời báo Tài chính).",
-   "18/12: VIC bị khối ngoại bán ròng 141,7 tỷ, VIC và VHM giảm nhẹ kéo chỉ số; VPI, DXG giảm hơn 4% (Thời báo Tài chính).",
-   "17/12: VHM cùng VPL, MCH, TCB lấy đi 5,55 điểm; khối ngoại bán ròng VIC (bản tin tự động)."
+   "18/12: VIC bị khối ngoại bán ròng 141,7 tỷ; VPI, DXG giảm hơn 4% (Thời báo Tài chính)."
   ],
   "it": [
+   "22/12: công nghệ tăng tốt nhất sàn — CMG +6,9%, ELC +5,4%, FPT +1,6%; FPT được khối ngoại mua ròng mạnh nhất 91,2 tỷ (Minh Tâm cuối phiên, CafeF).",
    "21/12: FPT được khối ngoại mua ròng mạnh nhất 114 tỷ (Thời báo Tài chính).",
-   "18/12: công nghệ thông tin thuộc nhóm giảm mạnh nhất dù FPT vẫn được khối ngoại mua ròng (Thời báo Tài chính).",
-   "17/12: FPT khớp 335 tỷ, được khối ngoại mua ròng 103,2 tỷ (bản tin tự động)."
+   "18/12: công nghệ thông tin thuộc nhóm giảm mạnh nhất dù FPT vẫn được khối ngoại mua ròng (Thời báo Tài chính)."
   ],
-  "comm": [
-   "16/12: truyền thông +0,94%, tăng mạnh nhất trong các ngành (bản tin tự động)."
-  ],
+  "comm": [],
   "utilities": [
+   "22/12: GAS +1,6%, góp +0,56 điểm, đi ngược đà giảm của nhóm dầu khí (Vietnam+, Minh Tâm cuối phiên).",
    "21/12: nước và môi trường thuộc nhóm tăng mạnh nhất (Thời báo Tài chính)."
   ]
  }
