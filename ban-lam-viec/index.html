@@ -267,7 +267,7 @@ document.getElementById("vi-mo").innerHTML=MM.map(m=>`
   <div class="rows">${m.rows.map(r=>`<div class="row"><div class="k">${r[0]}</div><div class="v">${r[1]}</div><div class="n">${r[2]} <a href="${r[3]}" target="_blank" rel="noopener">${r[4]}</a></div></div>`).join("")}</div>
   <div class="note"><b>${m.note.h}</b><ul>${m.note.li.map(x=>`<li>${x}</li>`).join("")}</ul></div>
  </div>
-</details>`).join("")+`<details class="p" id="m-ctck"><summary><div><h3>Báo cáo vĩ mô &amp; chiến lược của các CTCK</h3><small id="mc-s">Từ file tổng hợp của bạn</small></div></summary><div class="body"><div class="tools"><input id="qm" type="search" placeholder="Lọc: Morning Take, ETF, trái phiếu, CPI…" aria-label="Lọc báo cáo vĩ mô"></div><div id="mnotes"></div></div></details>`;
+</details>`).join("")+`<details class="p" id="m-tiente" open><summary><div><h3>Tiền tệ &amp; tỷ giá từ đầu năm 2026</h3><small>Lãi suất liên ngân hàng từng ngày, tỷ giá ngân hàng thương mại, tỷ giá trung tâm, bơm/hút OMO, hoán đổi ngoại tệ</small></div></summary><div class="body" id="tt-body"><p class="tag">Đang tải biểu đồ…</p></div></details><details class="p" id="m-ctck"><summary><div><h3>Báo cáo vĩ mô &amp; chiến lược của các CTCK</h3><small id="mc-s">Từ file tổng hợp của bạn</small></div></summary><div class="body"><div class="tools"><input id="qm" type="search" placeholder="Lọc: Morning Take, ETF, trái phiếu, CPI…" aria-label="Lọc báo cáo vĩ mô"></div><div id="mnotes"></div></div></details>`;
 document.getElementById("qm").addEventListener("input",()=>{lim=20;D&&drawMacroNotes()});
 if(LIVE){if(LIVE.updated)document.getElementById("upd").textContent="Số liệu vĩ mô cập nhật lúc "+LIVE.updated;if(LIVE.hero){document.getElementById("htitle").textContent=LIVE.hero.title;document.getElementById("kpis").innerHTML=LIVE.hero.kpis.map(k=>`<div class="kpi"><span>${esc(k.l)}</span><b>${esc(k.v)}</b><i class="${k.c==="u"?"u":"d"}">${esc(k.d)}</i></div>`).join("")}}}
 
@@ -421,9 +421,110 @@ function merge(parts){const S={},N=[],I=[],ks=new Set(),kn=new Set(),ki=new Set(
  Object.values(S).forEach(v=>{v.r.sort((a,b)=>b.d.localeCompare(a.d));const c=new Date(v.r[0].d);c.setMonth(c.getMonth()-6);const cs=c.toISOString().slice(0,10);v.r=v.r.filter(x=>x.d>=cs)});
  N.sort((a,b)=>b.d.localeCompare(a.d));I.sort((a,b)=>(b.m||0)-(a.m||0));
  return {stocks:S,notes:N,ins:I,meta:{files:[...new Set(files)]}}}
-getJ("live.json").catch(()=>null).then(l=>{LIVE=l;drawMacro();
+getJ("live.json").catch(()=>null).then(l=>{LIVE=l;drawMacro();getJ("ts.json").then(t=>drawTS(t)).catch(()=>{const b=document.getElementById("tt-body");if(b)b.innerHTML='<p class="tag">Chưa tải được dữ liệu biểu đồ. Hãy tải lại trang.</p>'});
  return getJ("manifest.json").then(m=>m.files).catch(()=>["data.json"])}).then(fs=>Promise.all(fs.map(f=>getJ(f).catch(()=>null)))).then(ps=>{D=merge(ps.filter(Boolean));drawSectors();drawMacroNotes();drawIns()}).catch(()=>{document.getElementById("sum").textContent="Không tải được dữ liệu báo cáo. Hãy tải lại trang."});
 }
 </script>
+<style>
+.tt-g{display:grid;gap:14px}
+.tt-c{background:var(--mist);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tt-c h4{margin:0;font:700 16px "Be Vietnam Pro",sans-serif}
+.tt-c .sub{color:var(--mute);font-size:13px;margin:2px 0 8px}
+.tt-lg{display:flex;flex-wrap:wrap;gap:6px 10px;margin:4px 0 6px}
+.tt-lg button{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:6px 10px;font-size:13px;min-height:36px}
+.tt-lg button[aria-pressed=false]{opacity:.4}
+.tt-lg i{width:14px;height:3px;border-radius:2px;display:inline-block}
+.tt-cv{position:relative}
+.tt-cv svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.tt-tip{position:absolute;top:4px;pointer-events:none;background:rgba(6,35,26,.96);border:1px solid rgba(127,224,181,.35);border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.45;white-space:nowrap;display:none;z-index:2}
+.tt-tip b{display:block;font-size:12px;color:var(--mute);font-weight:600}
+.tt-kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:2px 0 10px}
+.tt-kp div{background:var(--card);border-radius:10px;padding:8px 10px}
+.tt-kp span{display:block;font-size:12px;color:var(--mute)}
+.tt-kp b{font:800 19px "Be Vietnam Pro",sans-serif}
+.tt-t{width:100%;border-collapse:collapse;font-size:14px}
+.tt-t th,.tt-t td{text-align:start;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+.tt-t th{color:var(--mute);font-weight:600;font-size:12px}
+.tt-t td.n{text-align:end;font-weight:700;white-space:nowrap}
+.tt-src{color:var(--mute);font-size:12px;margin-top:8px}
+.tt-src a{font-size:12px}
+@media(min-width:980px){.tt-g{grid-template-columns:1fr 1fr}.tt-c.w{grid-column:1/-1}}
+</style>
+<script>
+const TTE=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const TTF=(n,d=0)=>n==null||isNaN(n)?"–":Number(n).toLocaleString("vi-VN",{minimumFractionDigits:d,maximumFractionDigits:d});
+const TTD=s=>{const [y,m,d]=s.split("-");return `${d}/${m}`};
+function ttChart(host,{rows,series,unit="",dec=0,h=250,dots=null,bars=null,zero=false}){
+ const st=series.map(()=>true);
+ const lg=document.createElement("div");lg.className="tt-lg";
+ series.forEach((s,i)=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed","true");b.innerHTML=`<i style="background:${s.c}${s.dash?";background:repeating-linear-gradient(90deg,"+s.c+" 0 4px,transparent 4px 7px)":""}"></i>${s.n}`;b.onclick=()=>{st[i]=!st[i];b.setAttribute("aria-pressed",st[i]);draw()};lg.appendChild(b)});
+ const cv=document.createElement("div");cv.className="tt-cv";const tip=document.createElement("div");tip.className="tt-tip";
+ host.append(lg,cv);
+ const t0=+new Date(rows[0].d),t1=+new Date(rows[rows.length-1].d);
+ let W=0;
+ function draw(){
+  W=Math.max(300,cv.clientWidth||600);const H=h,L=W<500?44:56,R=10,T=10,B=26,iw=W-L-R,ih=H-T-B;
+  let vals=[];series.forEach((s,i)=>{if(st[i])rows.forEach(r=>{if(r[s.k]!=null)vals.push(r[s.k])})});
+  if(dots)dots.forEach(p=>vals.push(p[1]));if(bars)bars.forEach(p=>vals.push(p[1]));
+  if(!vals.length){cv.innerHTML='<p class="tag">Chọn ít nhất một đường.</p>';return}
+  let lo=Math.min(...vals),hi=Math.max(...vals);if(zero){lo=Math.min(0,lo);hi=Math.max(0,hi)}
+  const pad=(hi-lo)*.08||1;lo-=pad;hi+=pad;
+  const stp=(()=>{const r=(hi-lo)/5,p=Math.pow(10,Math.floor(Math.log10(r))),m=r/p;return (m<1.5?1:m<3?2:m<7?5:10)*p})();
+  const x=t=>L+(t-t0)/(t1-t0||1)*iw,y=v=>T+(hi-v)/(hi-lo)*ih;
+  let g="";for(let v=Math.ceil(lo/stp)*stp;v<=hi;v+=stp){g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(255,255,255,.08)"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="#A9C6B9">${TTF(Math.abs(v)<stp/1e3?0:v,stp<1?1:0)}</text>`}
+  if(zero)g+=`<line x1="${L}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="rgba(255,255,255,.35)"/>`;
+  for(let m=0;m<12;m++){const t=+new Date(2026,m,1);if(t<t0||t>t1)continue;const xx=x(t);g+=`<line x1="${xx}" x2="${xx}" y1="${T}" y2="${T+ih}" stroke="rgba(255,255,255,.05)"/>`;if(W>=500||m%2==0)g+=`<text x="${xx+3}" y="${H-8}" font-size="11" fill="#A9C6B9">T${m+1}</text>`}
+  let ln="";
+  if(bars){const bw=Math.max(4,iw/70);bars.forEach(p=>{const xx=x(+new Date(p[0])),v=p[1],y0=y(0),yy=y(v);ln+=`<rect x="${xx-bw/2}" y="${Math.min(y0,yy)}" width="${bw}" height="${Math.max(1,Math.abs(yy-y0))}" rx="2" fill="${v>=0?"#7FE0B5":"#FF6B5E"}" opacity=".85"/>`})}
+  series.forEach((s,i)=>{if(!st[i])return;let d="",on=false;rows.forEach(r=>{const v=r[s.k];if(v==null){on=false;return}const X=x(+new Date(r.d)).toFixed(1),Y=y(v).toFixed(1);d+=(on?"L":"M")+X+","+Y;on=true});ln+=`<path d="${d}" fill="none" stroke="${s.c}" stroke-width="${s.w||2}" ${s.dash?'stroke-dasharray="5 4"':""} stroke-linejoin="round"/>`});
+  if(dots)dots.forEach(p=>{ln+=`<circle cx="${x(+new Date(p[0]))}" cy="${y(p[1])}" r="4" fill="#F2FAF6" stroke="#06231A" stroke-width="1.5"/>`});
+  cv.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${series.map(s=>s.n).join(", ")}">${g}${ln}<line id="hx" y1="${T}" y2="${T+ih}" stroke="rgba(242,250,246,.5)" stroke-dasharray="3 3" style="display:none"/><rect x="${L}" y="${T}" width="${iw}" height="${ih}" fill="transparent"/></svg>`;cv.appendChild(tip);
+  const svg=cv.querySelector("svg"),hx=svg.querySelector("#hx");
+  const pts=dots||bars?[...(dots||[]),...(bars||[])]:null;
+  function mv(ev){const r=svg.getBoundingClientRect(),px=(ev.clientX-r.left)*W/r.width;if(px<L||px>W-R){out();return}
+   const t=t0+(px-L)/iw*(t1-t0);let best=rows[0],bd=1e18;rows.forEach(rr=>{const dd=Math.abs(+new Date(rr.d)-t);if(dd<bd){bd=dd;best=rr}});
+   let extra="";if(pts){let bp=null,bpd=5*864e5;pts.forEach(p=>{const dd=Math.abs(+new Date(p[0])-t);if(dd<bpd){bpd=dd;bp=p}});if(bp)extra=`<br>${bp[2]||""}: <b style="display:inline;color:var(--ink);font-size:13px">${TTF(bp[1])} ${unit}</b>`}
+   const xx=x(+new Date(best.d));hx.setAttribute("x1",xx);hx.setAttribute("x2",xx);hx.style.display="";
+   tip.innerHTML=`<b>${TTD(best.d)}/2026</b>`+series.map((s,i)=>st[i]&&best[s.k]!=null?`<span style="color:${s.c}">●</span> ${s.n}: ${TTF(best[s.k],dec)}${unit?" "+unit:""}`:"").filter(Boolean).join("<br>")+extra;
+   tip.style.display="block";const tw=tip.offsetWidth,cw=cv.clientWidth,pxs=xx*cw/W;tip.style.left=Math.min(Math.max(0,pxs+12),cw-tw)+"px";}
+  function out(){tip.style.display="none";hx.style.display="none"}
+  svg.addEventListener("pointermove",mv);svg.addEventListener("pointerdown",mv);svg.addEventListener("pointerleave",out);
+ }
+ draw();let rt;new ResizeObserver(()=>{if(Math.abs((cv.clientWidth||0)-W)>8){clearTimeout(rt);rt=setTimeout(draw,120)}}).observe(cv);
+}
+function drawTS(T){
+ const b=document.getElementById("tt-body");if(!b||!T)return;
+ const fx=T.fx,ib=T.ib,o=T.omo,L=fx[fx.length-1],LI=ib[ib.length-1];
+ const c0=fx.find(r=>r.c!=null),vc0=fx.find(r=>r.vs!=null);
+ const ofc=T.central_official||[],lastC=ofc[ofc.length-1];
+ b.innerHTML=`<p class="tag">Cập nhật ${TTE(T.updated||"")}. Chạm hoặc rê chuột lên biểu đồ để xem số từng ngày; bấm tên đường để ẩn/hiện.</p>
+ <div class="tt-g">
+  <div class="tt-c w" id="tt-ib"><h4>Lãi suất liên ngân hàng VND theo ngày</h4><div class="sub">Lãi suất bình quân (%/năm) NHNN công bố cho từng ngày áp dụng</div>
+   <div class="tt-kp"><div><span>Qua đêm (${TTD(LI.d)})</span><b>${TTF(LI.on,2)}%</b></div><div><span>1 tuần</span><b>${TTF(LI.w1,2)}%</b></div><div><span>1 tháng</span><b>${TTF(LI.m1,2)}%</b></div><div><span>3 tháng</span><b>${TTF(LI.m3,2)}%</b></div><div><span>Doanh số qua đêm</span><b>${TTF(LI.vol/1000)} nghìn tỷ</b></div></div>
+   <div class="ch"></div><div class="tt-src">Nguồn: <a href="https://sbv.gov.vn/vi/l%C3%A3i-su%E1%BA%A5t-th%E1%BB%8B-tr%C6%B0%E1%BB%9Dng-li%C3%AAn-ng%C3%A2n-h%C3%A0ng" target="_blank" rel="noopener">NHNN – Lãi suất thị trường liên ngân hàng</a>. Mỗi ngày là “ngày áp dụng” theo NHNN; ngày nghỉ lễ không có số.</div></div>
+  <div class="tt-c" id="tt-bank"><h4>Tỷ giá USD tại ngân hàng thương mại</h4><div class="sub">Giá mua vào (tiền mặt) và bán ra, VND/USD</div>
+   <div class="tt-kp"><div><span>VCB mua / bán (${TTD(L.d)})</span><b>${TTF(L.vb)} / ${TTF(L.vs)}</b></div><div><span>BIDV mua / bán</span><b>${TTF(L.bb)} / ${TTF(L.bs)}</b></div><div><span>VCB bán so với đầu năm</span><b>${TTF(L.vs-vc0.vs)} đ</b></div></div>
+   <div class="ch"></div><div class="tt-src">Nguồn: bảng tỷ giá Vietcombank và BIDV qua dữ liệu thị trường SSI (iBoard). Chỉ lấy ngày làm việc.</div></div>
+  <div class="tt-c" id="tt-sbv"><h4>Tỷ giá trung tâm và giá mua/bán của NHNN</h4><div class="sub">VND/USD. Chấm trắng là tỷ giá trung tâm NHNN công bố</div>
+   <div class="tt-kp"><div><span>Trung tâm (${lastC?TTE(lastC[0].split("-").reverse().slice(0,2).join("/")):""})</span><b>${lastC?TTF(lastC[1]):"–"}</b></div><div><span>NHNN mua / bán</span><b>${TTF(L.sb)} / ${TTF(L.ss)}</b></div><div><span>Trung tâm so với đầu năm</span><b>${lastC&&c0?(lastC[1]-c0.c>0?"+":"")+TTF(lastC[1]-c0.c)+" đ":"–"}</b></div></div>
+   <div class="ch"></div><div class="tt-src">Nguồn: <a href="https://sbv.gov.vn/vi/t%E1%BB%B7-gi%C3%A1" target="_blank" rel="noopener">NHNN – Tỷ giá</a> và dữ liệu SSI. Đường trung tâm hằng ngày được tính lại từ giá bán của NHNN (bằng trần +5% trừ 50 đồng), lệch tối đa khoảng 10 đồng và có ngày chậm 1 phiên so với số công bố. Dữ liệu NHNN mua/bán thiếu từ 01/12 đến 18/12 nên đoạn này được nối thẳng.</div></div>
+  <div class="tt-c w" id="tt-omo"><h4>Bơm/hút tiền qua thị trường mở (OMO)</h4><div class="sub">Cột: bơm ròng (xanh) / hút ròng (đỏ) theo tuần. Chấm trắng: dư nợ OMO lưu hành. Đơn vị: tỷ đồng</div>
+   <div class="tt-kp"><div><span>Dư nợ lưu hành (${TTE(o.out[o.out.length-1][0].split("-").reverse().slice(0,2).join("/"))})</span><b>${TTF(o.out[o.out.length-1][1]/1000)} nghìn tỷ</b></div><div><span>Đỉnh trong năm (06/02)</span><b>${TTF(480014/1000)} nghìn tỷ</b></div><div><span>Phiên ${TTE(o.last.d)}: trúng thầu</span><b>${TTF(o.last.total,0)} tỷ</b></div><div><span>Lãi suất OMO</span><b>${TTF(o.last.rate,1)}%</b></div></div>
+   <div class="ch"></div>
+   <details><summary style="cursor:pointer;color:var(--g);font-weight:600;padding:8px 0;min-height:44px">Xem bảng bơm/hút ròng theo tuần</summary><div class="scroll"><table class="tt-t"><thead><tr><th>Tuần</th><th style="text-align:end">Bơm (+) / hút (−) ròng</th><th>Nguồn</th></tr></thead><tbody>${o.net.slice().reverse().map(r=>`<tr><td>${TTE(r[0])}</td><td class="n" style="color:${r[2]>=0?"var(--up)":"var(--dn)"}">${r[2]>0?"+":""}${TTF(r[2])}</td><td>${TTE(r[3])}</td></tr>`).join("")}${o.month.map(r=>`<tr><td><b>${TTE(r[0])}</b> (cả kỳ)</td><td class="n" style="color:${r[1]>=0?"var(--up)":"var(--dn)"}">${r[1]>0?"+":""}${TTF(r[1])}</td><td>${TTE(r[2])}</td></tr>`).join("")}</tbody></table></div></details>
+   <div class="tt-src">NHNN chỉ công bố kết quả từng phiên, không có bảng lũy kế, nên số theo tuần và dư nợ lấy từ các bài báo tổng hợp (ghi tên từng nguồn; “≈” là số làm tròn). Kết quả phiên mới nhất: <a href="${o.last.src}" target="_blank" rel="noopener">NHNN – Nghiệp vụ thị trường mở</a> (${o.last.rows.map(r=>r[0]+" "+TTF(r[1],2)+" tỷ").join(", ")}).</div></div>
+  <div class="tt-c w" id="tt-swap"><h4>Hoán đổi ngoại tệ USD/VND (FX swap) của NHNN trong năm</h4><div class="sub">NHNN mua USD giao ngay, bán lại USD kỳ hạn: các ngân hàng nhận VND trong một thời gian</div>
+   <div class="scroll"><table class="tt-t"><thead><tr><th>Ngày</th><th>Kỳ hạn</th><th>Quy mô</th><th>Ghi chú</th><th>Nguồn</th></tr></thead><tbody>${T.swap.slice().reverse().map(r=>`<tr><td style="white-space:nowrap">${TTE(r[0])}</td><td style="white-space:nowrap">${TTE(r[1])}</td><td>${TTE(r[2])}</td><td>${TTE(r[3])}</td><td><a href="${r[4]}" target="_blank" rel="noopener">${TTE(r[5])}</a></td></tr>`).join("")}</tbody></table></div>
+   <div class="tt-src">NHNN không đăng lịch sử hoán đổi trên website; danh sách tổng hợp từ báo chí, “—” là bài báo không nêu quy mô.</div></div>
+ </div>`;
+ ttChart(b.querySelector("#tt-ib .ch"),{rows:ib,dec:2,unit:"%",h:270,series:[{k:"on",n:"Qua đêm",c:"#7FE0B5"},{k:"w1",n:"1 tuần",c:"#FFD166"},{k:"m1",n:"1 tháng",c:"#FF8A80"},{k:"m3",n:"3 tháng",c:"#9DB8FF",dash:1}]});
+ ttChart(b.querySelector("#tt-bank .ch"),{rows:fx.filter(r=>r.vs!=null||r.bs!=null),series:[{k:"vs",n:"VCB bán",c:"#FF8A80"},{k:"vb",n:"VCB mua",c:"#7FE0B5"},{k:"bs",n:"BIDV bán",c:"#FFD166",dash:1},{k:"bb",n:"BIDV mua",c:"#9DB8FF",dash:1}]});
+ ttChart(b.querySelector("#tt-sbv .ch"),{rows:fx.filter(r=>r.ss!=null),series:[{k:"ss",n:"NHNN bán",c:"#FF8A80"},{k:"c",n:"Trung tâm (tính lại)",c:"#F2FAF6",w:2.5},{k:"sb",n:"NHNN mua",c:"#7FE0B5"}],dots:ofc.map(p=>[p[0],p[1],"Trung tâm NHNN công bố"])});
+ const days=[];for(let t=+new Date("2026-01-01");t<=+new Date(fx[fx.length-1].d);t+=864e5)days.push({d:new Date(t).toISOString().slice(0,10)});
+ ttChart(b.querySelector("#tt-omo .ch"),{rows:days,series:[],unit:"tỷ",zero:true,h:260,bars:o.net.map(r=>[r[1],r[2],"Bơm/hút ròng tuần "+r[0]]),dots:o.out.map(r=>[r[0],r[1],"Dư nợ lưu hành ("+r[2]+")"])});
+ b.querySelector("#tt-omo .tt-lg").innerHTML='<span class="tag" style="margin:0">▮ xanh: bơm ròng · ▮ đỏ: hút ròng · ● dư nợ lưu hành</span>';
+}
+</script>
+
 </body>
 </html>
