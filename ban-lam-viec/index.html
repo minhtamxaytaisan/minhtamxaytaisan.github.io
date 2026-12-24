@@ -64,6 +64,7 @@ button{font:inherit;cursor:pointer}
 </style>
 <nav class="bar">
   <div class="wrap" role="tablist">
+    <button class="tab" role="tab" id="t-nhip-dap" data-v="nhip-dap">Nhịp đập thị trường</button>
     <button class="tab" role="tab" id="t-vi-mo" data-v="vi-mo">Vĩ mô</button>
     <button class="tab" role="tab" id="t-nganh" data-v="nganh">Ngành &amp; cổ phiếu</button>
     <button class="tab" role="tab" id="t-noi-bo" data-v="noi-bo">Giao dịch nội bộ</button>
@@ -96,6 +97,27 @@ summary small{color:var(--mute);font-size:13px;display:block;margin-top:2px}
 @media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}.row .v{text-align:start}}
 </style>
 <main class="wrap">
+  <section id="nhip-dap" hidden>
+    <style>
+    .nd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:20px;align-items:start}
+    @media(max-width:860px){.nd{grid-template-columns:minmax(0,1fr)}}
+    .nd img{width:100%;border-radius:14px;border:1px solid var(--line);background:#fff;display:block}
+    .nd aside{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+    .nd aside h3{font-size:20px;margin-bottom:6px}
+    .nd aside p{margin:0 0 12px;color:var(--mute);font-size:15px}
+    .nd .dl{display:inline-block;background:var(--g);color:#00422A;font-weight:700;text-decoration:none;border-radius:999px;padding:10px 18px;min-height:44px}
+    </style>
+    <div class="nd">
+      <img id="nd-img" src="nhip-dap.png" alt="Ảnh bản tin Nhịp đập thị trường mới nhất của Minh Tâm - Xây Tài Sản">
+      <aside>
+        <h3>Nhịp đập thị trường</h3>
+        <p id="nd-ngay">Bản tin sáng mới nhất.</p>
+        <p id="nd-tit"></p>
+        <a class="dl" href="nhip-dap.png" target="_blank" rel="noopener">Mở ảnh cỡ lớn</a>
+        <p style="margin-top:12px;font-size:13px">Mỗi sáng thay bằng bản mới, bản cũ được gỡ.</p>
+      </aside>
+    </div>
+  </section>
   <section id="vi-mo" hidden></section>
   <section id="nganh" hidden>
     <style>
@@ -383,9 +405,10 @@ const setAll=v=>document.querySelectorAll("main section:not([hidden]) details").
 document.getElementById("openAll").onclick=()=>setAll(true);
 document.getElementById("closeAll").onclick=()=>setAll(false);
 
-const V=["vi-mo","nganh","noi-bo"];
-function show(){const h=location.hash.slice(1),v=V.includes(h)?h:"vi-mo";
+const V=["nhip-dap","vi-mo","nganh","noi-bo"];
+function show(){const h=location.hash.slice(1),v=V.includes(h)?h:"nhip-dap";
  V.forEach(id=>{document.getElementById(id).hidden=id!==v;document.getElementById("t-"+id).setAttribute("aria-selected",id===v)})}
+fetch("nhip-dap.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{document.getElementById("nd-ngay").textContent="Bản tin sáng "+j.ngay+" · "+j.phien;document.getElementById("nd-tit").textContent=j.tieu_de;document.getElementById("nd-img").src="nhip-dap.png?v="+encodeURIComponent(j.ngay)}).catch(()=>{});
 document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{location.hash=t.dataset.v;show()});
 window.addEventListener("hashchange",show);show();
 
