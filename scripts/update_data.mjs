@@ -289,6 +289,43 @@ export async function dnseBars(sym, fromSec) {
     .filter((b) => b[4] != null).sort((a, b) => (a[0] < b[0] ? -1 : 1));
 }
 
+// Giá theo ngày từ SSI (API v3). Khoá đọc từ GitHub Secrets, không ghi vào mã nguồn hay log.
+// Tài liệu: https://developers.ssi.com.vn/docs/getting-started/first-api-call
+const SSI = 'https://api.ssi.com.vn/api/v3';
+let ssiTok = null, ssiOff = '';
+export const hasSsi = () => !!(process.env.SSI_API_KEY && process.env.SSI_API_SECRET) && !ssiOff;
+async function ssiToken() {
+  if (ssiTok && ssiTok.exp - Date.now() > 60e3) return ssiTok.t;
+  const r = await fetch(SSI + '/auth/token', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ apiKey: process.env.SSI_API_KEY, apiSecret: process.env.SSI_API_SECRET }) });
+  if (!r.ok) { if (r.status >= 400 && r.status < 500 && r.status !== 429) ssiOff = 'SSI từ chối khoá, HTTP ' + r.status; throw new Error('SSI đăng nhập HTTP ' + r.status); }
+  const j = await r.json();
+  if (!j?.accessToken) throw new Error('SSI không trả token');
+  ssiTok = { t: j.accessToken, exp: Number(j.expiresAt) || Date.now() + 10 * 60e3 };
+  return ssiTok.t;
+}
+export async function ssiBars(sym, fromDate, toDate) {
+  const q = new URLSearchParams({ symbol: sym, from: fromDate, to: toDate, timeFrame: '1d', pageIndex: '1', pageSize: '100' });
+  const r = await fetch(`${SSI}/data/ohlc?${q}`, { headers: { accept: 'application/json', authorization: 'Bearer ' + await ssiToken() } });
+  if (r.status === 429) { const w = Number(r.headers.get('x-ratelimit-reset')); if (w > 0 && w < 120) await sleep(w * 1000); throw new Error('SSI 429'); }
+  if (!r.ok) throw new Error('SSI HTTP ' + r.status);
+  const a = (await r.json())?.data;
+  if (!Array.isArray(a) || !a.length) throw new Error('SSI không có dữ liệu');
+  const day = (x) => { const m = String(x).match(/^(\d{2})\/(\d{2})\/(\d{4})/); return m ? `${m[3]}-${m[2]}-${m[1]}` : String(x).slice(0, 10); };
+  const k = Math.max(...a.map((x) => Number(x.close) || 0)) < 1000 ? 1000 : 1;
+  const n = (x) => (isNum(x) ? Math.round(Number(x) * k * 100) / 100 : null);
+  return a.map((x) => [day(x.tradingDate), n(x.open) ?? n(x.close), n(x.high) ?? n(x.close), n(x.low) ?? n(x.close), n(x.close), Number(x.volume) || 0])
+    .filter((b) => /^\d{4}-\d{2}-\d{2}$/.test(b[0]) && b[4] > 0).sort((x, y) => (x[0] < y[0] ? -1 : 1));
+}
+// Chỉ ghép khi các phiên trùng ngày khớp nhau (lệch dưới 0,6%), để không trộn giá đã và chưa điều chỉnh quyền
+export function joinSsi(base, add) {
+  const m = new Map(base.map((b) => [b[0], b[4]])), same = add.filter((b) => m.has(b[0]));
+  const last = base.at(-1)?.[0] || '', past = same.filter((b) => b[0] < last);
+  if (past.length < 3) return { ok: false, why: 'SSI: quá ít phiên trùng để đối chiếu' };
+  const bad = past.filter((b) => Math.abs(b[4] / m.get(b[0]) - 1) > 0.006);
+  if (bad.length) return { ok: false, why: `SSI lệch ${bad.length}/${past.length} phiên, có thể do điều chỉnh quyền` };
+  return { ok: true, bars: mergeBars(base, add.filter((b) => b[0] >= last)) };
+}
+
 async function retry(fn, tries = 3) {
   let err;
   for (let i = 0; i < tries; i++) {
@@ -396,6 +433,11 @@ async function main() {
 
     // 3) giá + BCTC
     const day = Math.floor(Date.now() / 86400e3);
+    const ymd = (ms) => new Date(ms + 7 * 3600e3).toISOString().slice(0, 10); let ssiCount = 0;
+    const withSsi = async (t, base) => {
+      const j = joinSsi(base, await retry(() => ssiBars(t, ymd(Date.now() - 40 * 86400e3), ymd(Date.now())), 2));
+      if (!j.ok) throw new Error(j.why); ssiCount++; return j.bars;
+    };
     const core = new Set(TICKERS);
     let finCount = 0, pxCount = 0;
     await pool(codes, WORKERS, async (t, k) => {
@@ -410,13 +452,18 @@ async function main() {
         try {
           const same = fresh && old.src === 'dnse';
           const nb = await retry(() => dnseBars(t, same ? Math.floor(Date.now() / 1000) - 40 * 86400 : Math.floor(Date.parse('2010-01-01') / 1000)));
-          bars = same ? mergeBars(old.bars, nb) : nb; rec.src = 'dnse';
+          bars = same ? mergeBars(old.bars, nb) : nb; rec.src = 'dnse'; rec.px = 'dnse';
+          // Mã cốt lõi: phiên gần nhất lấy theo SSI nếu có khoá và số liệu khớp
+          if (core.has(t) && hasSsi()) { try { bars = await withSsi(t, bars); rec.px = 'ssi'; } catch (x) { errors[t + '_ssi'] = String(x.message || x).slice(0, 120); } }
         } catch (e) {
           errors[t + '_dnse'] = String(e.message || e).slice(0, 120);
+          if (hasSsi() && old.src === 'dnse' && fresh) { try { bars = await withSsi(t, old.bars); rec.src = 'dnse'; rec.px = 'ssi'; } catch (x) { errors[t + '_ssi'] = String(x.message || x).slice(0, 120); } }
+          if (!bars.length) {
           const fb = fresh && old.src !== 'dnse';
           let raw; try { raw = await retry(() => st.history(fb ? '1mo' : 'max')); } catch { raw = await retry(() => st.history('5y')); }
           if (k < 2) debug[t + '_hist'] = clip(Array.isArray(raw) ? raw.slice(-2) : raw);
-          bars = toBars(raw); if (fb) bars = mergeBars(old.bars, bars); rec.src = 'vietcap';
+          bars = toBars(raw); if (fb) bars = mergeBars(old.bars, bars); rec.src = 'vietcap'; rec.px = 'vietcap';
+          }
         }
         if (bars.length) { rec.bars = compactBars(bars); pxCount++; }
       } catch (e) { errors[t] = 'giá: ' + String(e.message || e).slice(0, 150); }
@@ -436,7 +483,7 @@ async function main() {
       }
       if (k % 100 === 0) console.log(`[${k}/${codes.length}] ${t} · ${Math.round((Date.now() - T0) / 60000)} phút`);
     });
-    debug.pxCount = pxCount; debug.finCount = finCount;
+    debug.pxCount = pxCount; debug.ssi = ssiOff || (hasSsi() ? `đã dùng cho ${ssiCount} mã` : 'chưa có khoá'); debug.finCount = finCount;
   }
 
   // 4) trung vị theo ngành + file tổng hợp số liệu quý

@@ -44,6 +44,9 @@ jobs:
         run: npm install --no-save --ignore-scripts vnstock-js
       - name: Lay so lieu
         if: github.event_name != 'push'
+        env:
+          SSI_API_KEY: ${{ secrets.SSI_API_KEY }}
+          SSI_API_SECRET: ${{ secrets.SSI_API_SECRET }}
         run: node scripts/update_data.mjs --mode=${{ inputs.mode || 'daily' }}
       - name: Luu so lieu cho lan sau
         if: github.event_name != 'push'
