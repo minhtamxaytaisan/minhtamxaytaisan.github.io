@@ -424,6 +424,7 @@ function show(){const h=location.hash.slice(1),v=V.includes(h)?h:"nhip-dap";
 fetch("nhip-dap.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{document.getElementById("nd-ngay").textContent="Bản tin sáng "+j.ngay+" · "+j.phien;document.getElementById("nd-tit").textContent=j.tieu_de;document.getElementById("nd-img").src="nhip-dap.png?v="+encodeURIComponent(j.ngay)}).catch(()=>{});
 fetch("cuoi-phien.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{document.getElementById("cp-ngay").textContent="Bản tin cuối phiên "+j.ngay;document.getElementById("cp-tit").textContent=j.tieu_de;document.getElementById("cp-img").src="cuoi-phien.png?v="+encodeURIComponent(j.v||j.ngay)}).catch(()=>{});
 document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{location.hash=t.dataset.v;show()});
+const padTop=()=>{document.documentElement.style.scrollPaddingTop=(document.querySelector("nav.bar").offsetHeight+12)+"px"};padTop();window.addEventListener("resize",padTop);
 window.addEventListener("hashchange",show);show();
 
 const getJ=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()});
