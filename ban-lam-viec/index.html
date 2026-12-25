@@ -65,6 +65,7 @@ button{font:inherit;cursor:pointer}
 <nav class="bar">
   <div class="wrap" role="tablist">
     <button class="tab" role="tab" id="t-nhip-dap" data-v="nhip-dap">Nhịp đập thị trường</button>
+    <button class="tab" role="tab" id="t-cuoi-phien" data-v="cuoi-phien">Cập nhật phiên giao dịch</button>
     <button class="tab" role="tab" id="t-vi-mo" data-v="vi-mo">Vĩ mô</button>
     <button class="tab" role="tab" id="t-nganh" data-v="nganh">Ngành &amp; cổ phiếu</button>
     <button class="tab" role="tab" id="t-noi-bo" data-v="noi-bo">Giao dịch nội bộ</button>
@@ -115,6 +116,18 @@ summary small{color:var(--mute);font-size:13px;display:block;margin-top:2px}
         <p id="nd-tit"></p>
         <a class="dl" href="nhip-dap.png" target="_blank" rel="noopener">Mở ảnh cỡ lớn</a>
         <p style="margin-top:12px;font-size:13px">Mỗi sáng thay bằng bản mới, bản cũ được gỡ.</p>
+      </aside>
+    </div>
+  </section>
+  <section id="cuoi-phien" hidden>
+    <div class="nd">
+      <img id="cp-img" src="cuoi-phien.png" alt="Ảnh Cập nhật phiên giao dịch mới nhất của Minh Tâm - Xây Tài Sản">
+      <aside>
+        <h3>Cập nhật phiên giao dịch</h3>
+        <p id="cp-ngay">Bản tin cuối phiên mới nhất.</p>
+        <p id="cp-tit"></p>
+        <a class="dl" href="cuoi-phien.png" target="_blank" rel="noopener">Mở ảnh cỡ lớn</a>
+        <p style="margin-top:12px;font-size:13px">Mỗi chiều sau phiên thay bằng bản mới, bản cũ được gỡ.</p>
       </aside>
     </div>
   </section>
@@ -405,10 +418,11 @@ const setAll=v=>document.querySelectorAll("main section:not([hidden]) details").
 document.getElementById("openAll").onclick=()=>setAll(true);
 document.getElementById("closeAll").onclick=()=>setAll(false);
 
-const V=["nhip-dap","vi-mo","nganh","noi-bo"];
+const V=["nhip-dap","cuoi-phien","vi-mo","nganh","noi-bo"];
 function show(){const h=location.hash.slice(1),v=V.includes(h)?h:"nhip-dap";
  V.forEach(id=>{document.getElementById(id).hidden=id!==v;document.getElementById("t-"+id).setAttribute("aria-selected",id===v)})}
 fetch("nhip-dap.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{document.getElementById("nd-ngay").textContent="Bản tin sáng "+j.ngay+" · "+j.phien;document.getElementById("nd-tit").textContent=j.tieu_de;document.getElementById("nd-img").src="nhip-dap.png?v="+encodeURIComponent(j.ngay)}).catch(()=>{});
+fetch("cuoi-phien.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{document.getElementById("cp-ngay").textContent="Bản tin cuối phiên "+j.ngay;document.getElementById("cp-tit").textContent=j.tieu_de;document.getElementById("cp-img").src="cuoi-phien.png?v="+encodeURIComponent(j.v||j.ngay)}).catch(()=>{});
 document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{location.hash=t.dataset.v;show()});
 window.addEventListener("hashchange",show);show();
 
