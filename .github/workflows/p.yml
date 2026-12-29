@@ -2,9 +2,15 @@ name: Thu
 on:
   push:
     branches: [thu-nguon-so-lieu]
+permissions:
+  contents: write
 jobs:
   r:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
-      - run: node scripts/p.mjs
+      - run: node scripts/world_flow.mjs; node scripts/market_data.mjs
+      - run: |
+          git config user.name "robot-thi-truong"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          curl -s https://minhtamxaytaisan.github.io/data/sectors.json -o mk/_sectors.json; curl -s https://minhtamxaytaisan.github.io/data/summary.json -o mk/_summary.json; curl -s https://minhtamxaytaisan.github.io/data/px/TCB.json -o mk/_TCB.json
+          git add mk; git commit -qm "so thu"; git push -q

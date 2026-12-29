@@ -139,4 +139,6 @@ if (process.env.SSI_API_KEY && process.env.SSI_API_SECRET) {
 
 out.src = 'Danh sách mã HOSE: SSI. Diễn biến chỉ số và khớp lệnh từng phút: DNSE. Giá, vốn hoá, khối ngoại, tự doanh: VNDirect (số liệu HOSE công bố).';
 fs.writeFileSync('mk/market.json', JSON.stringify(out));
+// Chuỗi VN-Index khoảng 13 tháng để so với chỉ số thế giới
+try { const yb = await j(`${DN}index?from=${now - 400 * 86400}&to=${now}&symbol=VNINDEX&resolution=1D`); if (yb?.t?.length > 100) fs.writeFileSync('mk/vnindex.json', JSON.stringify({ s: yb.t.map((t, i) => [vnDate(t), yb.c[i]]) })); } catch (e) { console.log('chuỗi dài lỗi', e.message); }
 console.log('xong', D0, (fs.statSync('mk/market.json').size / 1024).toFixed(0), 'KB');
