@@ -1,0 +1,15 @@
+name: Thu nguon so lieu
+on:
+  push:
+    branches: [thu-nguon-so-lieu]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: {node-version: "22"}
+      - run: node scripts/probe.mjs
