@@ -1,0 +1,7 @@
+const UA={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/131 Safari/537.36'};
+const s=t=>t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,'|').replace(/&nbsp;/g,' ').replace(/[\s|]*\|[\s|]*/g,'|');
+let r=await fetch('https://hnx.vn/ModuleReportBonds/Bond_YieldCurve/SearchAndNextPageYieldCurveData',{method:'POST',body:'pDate=29%2F12%2F2026',headers:{...UA,'content-type':'application/x-www-form-urlencoded; charset=UTF-8'}});let t=s(await r.text());const k=t.search(/Kỳ hạn/i);console.log('### HNX',t.slice(Math.max(0,k-300),k+900));
+const b='https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx';r=await fetch(b,{headers:UA});const ck=(r.headers.getSetCookie()||[]).map(x=>x.split(';')[0]).join('; ');const pg=await r.text();
+console.log('### BTN',(pg.match(/<(input|a|button)[^>]*(submit|btn|__doPostBack)[^>]*>/gi)||[]).slice(0,12).join('\n'));
+const hid={};for(const m of pg.matchAll(/<input[^>]*type="hidden"[^>]*>/g)){const n=m[0].match(/name="([^"]+)"/),v=m[0].match(/value="([^"]*)"/);if(n)hid[n[1]]=v?v[1]:''}
+for(const extra of [{},{btnSubmit:'View Report'},{__EVENTTARGET:'btnSubmit1'}]){const q=new URLSearchParams({...hid,txtDate:'22-Dec-2026',hdnDate:'22-Dec-2026',...extra});r=await fetch(b,{method:'POST',body:q,headers:{...UA,cookie:ck,'content-type':'application/x-www-form-urlencoded'}});t=s(await r.text());console.log('### POST',JSON.stringify(extra),r.status,(t.match(/Daily Trends in FPI Investments on[^|]*/)||['không có'])[0])}

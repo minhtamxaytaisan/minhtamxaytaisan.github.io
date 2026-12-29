@@ -1,0 +1,10 @@
+name: Thu
+on:
+  push:
+    branches: [thu-nguon-so-lieu]
+jobs:
+  r:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - run: node scripts/p.mjs
