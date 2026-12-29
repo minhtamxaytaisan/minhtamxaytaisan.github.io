@@ -139,6 +139,7 @@ footer{color:var(--muted);font-size:12px;padding-bottom:28px;border-top:1px soli
 .fstb .l1{padding-left:26px!important}.fstb .l2{padding-left:44px!important;color:var(--muted)}
 </style>
 
+<link rel="stylesheet" href="assets/mt.css"><style>.bar1>.brand,.bar1>.cta,.gate-card .logo{display:none!important}.top{top:0!important}.m-nav{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)))}.sec{display:inline-flex;align-items:center;min-height:44px}.sec small{font-size:12px}@media(max-width:1055px){.gcard button{min-height:44px}}@media(max-width:671px){.sectors{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.sec{white-space:nowrap}}</style><script src="assets/mt.js" data-on="tt" data-flow="1"></script>
 <div id="gate">
   <form class="gate-card" id="gform" autocomplete="off">
     <div class="logo"><a class="brand" href="index.html"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#006A44"/><path d="M27 86V40l33 30 33-42" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M93 28v58" stroke="#fff" stroke-width="12" stroke-linecap="round"/><circle cx="93" cy="28" r="7" fill="#7FE0B5"/></svg><span>Minh Tâm<small>Xây Tài Sản</small></span></a></div>
@@ -155,7 +156,7 @@ footer{color:var(--muted);font-size:12px;padding-bottom:28px;border-top:1px soli
     <div class="bar1">
       <a class="brand" href="index.html" title="Về trang chủ"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#006A44"/><path d="M27 86V40l33 30 33-42" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M93 28v58" stroke="#fff" stroke-width="12" stroke-linecap="round"/><circle cx="93" cy="28" r="7" fill="#7FE0B5"/></svg><span>Minh Tâm<small>Xây Tài Sản</small></span></a>
       <div class="sectors" role="tablist" aria-label="Ngành">
-        <a class="sec" href="thi-truong.html">Thị trường</a>
+        
         <button class="sec" role="tab" aria-selected="true">Ngân hàng</button>
         <a class="sec" href="chung-khoan.html">Chứng khoán</a>
         <a class="sec" href="bds-dan-dung.html">BĐS dân dụng</a>
@@ -186,7 +187,7 @@ footer{color:var(--muted);font-size:12px;padding-bottom:28px;border-top:1px soli
     </div>
   </div></div>
   <div class="wrap"><main id="main"></main>
-  <footer>Nguồn: báo cáo tài chính (Vietcap) và bộ chỉ số tài chính (SSI) · Cập nhật: <span id="asof"></span>. Nội dung mang tính chia sẻ kiến thức, không phải khuyến nghị mua bán chứng khoán. © 2026 Minh Tâm - Xây Tài Sản · <a href="index.html" style="color:var(--brand)">Trang chủ</a></footer></div>
+  <footer>Nguồn: báo cáo tài chính (Vietcap) và bộ chỉ số tài chính (SSI) · Cập nhật: <span id="asof"></span>. Nội dung mang tính chia sẻ kiến thức, nhà đầu tư tự chịu trách nhiệm với quyết định của mình. © 2026 Minh Tâm - Xây Tài Sản · <a href="index.html" style="color:var(--brand)">Trang chủ</a></footer></div>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
@@ -677,7 +678,7 @@ function renderTM(T,m){
     <tbody><tr class="b b0"><td>Tổng</td>${tt.map(x=>`<td>${x==null?'–':nf.format(x)}</td>`).join('')}</tr>${rows}</tbody></table></div>`;
   }
   if(!any)h+='<p class="note">Chưa có số liệu thuyết minh cho mã này.</p>';
-  h+=`<p class="note">Số liệu lấy từ thuyết minh báo cáo tài chính hợp nhất của ngân hàng (cùng nguồn với mục "Cơ cấu so với ngành"). Số nhỏ bên dưới là tỷ trọng trong tổng. Kỳ nào ngân hàng không trình bày thuyết minh thì không hiện cột đó; một số thuyết minh (cho vay theo ngành, tiền gửi theo đối tượng) thường chỉ công bố ở báo cáo năm hoặc bán niên. Nội dung mang tính chia sẻ kiến thức, không phải khuyến nghị mua bán chứng khoán.</p>`;
+  h+=`<p class="note">Số liệu lấy từ thuyết minh báo cáo tài chính hợp nhất của ngân hàng (cùng nguồn với mục "Cơ cấu so với ngành"). Số nhỏ bên dưới là tỷ trọng trong tổng. Kỳ nào ngân hàng không trình bày thuyết minh thì không hiện cột đó; một số thuyết minh (cho vay theo ngành, tiền gửi theo đối tượng) thường chỉ công bố ở báo cáo năm hoặc bán niên. Nội dung mang tính chia sẻ kiến thức, nhà đầu tư tự chịu trách nhiệm với quyết định của mình.</p>`;
   $('#main').innerHTML=h;
   $('#main').querySelectorAll('.fsbar button').forEach(x=>x.onclick=()=>{S.fst=x.dataset.f;render()});
 }
@@ -696,7 +697,7 @@ function renderFs(){
   $('#main').innerHTML=`<div class="grp"><h3>Báo cáo tài chính · ${s} <span style="font-weight:500;color:var(--muted)">${nm}</span></h3></div>
   <div class="fsbar">${Object.entries(T).map(([k,t])=>`<button data-f="${k}" aria-pressed="${k===S.fst}">${t}</button>`).join('')}</div>
   <div class="tblwrap fstb"><table><thead><tr><th>Chỉ tiêu (tỷ đồng)</th>${P.map(p=>`<th>${m==='q'?p:'Năm '+p}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>
-  <p class="note">${m==='q'?'Số liệu từng quý (không lũy kế). Bảng cân đối là số dư cuối quý.':'Số liệu cả năm. Bảng cân đối là số dư cuối năm.'} Đơn vị: tỷ đồng; số âm (màu đỏ) là khoản chi/giảm. Dòng "phần còn lại" = chỉ tiêu tổng trừ các dòng chi tiết đã liệt kê. Nguồn: ${F.src}; nguồn chỉ cho lấy báo cáo công bố trong 2 năm gần nhất (từ Q4/2024). Nội dung mang tính chia sẻ kiến thức, không phải khuyến nghị mua bán chứng khoán.</p>`;
+  <p class="note">${m==='q'?'Số liệu từng quý (không lũy kế). Bảng cân đối là số dư cuối quý.':'Số liệu cả năm. Bảng cân đối là số dư cuối năm.'} Đơn vị: tỷ đồng; số âm (màu đỏ) là khoản chi/giảm. Dòng "phần còn lại" = chỉ tiêu tổng trừ các dòng chi tiết đã liệt kê. Nguồn: ${F.src}; nguồn chỉ cho lấy báo cáo công bố trong 2 năm gần nhất (từ Q4/2024). Nội dung mang tính chia sẻ kiến thức, nhà đầu tư tự chịu trách nhiệm với quyết định của mình.</p>`;
   $('#main').querySelectorAll('.fsbar button').forEach(b=>b.onclick=()=>{S.fst=b.dataset.f;render()});
 }
 function render(){clear();themeColors();syncCtl();({ov:renderOv,fs:renderFs,detail:renderDetail,cmp:renderCmp,struct:renderStruct,val:renderVal})[S.tab]()}

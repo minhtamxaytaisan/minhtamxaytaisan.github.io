@@ -1,0 +1,50 @@
+{
+ "ghi_chu": "Bài mới thêm vào đầu danh sách. cat phải là một trong 4 chuyên mục.",
+ "bai": [
+  {
+   "id": "doc-dong-tien-trong-phien",
+   "cat": "Cà Phê Chứng Khoán",
+   "d": "2026-12-30",
+   "t": "Đọc dòng tiền trong phiên bằng 4 con số",
+   "s": "Khớp lệnh cùng giờ, khối ngoại, độ rộng và ngành hút tiền: xem theo thứ tự nào để không bị nhiễu.",
+   "m": 4,
+   "b": "<p>Mỗi phiên có hàng trăm con số nhảy cùng lúc. Chỉ cần bốn con số, xem đúng thứ tự, là đủ nắm bức tranh chung.</p><h2>1. Khớp lệnh so với phiên trước, cùng giờ</h2><p>So tổng tiền lúc 10 giờ với tổng tiền cả phiên hôm qua là vô nghĩa. Phải so cùng giờ. Ví dụ phiên 29/12/2026, tiền khớp buổi sáng chạy cao hơn hẳn phiên 28/12, nhưng cả phiên chốt 10.212 tỷ đồng, thấp hơn phiên trước 1,3%. Tức là buổi chiều tiền chậm lại.</p><h2>2. Số mã tăng và giảm</h2><p>Chỉ số có thể xanh nhờ vài mã lớn. Phiên 29/12 có 282 mã tăng, 212 mã giảm trên HOSE: mức xanh có lan tỏa, không chỉ do một nhóm kéo.</p><h2>3. Khối ngoại</h2><p>Cùng phiên, khối ngoại mua ròng khoảng 557 tỷ đồng. Nhưng cộng 20 phiên thì vẫn bán ròng khoảng 6.386 tỷ. Một phiên mua chưa đổi được xu hướng một tháng.</p><h2>4. Ngành hút tiền</h2><p>Xem ngành nào vừa nhiều tiền vừa tăng giá. Nhiều tiền mà giá giảm là dấu hiệu bên bán đang mạnh.</p><p>Bốn con số này đều có ở mục <a href=\"dong-tien.html\">Dòng tiền</a>.</p><p class=\"m-note\">Nguồn: bảng giá Vietcap, VNDirect (số HOSE công bố), phiên 29/12/2026.</p>"
+  },
+  {
+   "id": "lai-suat-my-anh-huong-the-nao",
+   "cat": "Cà Phê Chứng Khoán",
+   "d": "2026-12-30",
+   "t": "Lãi suất Mỹ lên 4,25%: vì sao người giữ cổ phiếu Việt Nam cần để ý",
+   "s": "Trái phiếu Mỹ 10 năm trả hơn 5% mỗi năm. Con số này kéo dòng vốn toàn cầu ra sao.",
+   "m": 4,
+   "b": "<p>Ngày 9/12/2026, Fed nâng lãi suất lên 4,00–4,25%, lần tăng thứ hai trong năm. Lợi suất trái phiếu chính phủ Mỹ 10 năm ngày 28/12 là 5,04%.</p><h2>So với Việt Nam</h2><p>Lợi suất trái phiếu chính phủ Việt Nam 10 năm khoảng 4,46%, thấp hơn Mỹ 0,58 điểm %. Với một quỹ nước ngoài, giữ trái phiếu Mỹ vừa lãi cao hơn, vừa không lo tỷ giá.</p><h2>Ba đường tác động</h2><ul><li><b>Vốn ngoại:</b> chênh lệch càng nghiêng về Mỹ, áp lực rút khỏi các thị trường mới nổi càng lớn.</li><li><b>Tỷ giá:</b> USD mạnh lên khiến Ngân hàng Nhà nước khó hạ lãi suất trong nước.</li><li><b>Định giá:</b> lãi suất không rủi ro cao thì nhà đầu tư đòi hỏi cổ phiếu phải rẻ hơn.</li></ul><h2>Đừng nhìn một chiều</h2><p>Lãi suất chỉ là một yếu tố. Tăng trưởng lợi nhuận doanh nghiệp, nâng hạng thị trường và dòng tiền trong nước có thể đi ngược lại. Hãy đặt các yếu tố cạnh nhau ở mục <a href=\"dong-tien.html#ls\">Dòng tiền, phần Lãi suất</a>.</p><p class=\"m-note\">Nguồn: Fed New York, Bộ Tài chính Mỹ, Sở Giao dịch Chứng khoán Hà Nội.</p>"
+  },
+  {
+   "id": "5-chi-so-doc-ngan-hang",
+   "cat": "Đọc Vị Doanh Nghiệp",
+   "d": "2026-12-30",
+   "t": "5 chỉ số đọc nhanh một ngân hàng",
+   "s": "NIM, CASA, nợ xấu, bao phủ nợ xấu và ROE. Nhìn 5 số này trước khi nhìn giá.",
+   "m": 5,
+   "b": "<p>Báo cáo ngân hàng dài hàng chục trang. Bắt đầu bằng năm chỉ số sau.</p><h2>1. NIM: biên lãi thuần</h2><p>Chênh lệch giữa lãi cho vay và chi phí vốn. NIM giảm nhiều quý liền là dấu hiệu cạnh tranh hoặc chi phí vốn tăng.</p><h2>2. CASA: tiền gửi không kỳ hạn</h2><p>Nguồn vốn rẻ nhất. Tỷ lệ CASA cao giúp ngân hàng giữ biên lãi khi lãi suất huy động tăng.</p><h2>3. Tỷ lệ nợ xấu</h2><p>Nợ nhóm 3 đến 5 trên tổng dư nợ. Nên nhìn cả nợ nhóm 2, vì đó là phần có thể thành nợ xấu ở quý sau.</p><h2>4. Bao phủ nợ xấu</h2><p>Dự phòng đã trích chia cho nợ xấu. Con số này là lớp đệm. Lợi nhuận tăng mà bao phủ giảm mạnh thì cần đặt câu hỏi.</p><h2>5. ROE đi cùng P/B</h2><p>ROE cao thường đi với P/B cao. Tìm chỗ lệch: ROE tốt mà P/B thấp hơn nhóm, rồi tìm hiểu vì sao thị trường trả giá thấp.</p><p>Số liệu 28 ngân hàng có ở trang <a href=\"ngan-hang.html\">Dữ liệu ngân hàng</a>.</p>"
+  },
+  {
+   "id": "thanh-khoan-va-gia",
+   "cat": "PTKT Thực Chiến",
+   "d": "2026-12-30",
+   "t": "Giá và thanh khoản: 4 tình huống hay gặp",
+   "s": "Giá tăng mà tiền giảm khác hẳn giá tăng kèm tiền tăng. Cách phân biệt trong một bảng.",
+   "m": 3,
+   "b": "<p>Khối lượng cho biết có bao nhiêu người đồng ý với mức giá. Ghép giá với thanh khoản, ta có bốn tình huống.</p><div class=\"m-tw\"><table class=\"m-t\"><thead><tr><th>Giá</th><th class=\"tx\">Thanh khoản</th><th class=\"tx\">Thường gợi ý</th></tr></thead><tbody><tr><td><b>Tăng</b></td><td class=\"tx\">Tăng</td><td class=\"tx\">Bên mua chủ động, xu hướng có tiền xác nhận</td></tr><tr><td><b>Tăng</b></td><td class=\"tx\">Giảm</td><td class=\"tx\">Bên bán tạm ngừng, lực mua chưa chắc mạnh</td></tr><tr><td><b>Giảm</b></td><td class=\"tx\">Tăng</td><td class=\"tx\">Bên bán quyết liệt, cần thận trọng</td></tr><tr><td><b>Giảm</b></td><td class=\"tx\">Giảm</td><td class=\"tx\">Áp lực bán vơi dần, chưa có nghĩa là đã tạo đáy</td></tr></tbody></table></div><h2>Lưu ý khi dùng</h2><ul><li>So với trung bình 20 phiên, không so với một phiên lẻ.</li><li>Bỏ giao dịch thỏa thuận ra, vì đó là hai bên hẹn trước.</li><li>Phiên cơ cấu quỹ và đáo hạn phái sinh thường có khối lượng bất thường.</li><li>Đáy là một vùng, không phải một phiên. Chờ thêm phiên xác nhận.</li></ul>"
+  },
+  {
+   "id": "khoi-ngoai-ban-rong-co-dang-lo",
+   "cat": "Chứng Khoán Không Khó",
+   "d": "2026-12-30",
+   "t": "Khối ngoại bán ròng có đáng lo không?",
+   "s": "Hiểu đúng con số bán ròng và 3 câu hỏi nên tự hỏi trước khi bán theo.",
+   "m": 3,
+   "b": "<p>Bán ròng nghĩa là nhà đầu tư nước ngoài bán nhiều hơn mua. Đây là con số được nhắc mỗi ngày, và cũng hay bị hiểu sai.</p><h2>Ba câu hỏi trước khi lo</h2><ol><li><b>Bán bao lâu rồi?</b> Một phiên bán 500 tỷ khác với 20 phiên bán liên tục.</li><li><b>Bán mã nào?</b> Có khi cả con số đến từ một mã. Phiên 29/12/2026, riêng VIC bị bán ròng khoảng 324 tỷ trong khi toàn sàn vẫn mua ròng.</li><li><b>Chỉ Việt Nam hay cả khu vực?</b> Nếu Hàn Quốc, Đài Loan, Nhật Bản cùng bị rút thì nguyên nhân thường đến từ lãi suất và USD, không riêng Việt Nam.</li></ol><h2>Làm gì tiếp</h2><p>Quay lại lý do bạn mua doanh nghiệp đó. Lý do còn đúng thì dòng tiền ngoại là nhiễu ngắn hạn. Lý do đã sai thì nên xem lại, kể cả khi khối ngoại đang mua.</p><p>Xem số từng nước ở mục <a href=\"dong-tien.html#tg\">Dòng tiền toàn cầu</a>.</p>"
+  }
+ ]
+}

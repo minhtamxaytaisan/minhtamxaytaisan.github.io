@@ -57,7 +57,7 @@ jobs:
       - name: Dong goi trang
         run: |
           mkdir -p _site
-          rsync -a --exclude '.git' --exclude '.github' --exclude 'node_modules' --exclude 'scripts' --exclude '_site' --exclude 'package*.json' ./ _site/
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'node_modules' --exclude 'scripts' --exclude '_site' --exclude 'package*.json' --exclude '.claude' --exclude 'CLAUDE.md' --exclude 'DESIGN.md' --exclude 'tools' ./ _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

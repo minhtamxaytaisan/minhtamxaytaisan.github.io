@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bài viết · Minh Tâm - Xây Tài Sản</title><meta name="description" content="Bài viết của Minh Tâm theo bốn chuyên mục: Cà Phê Chứng Khoán, Đọc Vị Doanh Nghiệp, PTKT Thực Chiến, Chứng Khoán Không Khó.">
+<meta name="theme-color" content="#FFFFFF"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:title" content="Bài viết · Minh Tâm - Xây Tài Sản"><meta property="og:description" content="Bài viết của Minh Tâm theo bốn chuyên mục: Cà Phê Chứng Khoán, Đọc Vị Doanh Nghiệp, PTKT Thực Chiến, Chứng Khoán Không Khó."><meta property="og:image" content="https://minhtamxaytaisan.github.io/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="assets/mt.css">
+</head>
+<body class="m"><script src="assets/mt.js" data-on="bv"></script>
+<main class="m-wrap" id="main"></main>
+<script>
+(async()=>{const T=MT,$=s=>document.querySelector(s),J=await T.get('bai-viet/bai.json'),A=(J?.bai||[]).sort((a,b)=>a.d<b.d?1:-1);
+const CAT=[['all','Tất cả'],['Cà Phê Chứng Khoán','Cà Phê Chứng Khoán'],['Đọc Vị Doanh Nghiệp','Đọc Vị Doanh Nghiệp'],['PTKT Thực Chiến','PTKT Thực Chiến'],['Chứng Khoán Không Khó','Chứng Khoán Không Khó']];let cat='all';
+const card=p=>`<a class="m-card" href="#${p.id}" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:var(--m-2)"><small style="color:var(--m-brand);font-weight:600">${p.cat}</small><h3 style="font-size:18px">${p.t}</h3><p style="color:var(--m-muted);font-size:15px">${p.s}</p><small style="color:var(--m-muted);margin-top:auto">${T.dd(p.d)} · đọc ${p.m} phút</small></a>`;
+function list(){document.title='Bài viết · Minh Tâm - Xây Tài Sản';$('#main').innerHTML=`<header class="m-head"><div><h1>Bài viết</h1><p>Kiến thức và góc nhìn theo bốn chuyên mục của kênh.</p></div></header><div style="margin-bottom:var(--m-5)">${T.seg('ct',CAT,cat)}</div><div class="m-grid m-g3">${A.filter(p=>cat==='all'||p.cat===cat).map(card).join('')||'<p>Chuyên mục này sắp có bài.</p>'}</div>
+<section class="m-sec"><div class="m-sech"><h2>Bản tin hằng ngày</h2><a class="m-btn" href="thi-truong.html#tin">Xem bản tin mới nhất</a></div></section>`;T.onSeg('ct',k=>{cat=k;list()})}
+function one(p){document.title=p.t+' · Minh Tâm - Xây Tài Sản';const o=A.filter(x=>x.id!==p.id).sort((a,b)=>(b.cat===p.cat)-(a.cat===p.cat)).slice(0,3);$('#main').innerHTML=`<article class="m-art" style="margin:var(--m-5) auto 0"><a class="m-btn" href="#">Tất cả bài viết</a><p style="color:var(--m-brand);font-weight:600;margin-top:var(--m-5)">${p.cat}</p><h1 style="font-size:var(--m-t-xl);line-height:1.25;text-wrap:balance">${p.t}</h1><p style="color:var(--m-muted)">Minh Tâm · ${T.dd(p.d)} · đọc ${p.m} phút</p>${p.b}<p class="m-read">Nội dung mang tính chia sẻ kiến thức, nhà đầu tư tự chịu trách nhiệm với quyết định của mình.</p><div style="display:flex;flex-wrap:wrap;gap:var(--m-3);margin-top:var(--m-5)"><a class="m-btn pri" href="https://zalo.me/0935934289" target="_blank" rel="noopener">Trao đổi với Minh Tâm qua Zalo</a></div></article><section class="m-sec"><div class="m-sech"><h2>Đọc tiếp</h2></div><div class="m-grid m-g3">${o.map(card).join('')}</div></section>`;scrollTo(0,0)}
+const r=()=>{const p=A.find(x=>x.id===location.hash.slice(1));p?one(p):list()};addEventListener('hashchange',r);r();T.foot()})();
+</script></body></html>
