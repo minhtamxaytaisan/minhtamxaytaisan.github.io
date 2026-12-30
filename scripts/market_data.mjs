@@ -142,3 +142,15 @@ fs.writeFileSync('mk/market.json', JSON.stringify(out));
 // Chuỗi VN-Index khoảng 13 tháng để so với chỉ số thế giới
 try { const yb = await j(`${DN}index?from=${now - 400 * 86400}&to=${now}&symbol=VNINDEX&resolution=1D`); if (yb?.t?.length > 100) fs.writeFileSync('mk/vnindex.json', JSON.stringify({ s: yb.t.map((t, i) => [vnDate(t), yb.c[i]]) })); } catch (e) { console.log('chuỗi dài lỗi', e.message); }
 console.log('xong', D0, (fs.statSync('mk/market.json').size / 1024).toFixed(0), 'KB');
+
+// 10) Định giá VN-Index: điểm từ 2000 (DNSE), P/E và P/B theo ngày (VNDirect, có từ 15/12/2017). Nguồn lỗi thì giữ file cũ.
+try {
+  const vb = await j(`${DN}index?from=946684800&to=${now}&symbol=VNINDEX&resolution=1D`);
+  const pe = await j(`${V}ratios?q=code:VNINDEX~itemCode:81007&sort=reportDate:asc&size=10000&fields=reportDate,value`);
+  const pb = await j(`${V}ratios?q=code:VNINDEX~itemCode:81013&sort=reportDate:asc&size=10000&fields=reportDate,value`);
+  if (vb?.t?.length > 4000 && pe?.data?.length > 1000 && pb?.data?.length > 1000) {
+    const val = { updated: new Date().toISOString(), idx: vb.t.map((t, i) => [vnDate(t), r1(vb.c[i], 2)]), pe: pe.data.map((x) => [x.reportDate, r1(x.value, 2)]), pb: pb.data.map((x) => [x.reportDate, r1(x.value, 3)]), src: 'Điểm VN-Index: DNSE. P/E, P/B: VNDirect.' };
+    fs.writeFileSync('mk/valuation.json', JSON.stringify(val));
+    console.log('định giá', val.idx[0], val.idx.at(-1), val.pe.length, val.pe.at(-1), val.pb.at(-1));
+  } else console.log('định giá thiếu', vb?.t?.length, pe?.data?.length, pb?.data?.length);
+} catch (e) { console.log('định giá lỗi', e.message); }

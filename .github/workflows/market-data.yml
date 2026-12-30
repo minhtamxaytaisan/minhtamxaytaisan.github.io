@@ -28,13 +28,15 @@ jobs:
           SSI_API_KEY: ${{ secrets.SSI_API_KEY }}
           SSI_API_SECRET: ${{ secrets.SSI_API_SECRET }}
         run: node scripts/market_data.mjs
+      - name: Lay so lieu quy dau tu
+        run: node scripts/fund_data.mjs || true
       - name: Luu va dang trang
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "robot-thi-truong"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add mk/market.json mk/vnindex.json
+          git add mk/market.json mk/vnindex.json mk/valuation.json mk/funds.json mk/funds-hist.json
           if git diff --cached --quiet; then echo "Khong doi"; exit 0; fi
           git commit -m "Cap nhat du lieu thi truong"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
