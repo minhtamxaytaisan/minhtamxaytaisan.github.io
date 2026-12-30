@@ -1,10 +1,5 @@
-const UA={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36',accept:'text/html,application/json,*/*'};
-const r=await fetch('https://smoney.com.vn/quy-dau-tu/DCDS',{headers:UA});const t=await r.text();
-console.log('=== status',r.status,t.length);
-const nd=t.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);console.log('=== nextdata',nd?nd[1].length:0, nd?nd[1].slice(0,3000):'');
-console.log('=== scripts',(t.match(/<script[^>]+src="[^"]+"/g)||[]).slice(0,40).join('\n'));
-console.log('=== api',[...new Set(t.match(/https?:\/\/[a-z0-9.\-]*\/(api|v1|v2)[^"'\s<>]*/gi)||[])].slice(0,40).join('\n'));
-const i=t.indexOf('Lịch sử cơ cấu');console.log('=== around',t.slice(i,i+4000).replace(/\s+/g,' '));
-for(const m of t.matchAll(/self\.__next_f\.push\(\[1,"([\s\S]{0,300})/g)){}
-console.log('=== nextf count',(t.match(/__next_f\.push/g)||[]).length);
-const k=t.indexOf('SLCP');console.log('=== slcp',t.slice(Math.max(0,k-1500),k+3000).replace(/\s+/g,' '));
+const UA={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36',accept:'text/html,*/*','accept-language':'vi-VN,vi;q=0.9'};
+const U=['https://vfm.com.vn/quy-dau-tu-chung-khoan-viet-nam-vfmvf1/vf1-thong-tin-ve-quy/','https://vfm.com.vn/quy-dau-tu-chung-khoan-viet-nam-vfmvf1/','https://dragoncapital.com.vn/','https://www.ssi.com.vn/ssiam/thong-tin-chung-quy-vlgf','https://ssiam.com.vn/','https://wm.vinacapital.com/quy-dau-tu-co-phieu-tiep-can-thi-truong-viet-nam-vesaf','https://www.eastspring.com/vn/funds/nav-reports','https://www.vcbf.com/quy-mo/cac-quy-mo/quy-dau-tu-co-phieu-hang-dau-vcbf/','https://www.uobam.com.vn/FundsAndServices/Fund1_2','https://fundmanagement-miraeasset.com.vn/pages/thong-tin-chung','https://mbcapital.com.vn/quan-ly-quy/MBVF','https://mio.vinacapital.com/home'];
+for(const u of U){try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000),redirect:'follow'});const t=await r.text();
+const ls=[...t.matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]{0,200}?)<\/a>/gi)].map(m=>[m[2].replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim(),m[1]]).filter(x=>/b[áa]o c[áa]o|report|\.pdf|danh m[ụu]c|bao-cao|cong-bo|thong-tin-ve-quy/i.test(x[0]+x[1]));
+console.log('\n=== '+r.status+' '+r.url+' len '+t.length+' links '+ls.length);for(const x of ls.slice(0,40))console.log('   '+x[0].slice(0,80)+' | '+x[1].slice(0,200));}catch(e){console.log('\n=== ERR '+u+' '+e.message)}}
