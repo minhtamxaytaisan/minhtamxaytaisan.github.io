@@ -1,0 +1,1947 @@
+CONFIDENTIAL     #
+
+
+
+
+Kỳ báo cáo:         Tại ngày 30 tháng 06 năm 2026/ As at 30 Jun 2026
+                       Tháng 06 năm 2026/ Jun 2026
+
+Thông tin chung:
+                       Tên Công ty quản lý quỹ:            Công Ty TNHH Quản Lý Quỹ SSI
+                       Fund Management Company:            SSI Asset Management Company Limited
+                       Tên ngân hàng giám sát:             Ngân hàng TNHH Một thành viên Standard Chartered (Việt Nam)
+                       Supervising bank:                   Standard Chartered Bank (Vietnam) Limited
+                       Tên Quỹ:                            Quỹ Đầu tư Lợi thế Cạnh tranh Bền vững SSI (SSISCA)
+                       Fund name:                          SSI Sustainable Competitive Advantage Fund (SSISCA)
+                       Ngày lập báo cáo:                 Ngày 03 tháng 07 năm 2026
+                       Reporting Date:                     03 Jul 2026
+
+Người ký báo cáo:
+
+                       Đại diện có thẩm quyền của Ngân hàng giám sát                                          Đại diện có thẩm quyền của Công ty quản lý Quỹ
+                       Authorised Representative of Supervisory Bank                                            Authorised Representative of Fund Management Company
+
+                       Ngân hàng TNHH MTV Standard Chartered (Việt Nam)                                         Công Ty TNHH Quản Lý Quỹ SSI
+                       Vũ Quang Phan
+                       Phó phòng Dịch vụ nghiệp vụ giám sát Quỹ
+CONFIDENTIAL  #
+
+
+
+
+                                                                                                                                                                             Phụ lục XXVI. Mẫu báo cáo về hoạt động của Quỹ
+                                                                                                                                                                                  Appendix XXVI. Report on Fund's Operation
+
+
+                                                               (Ban hành kèm theo Thông tư số 98/2020/TT-BTC ngày 16 tháng 11 năm 2020 của Bộ trưởng Bộ Tài Chính về hướng dẫn hoạt động và quản lý quỹ đầu tư chứng khoán)
+                                                  (Issued in association with Circular 98/2020/TT-BTC dated 16 November 2020 of the Minister of Finance on guiding the operation and management of the securities investment funds)
+
+
+                                                                                        BÁO CÁO HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ MỞ
+                                                                                  REPORT ON OPEN ENDED FUND'S INVESTMENT ACTIVITIES
+
+                                                                                        Tại ngày 30 tháng 06 năm 2026/ As at 30 Jun 2026
+
+  Tên Công ty quản lý quỹ:                                          Công Ty TNHH Quản Lý Quỹ SSI
+  Fund Management Company:                                          SSI Asset Management Company Limited
+  Tên ngân hàng giám sát:                                           Ngân hàng TNHH Một thành viên Standard Chartered (Việt Nam)
+  Supervising bank:                                                 Standard Chartered Bank (Vietnam) Limited
+  Tên Quỹ:                                                          Quỹ Đầu tư Lợi thế Cạnh tranh Bền vững SSI (SSISCA)
+  Fund name:                                                        SSI Sustainable Competitive Advantage Fund (SSISCA)
+  Ngày lập báo cáo:                                               Ngày 03 tháng 07 năm 2026
+  Reporting Date:                                                   03 Jul 2026
+
+     A.      BÁO CÁO CHUNG VỀ HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ/GENERAL INFORMATION ON FUND'S INVESTMENT ACTIVITIES
+      I      BÁO CÁO VỀ TÀI SẢN / ASSET REPORT
+                                                                     Mã chỉ
+    STT                            Nội dung                                              Ngày 30 tháng 06 năm 2026                         Ngày 31 tháng 05 năm 2026                          %/cùng kỳ năm trước
+                                                                      tiêu
+    No                             Indicator                                                 As at 30 Jun 2026                                  As at 31 May 2026                               %/against last year
+                                                                      Code
+
+
+      I      TÀI SẢN ASSETS                                           2200
+
+
+             Tiền và các khoản tương đương tiền
+     I.1                                                               2201                                       60,757,918,065                                     34,686,051,337                                        78.51%
+             Cash and Cash Equivalents
+
+             Tiền
+                                                                       2202
+             Cash
+
+
+     ...     ...                                                        ...                                                     ...                                               ...                                           ...
+
+
+             Tiền gửi ngân hàng
+                                                                       2203                                       60,757,918,065                                     34,686,051,337                                        78.51%
+             Cash at bank
+
+
+     ...     ...                                                        ...                                                     ...                                               ...                                           ...
+
+             Tiền gửi của nhà đầu tư cho hoạt động mua chứng chỉ
+             quỹ                                                      2203.1                                       3,607,632,544                                      3,199,842,731                                       121.19%
+             Cash at bank for Fund's subscription
+             Tiền phải trả cho Nhà đầu tư về cổ tức và mua lại
+             chứng chỉ quỹ
+                                                                      2203.2                                          18,714,026                                         18,295,525                                       252.52%
+             Cash at bank for Fund's dividend payment and
+             redemption
+             Tiền gửi ngân hàng cho hoạt động của Quỹ
+                                                                      2203.3                                      57,131,571,495                                     31,467,913,081                                       166.06%
+             Cash at bank for Fund's operation
+
+             Tiền gửi ký quỹ cho hoạt động đầu tư chứng khoán
+             phái sinh                                                2203.4                                                     -                                                 -
+             Margin account for trading derivatives
+
+             Tiền, tương đương tiền
+                                                                      2203.5                                                     -                                                 -                                        0.00%
+             Cash, cash equivalents
+
+             Các khoản đầu tư (kê chi tiết)
+     I.2                                                               2205                                     1,306,142,112,000                                 1,325,367,435,200                                       152.41%
+             Investments
+
+
+     ...     ...                                                        ...                                                     ...                                               ...                                           ...
+
+
+             Cổ phiếu, chứng chỉ quỹ niêm yết
+                                                                      2205.1                                    1,306,142,112,000                                 1,325,367,435,200                                       152.41%
+             Listed Shares, fund certificates
+
+             Cổ phiếu, chứng chỉ quỹ chưa niêm yết
+                                                                      2205.2                                                     -                                                 -
+             Unlisted Shares, fund certifictes
+
+             Trái phiếu
+                                                                      2205.3                                                     -                                                 -
+             Bonds
+
+             Công cụ thị trường tiền tệ
+                                                                      2205.4                                                     -                                                 -
+             Money market instruments
+
+             Hợp đồng tiền gửi có kỳ hạn trên ba (03) tháng
+                                                                      2205.5                                                     -                                                 -
+             Deposits with term over three (03) months
+
+             Quyền mua chứng khoán
+                                                                      2205.6                                                     -                                                 -
+             Investment - Rights
+
+             Hợp đồng tương lai chỉ số
+                                                                      2205.7                                                     -                                                 -
+             Index future contracts
+
+             Đầu tư khác
+                                                                      2205.8                                                     -                                                 -
+             Other investments
+
+             Hợp đồng mua lại đảo ngược
+                                                                      2205.9                                                     -                                                 -
+             Reverse repo contracts
+             Thu từ cho thuê bất động sản đầu tư (không áp dụng)
+     I.3     Receivables from rental of investment property (not       2220                                                      -                                                 -
+             applicable)
+CONFIDENTIAL#
+
+
+
+
+                                                                   Mã chỉ
+    STT                            Nội dung                                   Ngày 30 tháng 06 năm 2026            Ngày 31 tháng 05 năm 2026            %/cùng kỳ năm trước
+                                                                    tiêu
+    No                             Indicator                                      As at 30 Jun 2026                     As at 31 May 2026                 %/against last year
+                                                                    Code
+
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           Cổ tức, trái tức được nhận
+     I.4                                                            2206                           3,739,200,000                         3,292,108,000
+           Dividend, Coupon receivables
+
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           Phải thu cổ tức
+                                                                   2206.1                          3,739,200,000                         3,292,108,000
+           Dividend receivables
+
+           Phải thu trái tức
+                                                                   2206.2                                      -                                     -
+           Coupon receivables
+
+           Lãi được nhận
+     I.5                                                            2207                                       -                                     -                           0.00%
+           Interest receivables
+
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           Phải thu lãi tiền gửi
+                                                                   2207.1                                      -                                     -                           0.00%
+           Interest receivable from bank deposits
+
+           Phải thu lãi công cụ thị trường tiền tệ
+                                                                   2207.2                                      -                                     -
+           Interest receivable from Money market instruments
+
+           Phải thu lãi hợp đồng mua lại đảo ngược
+                                                                   2207.3                                      -                                     -
+           Interest receivable from reverse repo contracts
+
+           Tiền bán bất động sản chờ thu (không áp dụng)
+     I.6                                                            2221                                       -                                     -
+           Real Estate Proceeds Receivables (not applicale)
+
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           Tiền bán chứng khoán chờ thu
+     I.7                                                            2208                                       -                                     -                           0.00%
+           Securities Trading Receivables
+
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           Các khoản phải thu khác
+     I.8                                                            2210                                       -                                     -
+           Other Receivables
+
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           Dự phòng giảm giá tài sản nhận thế chấp
+                                                                   2210.1                                      -                                     -
+           Impairment of devaluation of pledged assets
+
+           Dự phòng nợ phải thu khó đòi
+                                                                   2210.2                                      -                                     -
+           Provision for doubtful debt
+
+           Các khoản phải thu khác
+                                                                   2210.3                                      -                                     -
+           Other Receivables
+
+           Các tài sản khác
+     I.9                                                            2211                                       -                                     -
+           Other Assets
+
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           TỔNG TÀI SẢN
+    I.10                                                            2212                     1,370,639,230,065                     1,363,345,594,537                         146.50%
+           TOTAL ASSETS
+
+           NỢ
+     II                                                             2213
+           LIABILITIES
+           Tiền phải thanh toán mua bất động sản (không áp
+    II.1   dụng)                                                    2222                                       -                                     -
+           Real Estate Trading Payables (not applicable)
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           Tiền phải thanh toán mua chứng khoán
+    II.2                                                            2214                          10,907,050,000                         8,138,320,000
+           Securities Trading Payables
+
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           Các khoản phải trả khác
+    II.3                                                            2215                           5,436,315,825                         5,266,187,709                           97.59%
+           Other Payables
+
+
+     ...   ...                                                        ...                                     ...                                   ...                              ...
+
+
+           Phải trả nhà đầu tư
+                                                                   2215.1                          2,909,866,146                         2,515,187,191                           79.20%
+           Payables to investors
+
+           Phải trả cho nhà đầu tư chờ mua chứng chỉ quỹ
+                                                                   2215.1.1                        2,054,576,451                         2,185,996,470                           96.81%
+           Subscription Pending allotment
+
+           Phải trả nhà đầu tư trên tài sản giữ hộ
+                                                                   2215.1.2                                    -                                     -
+           Payables to investors for investment bought on behalf
+CONFIDENTIAL
+           #
+
+
+
+
+                                                                    Mã chỉ
+    STT                             Nội dung                                    Ngày 30 tháng 06 năm 2026           Ngày 31 tháng 05 năm 2026           %/cùng kỳ năm trước
+                                                                     tiêu
+    No                              Indicator                                       As at 30 Jun 2026                    As at 31 May 2026                %/against last year
+                                                                     Code
+
+           Phải trả nhà đầu tư trên cổ tức đã thu
+                                                                    2215.1.3                                     -                                    -
+           Payables to investors for collected dividend
+
+           Phải trả cho Nhà đầu tư về mua lại chứng chỉ quỹ
+                                                                    2215.1.4                           855,289,695                          329,190,721                          55.12%
+           Redemption payable to investors
+
+           Thuế và các khoản phải nộp Nhà nước
+                                                                     2215.2                             21,802,234                           29,216,125                          110.16%
+           Tax payables and obligations to the State Budget
+
+           Phải trả phí phát hành, mua lại chứng chỉ quỹ cho Đại
+           lý phân phối và Công ty quản lý quỹ
+                                                                     2215.3                            347,125,260                          447,936,664                          89.07%
+           Subscription and Redemption fee payable to
+           distributors and Fund Management Company
+
+           Phải trả thu nhập cho nhà đầu tư
+                                                                     2215.4                                      -                                    -
+           Income payable to investors
+           Phải trả thù lao Ban đại diện quỹ
+           Remuneration Payable to Fund's Board of                   2215.5                                      -                                    -
+           Representatives
+           Phải trả phí quản lý cho công ty quản lý quỹ
+                                                                     2215.6                          1,923,649,654                        2,044,894,847                          147.14%
+           Management fee payable
+
+           Phải trả phí quản trị quỹ
+                                                                     2215.7                             55,962,500                           57,877,001                          100.00%
+           Fund Administration fee payable
+
+           Phải trả phí giám sát
+                                                                     2215.8                             36,274,535                           38,560,873                          147.14%
+           Supervisory service fee payable
+
+           Phí giao dịch
+                                                                     2215.9                             13,088,460                            2,441,496                          920.89%
+           Transaction fee
+
+           Phải trả phí môi giới
+                                                                    2215.9.1                            13,088,460                            2,441,496                          920.89%
+           Brokerage fee payable
+
+           Phải trả phí phát hành thanh toán bù trừ chứng khoán
+                                                                    2215.9.2                                     -                                    -
+           Clearing Settlement fee payable
+
+           Trích trước phí lưu ký tài sản Quỹ mở
+                                                                    2215.10                             59,311,420                           70,125,567                          146.38%
+           Accrued expense for Custodian fee
+
+           Phí lưu ký - bảo quản tài sản
+                                                                    2215.10.1                           54,961,420                           58,425,567                          147.14%
+           Custodian service - Safe Custody Fee
+
+           Phí lưu ký - giao dịch chứng khoán
+                                                                    2215.10.2                            4,350,000                           11,700,000                          137.44%
+           Custodian service - Transaction fee
+
+           Phí lưu ký cho chứng khoán cơ sở, phí quản lý vị thế
+           và tài sản phái sinh trả cho VSDC
+                                                                    2215.10.3                                    -                                    -
+           Custodian service - Depository fee, Position and
+           Margin management fee paid to VSDC
+
+           Phải trả phí kiểm toán
+                                                                    2215.11                             53,556,164                           44,679,452                          136.99%
+           Audit fee payable
+
+           Phải trả phí họp đại hội thường niên
+                                                                    2215.12                                      -                                    -
+           General meeting expense payable
+
+           Phải trả phí báo cáo thường niên
+                                                                    2215.13                                      -                                    -
+           Annual report fee payable
+
+           Phải trả phí dịch vụ đại lý chuyển nhượng
+                                                                    2215.14                             13,200,000                           13,200,000                          100.00%
+           Transfer Agency fee payable
+
+           Dự chi phí tính giá trị tài sản ròng tham chiếu (iNAV)
+           cho HOSE                                                 2215.15                                      -                                    -
+           Service fee payable to HOSE for calculating iNAV
+
+           Dự chi phí cấp quyền sử dụng chỉ số cho HOSE
+                                                                    2215.16                                      -                                    -
+           Authorising index service fee payable to HOSE
+
+           Phải trả khác
+                                                                    2215.17                              2,479,452                            2,068,493                          50.00%
+           Other payables
+
+           Phải trả phí báo giá
+                                                                    2215.17.1                                    -                                    -
+           Price feed fee payable
+
+           Trích trước phí công tác, họp của ban đại diện
+           Accrued expense for Fund's Board of Representatives      2215.17.2                                    -                                    -
+           travelling, meeting
+           Trích trước phí quản lý thường niên trả UBCKNN
+           Accrued expense for Annual Management Fee pay to         2215.17.3                            2,479,452                            2,068,493                          50.00%
+           SSC
+
+           Phải trả khác
+                                                                    2215.17.4                                    -                                    -
+           Other payables
+
+           Vay ngắn hạn - hợp đồng repo
+                                                                    2215.18                                      -                                    -
+           Short-term loans - Repo contracts
+
+           Gốc hợp đồng repo
+                                                                    2215.18.1                                    -                                    -
+           Principal of repo contracts
+
+           Trích trước lãi vay ngắn hạn
+                                                                    2215.18.2                                    -                                    -
+           Accrued Interest Expense
+
+           Gốc vay ngắn hạn
+                                                                    2215.18.3                                    -                                    -
+           Principal of Short-term loans
+CONFIDENTIAL #
+
+
+
+
+                                                           Mã chỉ
+    STT                            Nội dung                         Ngày 30 tháng 06 năm 2026                    Ngày 31 tháng 05 năm 2026                     %/cùng kỳ năm trước
+                                                            tiêu
+    No                             Indicator                            As at 30 Jun 2026                             As at 31 May 2026                          %/against last year
+                                                            Code
+
+            TỔNG NỢ
+    II.4                                                   2216                       16,343,365,825                                   13,404,507,709                               293.39%
+            TOTAL LIABILITIES
+
+            Tài sản ròng của Quỹ ( = I.10 - II.4)
+                                                            2217                      1,354,295,864,240                               1,349,941,086,828                                 145.62%
+            Net Asset Value ( = I.10 - II.4)
+
+            Tổng số chứng chỉ quỹ đang lưu hành
+                                                            2218                         30,910,339.90                                    30,521,844.46                                 136.02%
+            Total Outstanding Fund Certificates
+
+            Giá trị tài sản ròng trên một chứng chỉ quỹ
+                                                            2219                             43,813.68                                        44,228.68                                 107.06%
+            Net Asset Value per Fund Certificate
+
+
+  Đại diện có thẩm quyền của Ngân hàng giám sát                                                         Đại diện có thẩm quyền của Công ty quản lý Quỹ
+  Authorised Representative of Supervisory Bank                                                           Authorised Representative of Fund Management Company
+
+
+
+
+  Ngân hàng TNHH MTV Standard Chartered (Việt Nam)                                                        Công Ty TNHH Quản Lý Quỹ SSI
+  Vũ Quang Phan
+  Phó phòng Dịch vụ nghiệp vụ giám sát Quỹ
+CONFIDENTIAL   #
+
+
+
+
+                                                                                                                                                                 Phụ lục XXVI. Mẫu báo cáo về hoạt động của Quỹ
+                                                                                                                                                                      Appendix XXVI. Report on Fund's Operation
+
+
+                                                    (Ban hành kèm theo Thông tư số 98/2020/TT-BTC ngày 16 tháng 11 năm 2020 của Bộ trưởng Bộ Tài Chính về hướng dẫn hoạt động và quản lý quỹ đầu tư chứng khoán)
+                                       (Issued in association with Circular 98/2020/TT-BTC dated 16 November 2020 of the Minister of Finance on guiding the operation and management of the securities investment funds)
+
+
+                                                                                        BÁO CÁO HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ MỞ
+                                                                                  REPORT ON OPEN ENDED FUND'S INVESTMENT ACTIVITIES
+
+                                                                                               Tháng 06 năm 2026/ Jun 2026
+
+Tên Công ty quản lý quỹ:                                                Công Ty TNHH Quản Lý Quỹ SSI
+Fund Management Company:                                                SSI Asset Management Company Limited
+Tên ngân hàng giám sát:                                                 Ngân hàng TNHH Một thành viên Standard Chartered (Việt Nam)
+Supervising bank:                                                       Standard Chartered Bank (Vietnam) Limited
+Tên Quỹ:                                                                Quỹ Đầu tư Lợi thế Cạnh tranh Bền vững SSI (SSISCA)
+Fund name:                                                              SSI Sustainable Competitive Advantage Fund (SSISCA)
+Ngày lập báo cáo:                                                     Ngày 03 tháng 07 năm 2026
+Reporting Date:                                                         03 Jul 2026
+
+
+      A.    BÁO CÁO CHUNG VỀ HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ/GENERAL INFORMATION ON FUND'S INVESTMENT ACTIVITIES
+      II    BÁO CÁO KẾT QUẢ HOẠT ĐỘNG / PROFIT AND LOSS REPORT
+
+      STT                          Nội dung                             Mã chỉ tiêu            Tháng 06 năm 2026                         Tháng 05 năm 2026                         Lũy kế từ đầu năm
+      No                           Indicator                              Code                      Jun 2026                                   May 2026                       Accumulated from beginning of year
+            Thu nhập từ hoạt động đầu tư
+       I                                                                      2220
+            Income from Investment Activities                                                                  5,279,984,040                             5,514,796,374                               13,547,393,225
+            Thu từ bất động sản cho thuê (không áp dụng)
+       1                                                                       2223
+            Income from rental property (not applicable)                                                                        -                                        -                                            -
+...         ...                                                         ...            ...                                          …                                        …
+            Cổ tức, trái tức được nhận
+       2                                                                       2221
+            Dividend income, interest income from bonds                                                             5,273,960,000                           5,510,943,200                              13,525,791,800
+...         ...                                                         ...            ...                                          …                                        …
+            Cổ tức được nhận
+                                                                              2221.1
+            Dividends income                                                                                        5,273,960,000                           5,510,943,200                              13,525,791,800
+            Trái tức được nhận
+                                                                              2221.2
+            Interest income from bonds                                                                                          -                                        -                                            -
+            Lãi được nhận
+       3                                                                       2222
+            Interest income                                                                                            6,024,040                                3,853,174                                   21,601,425
+...         ...                                                         ...            ...                                          ...                                      ...
+            Lãi tiền gửi ngân hàng
+                                                                              2222.1
+            Interest income from bank deposits                                                                         6,024,040                                3,853,174                                   21,601,425
+            Lãi công cụ thị trường tiền tệ
+                                                                              2222.2
+            Interest income from Money market instruments                                                                       -                                        -                                            -
+            Lãi hợp đồng mua lại đảo ngược
+                                                                              2222.3
+            Interest income from reverse repo contracts                                                                         -                                        -                                            -
+            Các khoản thu nhập khác
+       4                                                                       2223
+            Other incomes                                                                                                       -                                        -                                            -
+...         ...                                                         ...            ...                                          ...                                      ...
+            Thu nhập khác về đầu tư
+                                                                              2223.1
+            Other investment incomes                                                                                            -                                        -                                            -
+            Thu nhập khác
+                                                                              2223.2
+            Other incomes                                                                                                       -                                        -                                            -
+            Chi phí dự phòng nợ phải thu khó đòi về cổ tức, tiền lãi
+            và xử lý tổn thất nợ phải thu khó đòi về cổ tức, tiền lãi
+            Provision expense for bad debts from dividends, interest          2223.3
+            income and written off bad debts from dividends,
+            interest income                                                                                                     -                                        -                                            -
+            Chi phí
+      II                                                                      2224
+            Expenses                                                                                           2,283,075,183                             2,604,878,308                               14,775,155,416
+            Chi phí quản lý trả cho Công ty quản lý quỹ
+       1                                                                       2225
+            Management Fee paid to Fund Management Company
+                                                                                                                    1,923,649,654                           2,044,894,847                              11,701,775,024
+...         ...                                                         ...            ...                                          ...                                      ...
+            Chi phí lưu ký, giám sát trả cho Ngân hàng Giám
+            sát/VSDC
+       2                                                                       2226
+            Custody fee, Supervising fee paid to Supervising
+            Bank/VSDC                                                                                                104,790,225                              115,854,133                                  651,274,814
+...         ...                                                         ...            ...                                          ...                                      ...
+            Chi phí dịch vụ lưu ký - bảo quản tài sản
+                                                                              2226.1
+            Custodian service - Safe Custody Fee                                                                      54,961,420                               58,425,567                                  334,336,432
+            Chi phí dịch vụ lưu ký - giao dịch chứng khoán
+                                                                              2226.2
+            Custodian service - Transaction fee                                                                        4,470,000                                9,750,000                                   44,520,000
+            Chi phí dịch vụ lưu ký cho chứng khoán cơ sở, phí quản
+            lý vị thế và tài sản phái sinh trả cho VSDC
+                                                                              2226.3
+            Custodian service - Depository fee, Position and Margin
+            management fee paid to VSDC                                                                                9,084,270                                9,117,693                                   51,756,340
+            Chi phí giám sát
+                                                                              2226.4
+            Supervisory fee                                                                                           36,274,535                               38,560,873                                  220,662,042
+            Chi phí quản trị quỹ và các chi phí khác mà công ty
+            quản lý quỹ trả cho tổ chức cung cấp dịch vụ có liên
+       3    quan                                                         2227
+            Fund Administration Fee, and other fees paid to relevant
+            Fund's service providers                                                                                  69,162,500                               71,077,001                                  418,099,635
+...         ...                                                      ...               ...                                          ...                                      ...
+            Chi phí quản trị Quỹ
+                                                                              2227.1
+            Fund Administration Fee                                                                                   55,962,500                               57,877,001                                  338,899,635
+            Chi phí dịch vụ Đại lý Chuyển nhượng
+                                                                              2227.2
+            Transfer Agency Fee                                                                                       13,200,000                               13,200,000                                   79,200,000
+            Chi phí dịch vụ quản lý bất động sản (không áp dụng)
+       4                                                                      2231
+            Real Estate Management Service fee (not applicable)                                                                 -                                        -                                            -
+CONFIDENTIAL      #
+
+
+
+
+      STT                           Nội dung                          Mã chỉ tiêu          Tháng 06 năm 2026                     Tháng 05 năm 2026                       Lũy kế từ đầu năm
+      No                            Indicator                           Code                    Jun 2026                               May 2026                     Accumulated from beginning of year
+...         ...                                                       ...            ...                                    ...                                    ...
+            Chi phí dịch vụ định giá bất động sản (không áp dụng)
+       5                                                                    2232
+            Real estate valuation service fees (not applicable)                                                         -                                      -                                         -
+...         ...                                                       ...            ...                                    ...                                    ...
+            Chi phí kiểm toán trả cho tổ chức kiểm toán
+       6                                                                     2228
+            Audit fee                                                                                           8,876,712                              9,172,603                             53,556,164
+...         ...                                                       ...            ...                                    ...                                    ...
+            Chi phí dịch vụ tư vấn pháp lý, dịch vụ báo giá và các
+            dịch vụ hợp lý khác, thù lao trả cho ban đại diện quỹ
+       7    Legal consultancy expenses, price feed fee, other valid          2229
+            expenses, remuneration paid to Fund's Board of
+            Representatives                                                                                 15,000,000                             15,000,000                                90,000,000
+...         ...                                                       ...            ...                                    ...                                    ...
+            Thù lao Ban đại diện Quỹ
+                                                                            2229.1
+            Remuneration of Fund's Board of Representatives                                                 15,000,000                             15,000,000                                90,000,000
+            Chi phí cung cấp báo giá chứng khoán
+                                                                            2229.2
+            Price feed fee                                                                                              -                                      -                                         -
+            Chi phí dịch vụ tư vấn pháp lý
+                                                                            2229.3
+            Legal consultancy expenses                                                                                  -                                      -                                         -
+            Chi phí dự thảo, in ấn, gửi bản cáo bạch, bản cáo bạch
+            tóm tắt, báo cáo tài chính, xác nhận giao dịch, sao kê
+            tài khoản và các tài liệu khác cho nhà đầu tư; chi phí
+            công bố thông tin của quỹ; chi phí tổ chức họp đại hội
+            nhà đầu tư, ban đại diện quỹ
+       8    Fee for drafting, printing, distribution of prospectus,     2230
+            summarised prospectus, financial statements,
+            transaction confirmations, account statements and other
+            documents to investors; information disclosure fee; fee
+            for organising annual general meeting, board of
+            representatives meeting                                                                                     -                                      -                                         -
+...         ...                                                     ...              ...                                    ...                                    ...
+            Chi phí họp Đại hội Quỹ
+                                                                            2230.1
+            Meeting expenses                                                                                            -                                      -                                         -
+            Chi phí báo cáo thường niên
+                                                                            2230.2
+            Annual report expenses                                                                                      -                                      -                                         -
+            Chi phí họp, công tác của Ban đại diện
+            Fund's Board of Representatives meeting, travelling             2230.3
+            expenses                                                                                                    -                                      -                                         -
+            Chi phí công bố thông tin của Quỹ
+                                                                            2230.4
+            Expenses of information disclosure of the Fund                                                              -                                      -                                         -
+            Chi phí thiết kế, in ấn, gửi thư…
+                                                                            2230.5
+            Designing, printing, posting... expenses                                                                    -                                      -                                         -
+            Chi phí liên quan đến thực hiện các giao dịch tài sản của
+            Quỹ
+       9                                                                  2231
+            Expenses related to execution of Fund’s asset
+            transactions                                                                                   160,690,133                            347,932,567                              1,843,752,827
+...         ...                                                       ...            ...                                    ...                                    ...
+            Chi phí môi giới và chuyển nhượng
+                                                                            2231.1
+            Brokerage & transfer fee                                                                       159,650,603                            347,658,567                              1,839,218,419
+            Chi phí thanh toán bù trừ
+                                                                            2231.2
+            Clearing settlement fee                                                                             1,039,530                               274,000                                4,534,408
+            Chi phí khác
+                                                                            2231.3
+            Other Expenses                                                                                              -                                      -                                         -
+            Các loại chi phí khác
+      10                                                                     2232
+            Other expenses                                                                                       905,959                                947,157                              16,696,952
+...         ...                                                       ...            ...                                    ...                                    ...
+            Chi phí thiết lập Quỹ
+                                                                            2232.1
+            Set up Expenses                                                                                             -                                      -                                         -
+            Phí niêm yết, đăng ký chứng khoán
+                                                                            2232.2
+            Listing, registration fees                                                                                  -                                      -                                         -
+            Phí quản lý thường niên trả cho UBCKNN
+                                                                            2232.3
+            Annual management fee paid to SSC                                                                    410,959                                424,657                                2,479,452
+            Phí ngân hàng
+                                                                            2232.4
+            Bank charges                                                                                         495,000                                522,500                                3,217,500
+            Chi phí lãi vay
+                                                                            2232.5
+            Borrowing expense                                                                                           -                                      -                                         -
+            Chi phí khác
+                                                                            2232.6
+            Other Expenses                                                                                              -                                      -                                         -
+            Phí thực hiện quyền trả cho VSDC
+                                                                            2232.7
+            Fee paid to VSDC for getting the list of investors                                                          -                                      -                             11,000,000
+            Thu nhập ròng từ hoạt động đầu tư (= I - II)
+      III                                                                   2233
+            Net Income from Investment Activities (= I - II)                                           2,996,908,857                          2,909,918,066                             (1,227,762,191)
+            Lãi / (lỗ) từ hoạt động đầu tư
+      IV                                                                    2234
+            Gain / (Loss) from Investment Activities                                                 (15,457,273,200)                       (37,188,833,800)                          (58,081,478,050)
+            Lãi (lỗ) thực tế phát sinh từ hoạt động đầu tư hoặc
+            chuyển nhượng bất động sản
+       1                                                                     2235
+            Realised Gain / (Loss) from disposal of investment or
+            real estate transfer                                                                         (8,809,540,846)                        9,586,038,904                             80,447,017,339
+            Thay đổi về giá trị của các khoản đầu tư trong kỳ
+       2                                                                     2236
+            Unrealised Gain / (Loss) due to market price                                                 (6,647,732,354)                       (46,774,872,704)                         (138,528,495,389)
+            Thay đổi của giá trị tài sản ròng của Quỹ do các
+            hoạt động đầu tư trong kỳ (III + IV)
+       V    Change of Net Asset Value of the Fund due to                    2237
+            investment activities during the period
+            (= III + IV)                                                                             (12,460,364,343)                       (34,278,915,734)                          (59,309,240,241)
+            Giá trị tài sản ròng đầu kỳ
+      VI                                                                    2238
+            Net Asset Value at the beginning of period                                             1,349,941,086,828                      1,376,870,640,673                         1,269,188,560,338
+            Thay đổi giá trị tài sản ròng của Quỹ trong kỳ,
+            Trong đó
+      VII                                                                   2239
+            Change of Net Asset Value of the Fund during the
+            period, of which                                                                           4,354,777,412                        (26,929,553,845)                           85,107,303,902
+CONFIDENTIAL   #
+
+
+
+
+   STT                           Nội dung                             Mã chỉ tiêu             Tháng 06 năm 2026                       Tháng 05 năm 2026                     Lũy kế từ đầu năm
+   No                            Indicator                              Code                       Jun 2026                                 May 2026                   Accumulated from beginning of year
+          Thay đổi giá trị tài sản ròng của Quỹ do các hoạt động
+          đầu tư của Quỹ trong kỳ
+    1                                                                   2239.1
+          Change of Net Asset Value due to investment activities
+          during the period                                                                                  (12,460,364,343)                       (34,278,915,734)                        (59,309,240,241)
+          Thay đổi giá trị tài sản ròng của Quỹ do việc chi trả lợi
+          tức/ cổ tức của Quỹ cho các nhà đầu tư trong kỳ
+    2                                                                   2239.2
+          Change of Net Asset Value due to dividends payment to
+          investors during the period                                                                                      -                                      -                                         -
+          Thay đổi giá trị tài sản ròng do phát hành thêm/mua lại
+          chứng chỉ quỹ
+    3                                                                   2239.3
+          Change of Net Asset Value due to
+          subscription/redemption during the period                                                          16,815,141,755                          7,349,361,889                          144,416,544,143
+          Thay đổi giá trị tài sản ròng do phát hành thêm Chứng
+          chỉ Quỹ
+                                                                       2239.3.1
+          Change of Net Asset Value due to subscription during
+          the period                                                                                         39,174,802,411                         36,811,432,386                          331,112,589,631
+          Thay đổi giá trị tài sản ròng do mua lại Chứng chỉ Quỹ
+          Change of Net Asset Value due to redemption during the       2239.3.2
+          period                                                                                             (22,359,660,656)                       (29,462,070,497)                       (186,696,045,488)
+          Giá trị tài sản ròng cuối kỳ
+  VIII                                                                  2243
+          Net Asset Value at the end of period                                                          1,354,295,864,240                      1,349,941,086,828                       1,354,295,864,240
+          Lợi nhuận bình quân năm (chỉ áp dụng đối với
+          báo cáo năm)
+   IX                                                                   2244
+          Average annual profit (only applicable to annual
+          report)                                                                                                          -                                      -                                       -
+          Tỷ suất lợi nhuận bình quân năm (chỉ áp dụng đối với
+          báo cáo năm)
+                                                                         2245                                         0.00%                                  0.00%                                    0.00%
+          Average annual rate of return (only applicable to annual
+          report)
+
+Đại diện có thẩm quyền của Ngân hàng giám sát                                     Đại diện có thẩm quyền của Công ty quản lý Quỹ
+Authorised Representative of Supervisory Bank                                       Authorised Representative of Fund Management Company
+
+
+
+
+Ngân hàng TNHH MTV Standard Chartered (Việt Nam)                                    Công Ty TNHH Quản Lý Quỹ SSI
+Vũ Quang Phan                                                                                                              0
+Phó phòng Dịch vụ nghiệp vụ giám sát Quỹ                                                                                   0
+CONFIDENTIAL   #
+
+
+
+
+                                                                                                                                                                  Phụ lục XXVI. Mẫu báo cáo về hoạt động của Quỹ
+                                                                                                                                                                       Appendix XXVI. Report on Fund's Operation
+
+
+                                                     (Ban hành kèm theo Thông tư số 98/2020/TT-BTC ngày 16 tháng 11 năm 2020 của Bộ trưởng Bộ Tài Chính về hướng dẫn hoạt động và quản lý quỹ đầu tư chứng khoán)
+                                       (Issued in association with Circular 98/2020/TT-BTC dated 16 November 2020 of the Minister of Finance on guiding the operation and management of the securities investment funds)
+
+
+                                                                               BÁO CÁO HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ MỞ
+                                                                         REPORT ON OPEN ENDED FUND'S INVESTMENT ACTIVITIES
+
+                                                                               Tại ngày 30 tháng 06 năm 2026/ As at 30 Jun 2026
+
+
+ Tên Công ty quản lý quỹ:                              Công Ty TNHH Quản Lý Quỹ SSI
+ Fund Management Company:                              SSI Asset Management Company Limited
+ Tên ngân hàng giám sát:                               Ngân hàng TNHH Một thành viên Standard Chartered (Việt Nam)
+ Supervising bank:                                     Standard Chartered Bank (Vietnam) Limited
+ Tên Quỹ:                                              Quỹ Đầu tư Lợi thế Cạnh tranh Bền vững SSI (SSISCA)
+ Fund name:                                            SSI Sustainable Competitive Advantage Fund (SSISCA)
+ Ngày lập báo cáo:                                   Ngày 03 tháng 07 năm 2026
+ Reporting Date:                                       03 Jul 2026
+     A.     BÁO CÁO CHUNG VỀ HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ/GENERAL INFORMATION ON FUND'S INVESTMENT ACTIVITIES
+    III     BÁO CÁO DANH MỤC ĐẦU TƯ / INVESTMENT PORTFOLIO REPORT
+
+
+                                                        Mã chỉ                                                    Giá thị trường                                                     Tỷ lệ % Tổng giá trị tài sản
+    STT                       Loại                                            Số Lượng                                                                 Tổng giá trị (Đồng)
+                                                         tiêu                                         hoặc giá trị hợp lý tại ngày báo cáo                                                   của Quỹ
+    No.                     Category                                          Quantity                                                                    Value (VND)
+                                                         Code                                                      Market price                                                              % of total asset
+
+            BẤT ĐỘNG SẢN ĐẦU TƯ (KHÔNG ÁP DỤNG)
+     I      REAL ESTATE INVESTMENT (NOT
+            APPLICABLE)
+
+
+
+
+            TỔNG
+                                                         2264
+            TOTAL
+            CỔ PHIẾU NIÊM YẾT, ĐĂNG KÝ GIAO DỊCH,
+     II     CHỨNG CHỈ QUỸ NIÊM YẾT                       2246
+            SHARES LISTED, SHARES REGISTERED
+
+
+
+
+     1      ACB                                          2246.1                           1,216,168                                    22,650                        27,546,205,200                              2.01%
+
+
+     2      CTD                                          2246.2                             644,125                                    72,700                        46,827,887,500                              3.42%
+
+
+     3      CTG                                          2246.3                           1,865,944                                    33,950                        63,348,798,800                              4.62%
+
+
+     4      DGW                                          2246.4                              32,600                                    40,200                          1,310,520,000                             0.10%
+
+
+     5      FPT                                          2246.5                             361,923                                    70,200                        25,406,994,600                              1.85%
+
+
+     6      FRT                                          2246.6                             164,115                                   120,000                        19,693,800,000                              1.44%
+
+
+     7      GMD                                          2246.7                             521,266                                    73,600                        38,365,177,600                              2.80%
+
+
+     8      HDB                                          2246.8                           2,398,393                                    25,850                        61,998,459,050                              4.52%
+
+
+     9      HDG                                          2246.9                             959,970                                    20,800                        19,967,376,000                              1.46%
+
+
+    10      HPG                                         2246.10                           3,853,585                                    23,300                        89,788,530,500                              6.55%
+
+
+    11      IDC                                         2246.11                             152,000                                    41,500                          6,308,000,000                             0.46%
+
+
+    12      KDH                                         2246.12                             320,700                                    21,600                          6,927,120,000                             0.51%
+
+
+    13      MBB                                         2246.13                           2,460,949                                    25,200                        62,015,914,800                              4.52%
+
+
+    14      MSN                                         2246.14                             555,400                                    72,100                        40,044,340,000                              2.92%
+
+
+    15      MWG                                         2246.15                             923,700                                    78,100                        72,140,970,000                              5.26%
+
+
+    16      NLG                                         2246.16                           1,567,063                                    26,150                        40,978,697,450                              2.99%
+
+
+    17      PHR                                         2246.17                             834,900                                    63,000                        52,598,700,000                              3.84%
+
+
+    18      PNJ                                         2246.18                             813,800                                    63,000                        51,269,400,000                              3.74%
+
+
+    19      PVS                                         2246.19                             410,000                                    38,100                        15,621,000,000                              1.14%
+
+
+    20      PVT                                         2246.20                             883,700                                    19,850                        17,541,445,000                              1.28%
+CONFIDENTIAL   #
+
+
+
+
+                                                            Mã chỉ                                       Giá thị trường                                             Tỷ lệ % Tổng giá trị tài sản
+    STT                           Loại                                Số Lượng                                                         Tổng giá trị (Đồng)
+                                                             tiêu                            hoặc giá trị hợp lý tại ngày báo cáo                                           của Quỹ
+    No.                         Category                              Quantity                                                            Value (VND)
+                                                             Code                                         Market price                                                      % of total asset
+
+
+    21    REE                                               2246.21               763,030                                     49,650                 37,884,439,500                            2.76%
+
+
+    22    STB                                               2246.22               652,500                                     73,800                 48,154,500,000                            3.51%
+
+
+    23    TCB                                               2246.23              1,962,800                                    33,500                 65,753,800,000                            4.80%
+
+
+    24    TCX                                               2246.24               577,627                                     44,400                 25,646,638,800                            1.87%
+
+
+    25    VCB                                               2246.25              1,129,761                                    62,200                 70,271,134,200                            5.13%
+
+
+    26    VCI                                               2246.26              1,620,580                                    24,350                 39,461,123,000                            2.88%
+
+
+    27    VHM                                               2246.27               595,300                                    151,800                 90,366,540,000                            6.59%
+
+
+    28    VIC                                               2246.28               470,200                                    220,000               103,444,000,000                             7.55%
+
+
+    29    VPB                                               2246.29              2,235,100                                    27,000                 60,347,700,000                            4.40%
+
+
+    30    VRE                                               2246.30               179,400                                     28,500                  5,112,900,000                            0.37%
+
+           TỔNG
+                                                             2247                                                                              1,306,142,112,000                            95.29%
+           TOTAL
+           CỔ PHIẾU CHƯA NIÊM YẾT, ĐĂNG KÝ GIAO
+    III    DỊCH, CHỨNG CHỈ QUỸ KHÔNG NIÊM YẾT                2248
+           SHARES UNLISTED, UNREGISTERED FOR
+
+
+
+
+           TỔNG
+                                                             2249                                                                                                 -                           0.00%
+           TOTAL
+
+           TRÁI PHIẾU
+    IV                                                       2251
+           BONDS
+
+
+
+
+          Trái phiếu niêm yết
+     1                                                      2251.1                                                                                                -                            0.00%
+          Listed bonds
+          Trái phiếu chưa niêm yết, trái phiếu phát hành
+     2    riêng lẻ                                          2251.2                                                                                                -                            0.00%
+          Unlisted Bonds, Private placement bonds
+           TỔNG
+                                                             2252                                                                                                 -                           0.00%
+           TOTAL
+
+           CÁC LOẠI CHỨNG KHOÁN KHÁC
+     V                                                       2253
+           OTHER SECURITIES
+
+
+
+
+          Quyền mua chứng khoán
+     1                                                      2253.1                                                                                                -                            0.00%
+          Investment - Rights
+
+          Chi tiết loại hợp đồng phái sinh(*)
+     2                                                      2253.2                                                                                                -                            0.00%
+          Index future contracts
+
+           TỔNG
+                                                             2254                                                                                                 -                           0.00%
+           TOTAL
+
+           TỔNG CÁC LOẠI CHỨNG KHOÁN
+                                                             2255                                                                              1,306,142,112,000                            95.29%
+           TOTAL TYPES OF SECURITIES
+
+           CÁC TÀI SẢN KHÁC
+    VI                                                       2256
+           OTHER ASSETS
+
+
+
+
+          Cổ tức được nhận
+     1                                                      2256.1                                                                                    3,739,200,000                            0.27%
+          Dividend receivables
+
+          Lãi trái phiếu được nhận
+     2                                                      2256.2                                                                                                -                            0.00%
+          Coupon receivables
+          Lãi tiền gửi và công cụ thị trường tiền tệ được
+          nhận
+     3                                                      2256.3                                                                                                -                            0.00%
+          Interest receivables from bank deposits and
+          Money market instruments
+          Tiền bán chứng khoán chờ thu
+     4                                                      2256.4                                                                                                -                            0.00%
+          Outstanding Settlement of sales transactions
+
+          Phải thu cho khoản cổ phiếu hạn chế chờ mua
+     5    Receivable from AP/Investors on securities on     2256.5                                                                                                -                            0.00%
+          hold of buying
+CONFIDENTIAL   #
+
+
+
+
+                                                        Mã chỉ                           Giá thị trường                                                Tỷ lệ % Tổng giá trị tài sản
+    STT                            Loại                          Số Lượng                                                 Tổng giá trị (Đồng)
+                                                         tiêu                hoặc giá trị hợp lý tại ngày báo cáo                                              của Quỹ
+    No.                          Category                        Quantity                                                    Value (VND)
+                                                         Code                             Market price                                                         % of total asset
+
+
+            Phải thu khác
+     6                                                  2256.6                                                                                       -                            0.00%
+            Other receivables
+
+            Tài sản khác
+     7                                                  2256.7                                                                                       -                            0.00%
+            Other assets
+
+            TỔNG
+                                                        2257                                                                           3,739,200,000                             0.27%
+            TOTAL
+
+            TIỀN
+    VII                                                 2258
+            CASH
+
+            Tiền, tương đương tiền
+     1                                                   2259                                                                           60,757,918,065                            4.43%
+            Cash, Cash Equivalent
+
+
+
+
+            Tiền gửi ngân hàng
+    1.1                                                 2259.1                                                                          60,757,918,065                            4.43%
+            Cash at Bank
+
+            Các khoản tương đương tiền
+    1.2                                                 2259.2                                                                                       -                            0.00%
+            Cash Equivalents
+
+            Tiền gửi ngân hàng có kỳ hạn trên 3 tháng
+     2                                                   2260                                                                                        -                            0.00%
+            Deposits with term over three (03) months
+
+
+
+
+            Công cụ thị trường tiền tệ
+     3                                                  2261.1                                                                                       -                            0.00%
+            Money market instruments
+
+            TỔNG
+                                                        2262                                                                         60,757,918,065                              4.43%
+            TOTAL
+
+            Tổng giá trị danh mục
+   VIII                                                 2263                                                                       1,370,639,230,065                          100.00%
+            Total value of portfolio
+
+
+ Đại diện có thẩm quyền của Ngân hàng giám sát                            Đại diện có thẩm quyền của Công ty quản lý Quỹ
+ Authorised Representative of Supervisory Bank                              Authorised Representative of Fund Management Company
+
+
+
+
+ Ngân hàng TNHH MTV Standard Chartered (Việt Nam)                           Công Ty TNHH Quản Lý Quỹ SSI
+ Vũ Quang Phan
+ Phó phòng Dịch vụ nghiệp vụ giám sát Quỹ
+CONFIDENTIAL   #
+
+
+
+
+                                                                                                                                                                                                       Mẫu số B01 - QM Báo cáo thu nhập
+                                                                                                                                                                                   Template B01 - QM Statement of Comprehensive Income
+
+
+
+                                                                                                                            (Ban hành kèm theo Thông tư 198/2012/TT-BTC ngày 15 tháng 11 năm 2012 về chế độ kế toán áp dụng đối với quỹ mở)
+                                                                                                                           (Issued in association with Circular 198/2012/TT-BTC dated 15 Nov 2012 on the Accounting Policies for Open-Ended Fund)
+
+
+                                                                                                       BÁO CÁO THU NHẬP
+                                                                                               STATEMENT OF COMPREHENSIVE INCOME
+
+                                                                                                     Tháng 06 năm 2026/ Jun 2026
+
+Tên Công ty quản lý quỹ:                                                                                     Công Ty TNHH Quản Lý Quỹ SSI
+Fund Management Company:                                                                                     SSI Asset Management Company Limited
+Tên ngân hàng giám sát:                                                                                      Ngân hàng TNHH Một thành viên Standard Chartered (Việt Nam)
+Supervising bank:                                                                                            Standard Chartered Bank (Vietnam) Limited
+Tên Quỹ:                                                                                                     Quỹ Đầu tư Lợi thế Cạnh tranh Bền vững SSI (SSISCA)
+Fund name:                                                                                                   SSI Sustainable Competitive Advantage Fund (SSISCA)
+Ngày lập báo cáo:                                                                                          Ngày 03 tháng 07 năm 2026
+Reporting Date:                                                                                              03 Jul 2026
+
+
+                                                                                                                                      Năm 2026                                                           Năm 2025
+                                                                                                                                      Year 2026                                                          Year 2025
+                                      Chỉ tiêu                                         Mã số   Thuyết minh
+                                     Indicator                                         Code       Note
+                                                                                                                  Tháng 06 năm 2026                      Số lũy kế                Tháng 06 năm 2025                     Số lũy kế
+                                                                                                                       Jun 2026                          Year-to-date                   Jun 2025                         Year-to-date
+I. THU NHẬP, DOANH THU HOẠT ĐỘNG ĐẦU TƯ
+                                                                                        01                                 (10,177,289,160)                (44,534,084,825)                  41,984,228,138                     17,012,562,856
+Investment income
+1.1. Cổ tức được chia
+                                                                                        02                                      5,273,960,000                  13,525,791,800                   1,019,847,488                      6,497,662,088
+Dividend income
+1.2. Tiền lãi được nhận
+                                                                                        03                                          6,024,040                      21,601,425                      40,073,150                         61,185,168
+Interest income
+Lãi tiền gửi ngân hàng
+                                                                                       03.1                                         6,024,040                      21,601,425                      40,073,150                         61,185,168
+Interest income from bank deposits
+Lãi công cụ thị trường tiền tệ
+                                                                                       03.2                                                 -                               -                                -                                  -
+Interest income from Money market instruments
+Lãi trái phiếu
+                                                                                       03.3                                                 -                               -                                -                                  -
+Interest income from bonds
+Tiền lãi hợp đồng mua lại đảo ngược được nhận
+                                                                                       03.4                                                 -                               -                                -                                  -
+Reverse repo contract interest received
+1.3. Lãi (lỗ) bán các khoản đầu tư
+                                                                                        04                                    (8,809,540,846)                  80,447,017,339                   4,391,715,289                     21,380,973,434
+Realized gain (losses) from disposal investments
+1.4. Chênh lệch tăng, giảm đánh giá lại các khoản đầu tư chưa thực hiện
+                                                                                        05                                    (6,647,732,354)               (138,528,495,389)                  36,532,592,211                    (10,927,257,834)
+Unrealized gain (losses) from investment revaluation
+1.5. Doanh thu khác
+                                                                                        06                                                  -                               -                                -                                  -
+Other income
+1.6. Chênh lệch lãi, lỗ tỷ giá hối đoái đã và chưa thực hiện
+                                                                                        07                                                  -                               -                                -                                  -
+Realized and unrealized gain (losses) from foreign exchange
+1.7. Doanh thu khác về đầu tư
+                                                                                        08                                                  -                               -                                -                                  -
+Other investment income
+1.8. Dự phòng nợ phải thu và dự thu khó đòi về cổ tức, tiền lãi và xử lý tổn thất nợ
+phải thu khó đòi về cổ tức, tiền lãi
+                                                                                        09                                                  -                               -                                -                                  -
+Provisions for bad debts from dividends, interest income and written off bad debts
+from dividends, interest income
+II. CHI PHÍ ĐẦU TƯ
+                                                                                        10                                     160,690,133                    1,843,752,827                      93,969,568                        824,634,750
+INVESTMENT EXPENSES
+2.1. Chi phí giao dịch mua, bán các khoản đầu tư
+                                                                                        11                                       160,690,133                    1,843,752,827                      93,969,568                        824,634,750
+Expense for purchasing and selling investments
+Phí môi giới, chuyển nhượng
+                                                                                       11.1                                      159,650,603                    1,839,218,419                      93,752,634                        822,746,797
+Brokerage & transfer fee
+Chi phí thanh toán bù trừ
+                                                                                       11.2                                         1,039,530                       4,534,408                         216,934                           1,887,953
+Clearing settlement fee
+2.2. Chi phí dự phòng nợ phải thu khó đòi và xử lý tổn thất phải thu khó đòi
+                                                                                        12                                                  -                               -                                -                                  -
+Provision expense
+2.3. Chi phí lãi vay
+                                                                                        13                                                  -                               -                                -                                  -
+Borrowing interest expense
+2.4. Chi phí dự phòng giảm giá tài sản nhận thế chấp và xử lý tổn thất các khoản đầu
+tư cho vay có tài sản nhận thế chấp                                                     14                                                  -                               -                                -                                  -
+Impairment expense for devaluation of assets received as pledge
+2.5. Chi phí đầu tư khác
+                                                                                        15                                                  -                               -                                -                                  -
+Other investment expenses
+CONFIDENTIAL   #
+
+
+
+
+                                                                                                                                  Năm 2026                                                Năm 2025
+                                                                                                                                  Year 2026                                               Year 2025
+                                        Chỉ tiêu                                         Mã số     Thuyết minh
+                                       Indicator                                         Code         Note
+                                                                                                                 Tháng 06 năm 2026            Số lũy kế             Tháng 06 năm 2025                Số lũy kế
+                                                                                                                      Jun 2026                Year-to-date                Jun 2025                    Year-to-date
+III. CHI PHÍ HOẠT ĐỘNG CỦA QUỸ
+                                                                                          20                              2,122,385,050           12,931,402,589              1,793,508,816                  8,625,621,567
+OPERATING EXPENSES
+3.1.Phí quản lý Quỹ mở
+                                                                                          20.1                              1,923,649,654           11,701,775,024              1,307,384,925                  7,324,228,997
+Management fee
+3.2. Phí dịch vụ lưu ký tài sản Quỹ mở
+                                                                                          20.2                                 68,515,690             430,612,772                 46,077,735                    265,758,295
+Custodian fee
+Phí dịch vụ lưu ký - bảo quản tài sản
+                                                                                         20.2.1                                54,961,420             334,336,432                 37,353,857                    209,263,682
+Custodian service - Safe Custody Fee
+Phí dịch vụ lưu ký - giao dịch chứng khoán
+                                                                                         20.2.2                                 4,470,000              44,520,000                  3,165,000                     25,815,000
+Custodian service - Transaction fee
+Phí dịch vụ lưu ký cho chứng khoán cơ sở, phí quản lý vị thế và tài sản phái sinh trả
+cho VSDC
+                                                                                         20.2.3                                 9,084,270              51,756,340                  5,558,878                     30,679,613
+Custodian service - Depository fee, Position and Margin management fee paid to
+VSDC
+3.3. Phí dịch vụ giám sát
+                                                                                          20.3                                 36,274,535             220,662,042                 24,653,542                    138,114,034
+Supervising fee
+3.4. Phí dịch vụ quản trị Quỹ mở
+                                                                                          20.4                                 55,962,500             338,899,635                 55,962,500                    335,775,000
+Fund administrative fee
+3.5. Phí dịch vụ đại lý chuyển nhượng
+                                                                                          20.5                                 13,200,000              79,200,000                 13,200,000                     79,200,000
+Transfer agent fee
+3.6. Phí dịch vụ khác của Nhà cung cấp dịch vụ cho Quỹ mở
+                                                                                          20.6                                          -                        -                          -                                -
+Other service fees
+3.6.1.Phí cung cấp dịch vụ tính giá trị tài sản ròng tham chiếu (iNAV) trả cho HOSE
+                                                                                         20.6.1                                         -                        -                          -                                -
+Accrual expenses payable to HOSE for iNAV calculation
+3.6.2. Phí cấp quyền sử dụng chỉ số trả cho HOSE
+                                                                                         20.6.2                                         -                        -                          -                                -
+Accrual expenses payable to HOSE for Index usage
+3.7. Chi phí họp, Đại hội Quỹ mở
+                                                                                          20.7                                          -                        -               323,048,196                    343,485,337
+Meeting and General Meeting expense
+3.8. Chi phí kiểm toán
+                                                                                          20.8                                  8,876,712              53,556,164                  6,480,000                     39,096,000
+Audit fee
+3.9. Chi phí thanh lý tài sản Quỹ mở
+                                                                                          20.9                                          -                        -                          -                                -
+Asset disposal expense
+3.10. Chi phí hoạt động khác
+                                                                                         20.10                                 15,905,959             106,696,952                 16,701,918                     99,963,904
+Other operating expenses
+Thù lao ban đại diện Quỹ
+                                                                                        20.10.01                               15,000,000              90,000,000                 15,000,000                     90,000,000
+Remuneration of Fund's Board of Representatives
+Chi phí công tác, họp của ban đại diện
+                                                                                        20.10.02                                        -                        -                          -                                -
+Fund's Board of Representatives travelling, meeting expenses
+Chi phí báo cáo thường niên
+                                                                                        20.10.03                                        -                        -                          -                                -
+Annual report expenses
+Chi phí cung cấp báo giá chứng khoán
+                                                                                        20.10.04                                        -                        -                          -                                -
+Price feed fee
+Chi phí dịch vụ tư vấn pháp lý
+                                                                                        20.10.05                                        -                        -                          -                                -
+Legal consultancy expenses
+Chi phí thiết lập Quỹ
+                                                                                        20.10.06                                        -                        -                          -                                -
+Set up fee
+Phí quản lý thường niên trả UBCKNN
+                                                                                        20.10.07                                 410,959                 2,479,452                   821,918                         4,958,904
+Annual fee paid to SSC
+Phí ngân hàng
+                                                                                        20.10.08                                 495,000                 3,217,500                   880,000                         3,905,000
+Bank charges
+Chi phí công bố thông tin của Quỹ
+                                                                                        20.10.09                                        -                        -                          -                                -
+Expenses for information disclosure of the Fund
+Phí thiết kế, in ấn, gửi thư…
+                                                                                        20.10.10                                        -                        -                          -                                -
+Designing, printing, posting... expenses
+Phí thực hiện quyền trả cho VSDC
+                                                                                        20.10.11                                        -              11,000,000                           -                        1,100,000
+Fee paid to VSDC for getting the list of investors
+Phí đăng ký niêm yết bổ sung trả VSDC
+                                                                                        20.10.12                                        -                        -                          -                                -
+Additional registration fee paid to VSDC
+Phí niêm yết
+                                                                                        20.10.13                                        -                        -                          -                                -
+Listing fee
+CONFIDENTIAL   #
+
+
+
+
+                                                                                               Năm 2026                                                     Năm 2025
+                                                                                               Year 2026                                                    Year 2025
+                                Chỉ tiêu           Mã số     Thuyết minh
+                               Indicator           Code         Note
+                                                                             Tháng 06 năm 2026              Số lũy kế                 Tháng 06 năm 2025                Số lũy kế
+                                                                                  Jun 2026                  Year-to-date                    Jun 2025                    Year-to-date
+Chi phí khác
+                                                  20.10.14                                           -                             -                          -                                -
+Other expenses
+IV. KẾT QUẢ HOẠT ĐỘNG ĐẦU TƯ
+GAIN (LOSSES) FROM INVESTMENT                       23                              (12,460,364,343)            (59,309,240,241)               40,096,749,754                   7,562,306,539
+(23 = 01-10-20)
+V. KẾT QUẢ THU NHẬP VÀ CHI PHÍ KHÁC
+                                                    24                                               -                             -                          -                                -
+OTHER INCOME AND EXPENSE
+5.1. Thu nhập khác
+                                                    24.1                                             -                             -                          -                                -
+Other income
+5.2. Chi phí khác
+                                                    24.2                                             -                             -                          -                                -
+Other expenses
+VI. TỔNG LỢI NHUẬN KẾ TOÁN TRƯỚC THUẾ
+PROFIT BEFORE TAX                                   30                              (12,460,364,343)            (59,309,240,241)               40,096,749,754                   7,562,306,539
+(30=23+24)
+6.1. Lợi nhuận/(lỗ) đã thực hiện
+                                                     31                                (5,812,631,989)             79,219,255,148                 3,564,157,543                  18,489,564,373
+Realized profit (losses)
+6.2. Lợi nhận/(lỗ) chưa thực hiện
+                                                     32                                (6,647,732,354)           (138,528,495,389)               36,532,592,211                 (10,927,257,834)
+Unrealized profit (losses)
+VII. CHI PHÍ THUẾ TNDN
+                                                    40                                               -                             -                          -                                -
+CORPORATE INCOME TAX
+VIII. LỢI NHUẬN KẾ TOÁN SAU THUẾ TNDN
+PROFIT AFTER TAX                                    41                              (12,460,364,343)            (59,309,240,241)               40,096,749,754                   7,562,306,539
+(41=30-40)
+
+
+                               Người lập:                                                                         Người duyệt:
+
+
+
+
+_______________________________________________                   ___________________________________________                                   _____________________________
+CONFIDENTIAL#
+
+
+
+
+                                                                                                                                              Phụ lục XXVI. Mẫu báo cáo về hoạt động của Quỹ
+                                                                                                                                                   Appendix XXVI. Report on Fund's Operation
+
+
+
+                                (Ban hành kèm theo Thông tư số 98/2020/TT-BTC ngày 16 tháng 11 năm 2020 của Bộ trưởng Bộ Tài Chính về hướng dẫn hoạt động và quản lý quỹ đầu tư chứng khoán)
+                   (Issued in association with Circular 98/2020/TT-BTC dated 16 November 2020 of the Minister of Finance on guiding the operation and management of the securities investment funds)
+
+
+                                                                         BÁO CÁO HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ MỞ
+                                                                   REPORT ON OPEN ENDED FUND'S INVESTMENT ACTIVITIES
+                                                                                     Tháng 06 năm 2026/ Jun 2026
+
+ Tên Công ty quản lý quỹ:                                                               Công Ty TNHH Quản Lý Quỹ SSI
+ Fund Management Company:                                                               SSI Asset Management Company Limited
+ Tên ngân hàng giám sát:                                                                Ngân hàng TNHH Một thành viên Standard Chartered (Việt Nam)
+ Supervising bank:                                                                      Standard Chartered Bank (Vietnam) Limited
+ Tên Quỹ:                                                                               Quỹ Đầu tư Lợi thế Cạnh tranh Bền vững SSI (SSISCA)
+ Fund name:                                                                             SSI Sustainable Competitive Advantage Fund (SSISCA)
+ Ngày lập báo cáo:                                                                    Ngày 03 tháng 07 năm 2026
+ Reporting Date:                                                                        03 Jul 2026
+
+    A.    BÁO CÁO CHUNG VỀ HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ/GENERAL INFORMATION ON FUND'S INVESTMENT ACTIVITIES
+    V     MỘT SỐ CHỈ TIÊU KHÁC / OTHER INDICATORS
+   STT                                     Chỉ tiêu                                     Mã chỉ tiêu                Tháng 06 năm 2026                            Tháng 05 năm 2026
+   No                                     Indicators                                      Code                          Jun 2026                                      May 2026
+          CÁC CHỈ TIÊU VỀ HIỆU QUẢ HOẠT ĐỘNG
+     I                                                                                    2264
+          INVESTMENT PERFORMANCE INDICATORS
+          Tỷ lệ giá dịch vụ quản lý quỹ trả cho công ty quản lý quỹ/Giá trị tài sản
+          ròng trung bình trong kỳ (%)
+     1                                                                                     2265                                              1.73%                                           1.78%
+          Management fee paid to the fund management company/Average NAV
+          (%)
+          Tỷ lệ giá dịch vụ lưu ký, giám sát trả cho Ngân hàng Giám sát/Giá trị tài
+          sản ròng trung bình trong kỳ (%)
+     2                                                                                     2266                                              0.09%                                           0.09%
+          Custody and supervising fees paid to the Supervisory Bank/Average NAV
+          (%)
+          Tỷ lệ chi phí dịch vụ quản trị quỹ, và các chi phí khác mà công ty quản lý
+          quỹ trả cho tổ chức cung cấp dịch vụ có liên quan/Giá trị tài sản ròng của
+     3    quỹ trung bình trong kỳ (%)                                                     22661                                              0.07%                                           0.07%
+          Fund admin fee, and other fees paid to relating services providers by the
+          fund management company/Average NAV (%)
+          Chi phí kiểm toán trả cho tổ chức kiểm toán (nếu phát sinh)/Giá trị tài sản
+     4    ròng trung bình trong kỳ (%)                                                     2267                                              0.01%                                           0.01%
+          Auditing fee paid to auditing organizations (if any)/Average NAV (%)
+          Chi phí trả cho tổ chức quản lý bất động sản/ Giá trị tài sản
+          ròng trung bình trong kỳ (%) (không áp dụng)
+     5                                                                                     2286                                                   -                                                -
+          Fee paid to Real Estate management organisation/ Average NAV (%) (not
+          applicable)
+
+          Chi phí trả cho doanh nghiệp thẩm định giá bất động sản/Giá
+          trị tài sản ròng trung bình trong kỳ (%) (không áp dụng)
+     6                                                                                     2287                                                   -                                                -
+          Fee paid to Real Estate valuation service provider/ Average NAV (%) (not
+          applicable)
+
+          Chi phí dịch vụ tư vấn pháp lý, dịch vụ báo giá và các dịch vụ hợp lý khác,
+          thù lao trả cho ban đại diện quỹ/Giá trị tài sản ròng trung bình trong kỳ
+     7    (%)                                                                              2268                                              0.01%                                           0.01%
+          Legal consultancy, price quotation and other appropriate service fees;
+          remunerations paid to the Board of Representatives/Average NAV (%)
+          Tỷ lệ chi phí /Giá trị tài sản ròng trung bình trong kỳ (%)
+     8                                                                                     2269                                              2.05%                                           2.27%
+           Expense/Average NAV (%)
+     9    Tốc độ vòng quay danh mục trong kỳ (%)/Portfolio turnover rate (%)              2270                                            79.58%                                          159.34%
+CONFIDENTIAL  #
+
+
+
+
+    STT                                      Chỉ tiêu                                     Mã chỉ tiêu                 Tháng 06 năm 2026                                  Tháng 05 năm 2026
+    No                                      Indicators                                      Code                           Jun 2026                                            May 2026
+            Tỷ lệ thu nhập (tính cả thu nhập từ lãi, cổ tức, trái tức, chênh
+            lệch giá)/ Giá trị tài sản ròng (không áp dụng)
+     10                                                                                      2287                                                          -                                                    -
+            Income (including interest income, dividend, coupon income and
+            unrealised gain)/ Average NAV (%) (not applicable)
+            CÁC CHỈ TIÊU KHÁC
+     II                                                                                     2272
+            OTHER INDICATORS
+            Quy mô quỹ đầu kỳ (tính theo mệnh giá chứng chỉ quỹ)
+            Fund scale at the beginning of the period (based on par value of fund            2273                                          305,218,444,600                                    303,571,805,900
+            certificate)
+            Tổng giá trị chứng chỉ quỹ đang lưu hành đầu kỳ
+     1                                                                                       2274                                          305,218,444,600                                    303,571,805,900
+            Total value of outstanding Fund Certificate at the beginning of period
+            Tổng số lượng chứng chỉ quỹ đang lưu hành đầu kỳ
+                                                                                             2275                                            30,521,844.46                                      30,357,180.59
+            Total number of outstanding Fund Certificate at the beginning of period
+            Thay đổi quy mô quỹ trong kỳ (tính theo mệnh giá chứng chỉ quỹ)
+            Change of Fund scale during the period (based on par value of fund               2276                                            3,884,954,400                                      1,646,638,700
+            certificate)
+            Thay đổi số lượng chứng chỉ quỹ trong kỳ
+                                                                                            22761                                               388,495.44                                         164,663.87
+            Change of Number of Fund Certificates during the period
+            Thay đổi giá trị vốn trong kỳ (theo mệnh giá)
+                                                                                            22762                                            3,884,954,400                                      1,646,638,700
+            Change in capital amount during the period (based on par value)
+            Số lượng chứng chỉ quỹ phát hành thêm trong kỳ
+     2                                                                                       2277                                               902,847.36                                         812,168.84
+            Number of Fund Certificates subscribed during the period
+            Giá trị vốn huy động thêm trong kỳ (theo mệnh giá)
+                                                                                             2278                                            9,028,473,600                                      8,121,688,400
+            Net subscription amount during the period (based on par value)
+            Số lượng chứng chỉ quỹ mua lại trong kỳ
+                                                                                            22781                                              (514,351.92)                                       (647,504.97)
+            Number of Fund Certificates redeemed during the period
+            Giá trị vốn phải thanh toán trong kỳ khi đáp ứng lệnh của nhà đầu tư
+            (theo mệnh giá)                                                                 22782                                          (5,143,519,200)                                    (6,475,049,700)
+            Net redemption amount during the period (based on par value)
+            Quy mô quỹ cuối kỳ (tính theo mệnh giá chứng chỉ quỹ)
+                                                                                             2279                                          309,103,399,000                                    305,218,444,600
+            Fund scale at the end of the period (based on par value)
+            Tổng giá trị thị trường của quỹ đang lưu hành cuối kỳ (theo mệnh giá)
+     3      Total value of outstanding Fund Certificate at the end of the period (based      2280                                          309,103,399,000                                    305,218,444,600
+            on par value)
+            Tổng số lượng chứng chỉ quỹ đang lưu hành cuối kỳ
+                                                                                             2281                                            30,910,339.90                                      30,521,844.46
+            Total number of outstanding Fund Certificate at the end of the period
+            Tỷ lệ nắm giữ chứng chỉ quỹ của công ty quản lý quỹ và người có liên
+            quan cuối kỳ
+     4                                                                                       2282                                                    0.42%                                              0.41%
+            Fund Management Company and related parties' ownership ratio at the
+            end of the period
+            Tỷ lệ nắm giữ chứng chỉ quỹ của 10 nhà đầu tư lớn nhất cuối kỳ
+     5                                                                                       2283                                                   19.11%                                             19.14%
+            Top 10 investors' ownership ratio at the end of the period
+            Tỷ lệ nắm giữ chứng chỉ quỹ của nhà đầu tư nước ngoài cuối kỳ
+     6                                                                                       2284                                                   14.94%                                             14.84%
+            Foreign investors' ownership ratio at the end of the period
+            Số nhà đầu tư tham gia vào quỹ, kể cả giao dịch ký danh
+     7                                                                                      22841                                                    43,637                                             44,119
+            Number of investors of the Fund at the end of the period
+            Giá trị tài sản ròng trên một đơn vị quỹ cuối kỳ
+     8                                                                                       2285                                                 43,813.68                                          44,228.68
+            Net asset value per Fund Certificate at the end of period
+            Giá trị thị trường trên một chứng chỉ quỹ/cổ phiếu cuối kỳ (không áp
+     9      dụng)                                                                            2288                                                          -                                                    -
+            Market price per fund certificates at the end of period (not applicable)
+ Ghi chú:
+ Note:
+
+ (*) Các chỉ tiêu từ 1 đến 10 của ""Chỉ tiêu về hiệu quả hoạt động"" đã được điều chỉnh để phản ánh số liệu trên cơ sở hoạt động tròn năm bằng cách nhân các chỉ tiêu này với 12 (đối với báo cáo
+ tháng), 4 (đối với báo cáo quý), 2 (đối với báo cáo bán niên), 1 (đối với báo cáo năm).
+ All Indicator starting from number 1 to 10 of ""Investment performance indicators"" are annualized to reflect a rate that is based on a full year operation by multiplying these indicators with 12 (monthly
+ report) or 4 (quarterly report) or 2 (semi-annual report) or 1 (annual report).
+ (**) Không tính đến giá trị cam kết của các hợp đồng tương lai chỉ số.
+ Excluding the committed value of the Index Futures contracts.
+
+ Đại diện có thẩm quyền của Ngân hàng giám sát                                                        Đại diện có thẩm quyền của Công ty quản lý Quỹ
+ Authorised Representative of Supervisory Bank                                                          Authorised Representative of Fund Management Company
+CONFIDENTIAL
+           #
+
+
+
+
+   STT                             Chỉ tiêu         Mã chỉ tiêu              Tháng 06 năm 2026       Tháng 05 năm 2026
+   No                             Indicators          Code                        Jun 2026                 May 2026
+
+
+
+
+ Ngân hàng TNHH MTV Standard Chartered (Việt Nam)                 Công Ty TNHH Quản Lý Quỹ SSI
+ Vũ Quang Phan                                                                                    0
+ Phó phòng Dịch vụ nghiệp vụ giám sát Quỹ                                                         0
+CONFIDENTIAL   #
+
+
+
+
+                                                                                                                                                                    Mẫu số B02 - QM. Báo cáo tình hình tài chính
+                                                                                                                                                              Template B02 - QM. Statement of Financial Position
+
+
+
+                                                                                                 (Ban hành kèm theo Thông tư 198/2012/TT-BTC ngày 15 tháng 11 năm 2012 về chế độ kế toán áp dụng đối với quỹ mở)
+                                                                                                (Issued in association with Circular 198/2012/TT-BTC dated 15 Nov 2012 on the Accounting Policies for Open-Ended Fund)
+
+
+                                                                                           BÁO CÁO TÌNH HÌNH TÀI CHÍNH
+                                                                                         STATEMENT OF FINANCIAL POSITION
+
+                                                                                    Tại ngày 30 tháng 06 năm 2026/ As at 30 Jun 2026
+
+
+Tên Công ty quản lý quỹ:                                                                                          Công Ty TNHH Quản Lý Quỹ SSI
+Fund Management Company:                                                                                          SSI Asset Management Company Limited
+Tên ngân hàng giám sát:                                                                                           Ngân hàng TNHH Một thành viên Standard Chartered (Việt Nam)
+Supervising bank:                                                                                                 Standard Chartered Bank (Vietnam) Limited
+Tên Quỹ:                                                                                                          Quỹ Đầu tư Lợi thế Cạnh tranh Bền vững SSI (SSISCA)
+Fund name:                                                                                                        SSI Sustainable Competitive Advantage Fund (SSISCA)
+Ngày lập báo cáo:                                                                                               Ngày 03 tháng 07 năm 2026
+Reporting Date:                                                                                                   03 Jul 2026
+
+
+
+  STT                                                     Chỉ tiêu                                                   Mã số       Thuyết minh       Ngày 30 tháng 06 năm 2026          Ngày 31 tháng 05 năm 2026
+  No.                                                    Indicator                                                   Code           Note                As at 30 Jun 2026                  As at 31 May 2026
+
+          I. TÀI SẢN
+    I                                                                                                                   I
+          ASSETS
+          1.Tiền gửi ngân hàng và tương đương tiền
+   1                                                                                                                  110                                            60,757,918,065                    34,686,051,337
+          Cash at bank and cash equivalent
+          1.1. Tiền gửi ngân hàng
+  1.1                                                                                                                 111                                            60,757,918,065                    34,686,051,337
+          Cash at bank
+          Tiền gửi của nhà đầu tư cho hoạt động mua chứng chỉ quỹ
+                                                                                                                     111.1                                            3,607,632,544                     3,199,842,731
+          Cash at bank for Fund's subscription
+          Tiền phải trả cho Nhà đầu tư về cổ tức và mua lại chứng chỉ quỹ
+                                                                                                                     111.2                                               18,714,026                        18,295,525
+          Cash at bank for Fund's dividend payment and redemption
+          Tiền gửi ngân hàng cho hoạt động của Quỹ
+                                                                                                                     111.3                                           57,131,571,495                    31,467,913,081
+          Cash at bank for Fund's operation
+          Tiền gửi ký quỹ cho hoạt động đầu tư chứng khoán phái sinh
+                                                                                                                     111.4                                                         -                                 -
+          Margin account for trading derivatives
+          1.2. Tiền gửi có kỳ hạn không quá ba (03) tháng
+  1.2                                                                                                                 112                                                          -                                 -
+          Deposit with term up to three (03) months
+          2. Các khoản đầu tư thuần
+   2                                                                                                                  120                                         1,306,142,112,000                 1,325,367,435,200
+          Net Investments
+          2.1. Các khoản đầu tư
+  2.1                                                                                                                 121                                         1,306,142,112,000                 1,325,367,435,200
+          Investments
+          Cổ phiếu, chứng chỉ quỹ niêm yết
+                                                                                                                     121.1                                        1,306,142,112,000                 1,325,367,435,200
+          Listed Shares, fund certificates
+          Cổ phiếu, chứng chỉ quỹ chưa niêm yết
+                                                                                                                     121.2                                                         -                                 -
+          Unlisted Shares, fund certifictes
+          Trái phiếu niêm yết
+                                                                                                                     121.3                                                         -                                 -
+          Listed Bonds
+          Trái phiếu chưa niêm yết, trái phiếu phát hành riêng lẻ
+                                                                                                                     121.4                                                         -                                 -
+          Unlisted Bonds, Private placement bonds
+          Công cụ thị trường tiền tệ
+                                                                                                                     121.5                                                         -                                 -
+          Money market instruments
+          Hợp đồng tiền gửi có kỳ hạn trên ba (03) tháng
+                                                                                                                     121.6                                                         -                                 -
+          Deposits with term over three (03) months
+          Quyền mua chứng khoán
+                                                                                                                     121.7                                                         -                                 -
+          Investment - Rights
+          Hợp đồng tương lai chỉ số
+                                                                                                                     121.8                                                         -                                 -
+          Index future contracts
+          Đầu tư khác
+                                                                                                                     121.9                                                         -                                 -
+          Other Investments
+          Hợp đồng mua lại đảo ngược
+                                                                                                                     121.10                                                        -                                 -
+          Reverse repo contracts
+          2.2. Dự phòng giảm giá tài sản nhận thế chấp
+  2.2                                                                                                                 122                                                          -                                 -
+          Impairment of devaluation of pledged assets
+          3. Các khoản phải thu
+   3                                                                                                                  130                                             3,739,200,000                     3,292,108,000
+          Receivables
+          3.1 Phải thu về bán các khoản đầu tư
+  3.1                                                                                                                 131                                                          -                                 -
+          Receivables from investments sold but not yet settled
+          Trong đó: Phải thu khó đòi về bán các khoản đầu tư
+                                                                                                                      132                                                          -                                 -
+          In which: Overdue receivables from selling investments
+          3.2. Phải thu và dự thu cổ tức, tiền lãi các khoản đầu tư
+  3.2                                                                                                                 133                                             3,739,200,000                     3,292,108,000
+          Dividend and interest receivables
+          3.2.1. Phải thu cổ tức, tiền lãi đến ngày nhận
+  3.2.1                                                                                                               134                                                          -                                 -
+          Dividend and interest receivables on or after payment date
+          Phải thu cổ tức
+                                                                                                                     134.1                                                         -                                 -
+          Dividend receivables
+          Phải thu trái tức
+                                                                                                                     134.2                                                         -                                 -
+          Coupon receivables
+          Phải thu lãi tiền gửi có kỳ hạn không quá ba (03) tháng
+                                                                                                                     134.3                                                         -                                 -
+          Interest receivables from deposit with term up to three (03) months
+          Phải thu lãi tiền gửi có kỳ hạn trên 3 tháng
+                                                                                                                     134.4                                                         -                                 -
+          Interest receivables from deposit with term more than three (03) months
+          Phải thu lãi Công cụ thị trường tiền tệ
+                                                                                                                     134.5                                                         -                                 -
+          Interest receivables from Money market instruments
+          Trong đó: Phải thu khó đòi về cổ tức, tiền lãi đến ngày nhận nhưng chưa nhận được
+                                                                                                                      135                                                          -                                 -
+          In which: Overdue receivables from dividend, interest income
+          3.2.2.Dự thu cổ tức, tiền lãi chưa đến ngày nhận
+  3.2.2                                                                                                               136                                             3,739,200,000                     3,292,108,000
+          Dividend and interest receivables before payment date
+          Dự thu cổ tức
+                                                                                                                     136.1                                            3,739,200,000                     3,292,108,000
+          Dividend receivables
+CONFIDENTIAL   #
+
+
+
+
+  STT                                                   Chỉ tiêu                                         Mã số     Thuyết minh   Ngày 30 tháng 06 năm 2026       Ngày 31 tháng 05 năm 2026
+  No.                                                  Indicator                                         Code         Note            As at 30 Jun 2026               As at 31 May 2026
+
+        Dự thu lãi trái phiếu
+                                                                                                         136.2                                                -                                -
+        Interest accrual from bonds
+        Dự thu lãi tiền gửi có kỳ hạn không quá ba (03) tháng
+                                                                                                         136.3                                                -                                -
+        Interest accrual from deposits with term up to three (03) months
+        Dự thu lãi tiền gửi có kỳ hạn trên 3 tháng
+                                                                                                         136.4                                                -                                -
+        Interest accrual from deposit with term more than three (03) months
+        Dự thu lãi Công cụ thị trường tiền tệ
+                                                                                                         136.5                                                -                                -
+        Interest accrual from Money market instruments
+        Dự thu lãi hợp đồng mua lại đảo ngược
+                                                                                                         136.6                                                -                                -
+        Interest receivables from reverse repo contracts
+        3.3. Các khoản phải thu khác
+  3.3                                                                                                      137                                                -                                -
+        Other receivables
+        Phải thu cho khoản cổ phiếu hạn chế chờ mua
+                                                                                                         137.1                                                -                                -
+        Receivable from AP/Investors on securities on hold of buying
+        Các tài sản khác
+                                                                                                         137.2                                                -                                -
+        Other assets
+        Các khoản khác
+                                                                                                         137.3                                                -                                -
+        Others
+        3.4. Dự phòng nợ phải thu khó đòi
+  3.4                                                                                                      138                                                -                                -
+        Provision for doubtful debt
+        TỔNG TÀI SẢN
+                                                                                                          100                              1,370,639,230,065               1,363,345,594,537
+        TOTAL ASSETS
+        II. NỢ PHẢI TRẢ
+   II                                                                                                      II
+        TOTAL LIABILITIES
+        1. Vay ngắn hạn
+   1                                                                                                       311                                                -                                -
+        Short-term loans
+        Gốc hợp đồng
+                                                                                                         311.1                                                -                                -
+        repo Repo contracts - Principal
+        Vay ngắn hạn
+                                                                                                         311.2                                                -                                -
+        Short-term loans
+        2. Phải trả về mua các khoản đầu tư
+   2                                                                                                       312                                 10,907,050,000                    8,138,320,000
+        Payables for securities bought but not yet settled
+        3. Phải trả phí cho các Đại lý phân phối, Công ty quản lý quỹ về mua bán Chứng chỉ quỹ
+   3                                                                                                       313                                    347,125,260                     447,936,664
+        Subscription and Redemption fee payable to distributors and fund management company
+        Phải trả phí cho các Đại lý phân phối về mua bán Chứng chỉ quỹ
+                                                                                                         313.1                                                -                                -
+        Subscription and Redemption fee payable to distributors
+        Phải trả phí cho Công ty quản lý quỹ về mua bán Chứng chỉ quỹ
+                                                                                                         313.2                                    347,125,260                     447,936,664
+        Subscription and Redemption fee payable to fund management company
+        4. Thuế và các khoản phải nộp Nhà nước
+   4                                                                                                       314                                     21,802,234                      29,216,125
+        Tax payables and obligations to the State Budget
+        5.Phải trả thu nhập cho Nhà đầu tư
+   5                                                                                                       315                                                -                                -
+        Profit distribution payables
+        6. Chi phí phải trả
+   6                                                                                                       316                                     66,644,624                      47,120,948
+        Expense Accruals
+        Phí giao dịch
+                                                                                                         316.1                                     13,088,460                       2,441,496
+        Transaction fee
+        Phải trả phí môi giới
+                                                                                                         316.1.1                                   13,088,460                       2,441,496
+        Brokerage fee payables
+        Phải trả phí giao dịch thanh toán bù trừ chứng khoán
+                                                                                                         316.1.2                                              -                                -
+        Clearing Settlement Fee payables
+        Trích trước phí kiểm toán
+                                                                                                         316.2                                     53,556,164                      44,679,452
+        Accrued expense for audit fee
+        Trích trước phí họp đại hội thường niên
+                                                                                                         316.3                                                -                                -
+        Accrued expense for Annual General meeting
+        Trích trước phí báo cáo thường niên
+                                                                                                         316.4                                                -                                -
+        Accrued expense for Annual report
+        Trích trước thù lao ban đại diện quỹ
+                                                                                                         316.5                                                -                                -
+        Accrued expense for Remuneration Payable to Fund's Board of Representatives
+        Trích trước phí quản lý niêm yết hàng năm tại SGDCK
+                                                                                                         316.6                                                -                                -
+        Accrued expense for annual listing fee at HOSE
+        Trích trước lãi vay ngắn hạn của hợp đồng vay và hợp đồng repo
+                                                                                                         316.7                                                -                                -
+        Accrued Interest Expense of short-term loan contracts and repo contracts
+        7. Phải trả cho Nhà đầu tư về mua Chứng chỉ quỹ
+   7                                                                                                       317                                  2,054,576,451                    2,185,996,470
+        Subscription payables to investors
+        Phải trả cho nhà đầu tư chờ mua chứng chỉ quỹ
+                                                                                                         317.1                                  2,054,576,451                    2,185,996,470
+        Subscription Pending allotment
+        Phải trả nhà đầu tư trên tài sản giữ hộ
+                                                                                                         317.2                                                -                                -
+        Payables to investors for investment bought on behalf
+        8. Phải trả cho Nhà đầu tư về mua lại Chứng chỉ quỹ
+   8                                                                                                       318                                    855,289,695                     329,190,721
+        Redemption payables to investors
+        9. Phải trả dịch vụ quản lý Quỹ mở
+   9                                                                                                       319                                  2,088,398,109                    2,224,658,288
+        Fund management related service expense payable
+        Trích trước phải trả phí quản lý
+                                                                                                         319.1                                  1,923,649,654                    2,044,894,847
+        Accrued expense for Management fee
+        Trích trước phí lưu ký tài sản Quỹ mở
+                                                                                                         319.2                                     59,311,420                      70,125,567
+        Accrued expense for Custodian fee
+        Phí dịch vụ lưu ký - bảo quản tài sản
+                                                                                                         319.2.1                                   54,961,420                      58,425,567
+        Custodian service - Safe Custody Fee
+        Phí dịch vụ lưu ký - giao dịch chứng khoán
+                                                                                                         319.2.2                                    4,350,000                      11,700,000
+        Custodian service - Transaction fee
+        Phí dịch vụ lưu ký cho chứng khoán cơ sở, phí quản lý vị thế và tài sản phái sinh trả cho VSDC
+                                                                                                         319.2.3                                              -                                -
+        Custodian service - Depository fee, Position and Margin management fee paid to VSDC
+        Trích trước phí quản trị quỹ
+                                                                                                         319.3                                     55,962,500                      57,877,001
+        Accrued expense for Fund administration fee
+        Trích trước phí giám sát
+                                                                                                         319.4                                     36,274,535                      38,560,873
+        Accrued expense for Supervising fee
+        Trích trước phí dịch vụ đại lý chuyển nhượng
+                                                                                                         319.5                                     13,200,000                      13,200,000
+        Accrued expense for Tranfer agency fee
+        Dự chi phí cung cấp dịch vụ tính giá trị tài sản ròng tham chiếu (iNAV) cho HOSE
+                                                                                                         319.6                                                -                                -
+        Accrued expense for payable to HOSE for iNAV calculation
+        Dự chi phí cấp quyền sử dụng chỉ số cho HOSE
+                                                                                                         319.7                                                -                                -
+        Accrued expense for payable to HOSE for Index usage
+        10. Phải trả, phải nộp khác
+   10                                                                                                      320                                      2,479,452                       2,068,493
+        Other payables
+        Phải trả phí báo giá
+                                                                                                         320.1                                                -                                -
+        Price feed fee payable
+CONFIDENTIAL   #
+
+
+
+
+  STT                                                  Chỉ tiêu                                          Mã số       Thuyết minh    Ngày 30 tháng 06 năm 2026          Ngày 31 tháng 05 năm 2026
+  No.                                                 Indicator                                          Code           Note             As at 30 Jun 2026                  As at 31 May 2026
+
+        Trích trước phí công tác, họp của ban đại diện
+                                                                                                         320.2                                                     -                                 -
+        Accrued expense for Fund's Board of Representatives travelling, meeting
+        Trích trước phí quản lý thường niên trả cho UBCKNN
+                                                                                                         320.3                                             2,479,452                       2,068,493
+        Accrued expense for Annual Fee paid to SSC
+        Phí Ngân hàng S2B
+                                                                                                         320.4                                                     -                                 -
+        S2B Bank charge
+        Phải trả khác
+                                                                                                         320.5                                                     -                                 -
+        Other payables
+        TỔNG NỢ PHẢI TRẢ
+                                                                                                         300                                     16,343,365,825                     13,404,507,709
+        TOTAL LIABILITIES
+        III. GIÁ TRỊ TÀI SẢN RÒNG CÓ THỂ PHÂN PHỐI CHO NHÀ ĐẦU TƯ NẮM GIỮ CHỨNG CHỈ
+  III   QUỸ MỞ (I-II)                                                                                    400                                  1,354,295,864,240                  1,349,941,086,828
+        DISTRIBUTABLE NET ASSET VALUE (I-II)
+        1. Vốn góp của Nhà đầu tư
+   1                                                                                                      411                                     309,103,399,000                    305,218,444,600
+        Contributed capital
+        1.1 Vốn góp phát hành
+  1.1                                                                                                     412                                   1,166,301,389,400                  1,157,272,915,800
+        Capital from subscription
+        1.2 Vốn góp mua lại
+  1.2                                                                                                     413                                    (857,197,990,400)                  (852,054,471,200)
+        Capital from redemption
+        2. Thặng dư vốn góp của Nhà đầu tư
+   2                                                                                                      414                                     501,792,679,140                    488,862,491,785
+        Share premium
+        3. Lợi nhuận chưa phân phối
+   3                                                                                                      420                                     543,399,786,100                    555,860,150,443
+        Undistributed earnings
+        3.1 Lợi nhuận chưa phân phối đầu kỳ
+  3.1                                                                                                    420.1                                    555,860,150,443                    590,139,066,177
+        Undistributed earnings at the beginning of the period
+        3.2 Lợi nhuận chưa phân phối trong kỳ
+  3.2                                                                                                    420.2                                    (12,460,364,343)                   (34,278,915,734)
+        Undistributed earnings during the period
+        IV. GIÁ TRỊ TÀI SẢN RÒNG QUỸ MỞ TRÊN 1 ĐƠN VỊ CHỨNG CHỈ QUỸ (IV=(I-II)/III)
+   IV                                                                                                    430                                           43,813.68                          44,228.68
+        NET ASSET VALUE PER FUND CERTIFICATE
+        V. LỢI NHUẬN ĐÃ PHÂN PHỐI CHO NHÀ ĐẦU TƯ
+   V                                                                                                     440                                                       -                                 -
+        DISTRIBUTED EARNINGS
+        1. Lợi nhuận/Tài sản đã phân phối cho Nhà đầu tư trong kỳ
+   1                                                                                                      441                                                      -                                 -
+        Distributed earnings assets in the period
+        2. Lợi nhuận đã phân phối cho Nhà đầu tư lũy kế từ khi thành lập Quỹ mở đến kỳ lập báo cáo này
+   2                                                                                                      442                                                      -                                 -
+        Accumulated distributed profit/ assets
+        VI. CÁC CHỈ TIÊU NGOÀI BÁO CÁO TÌNH HÌNH TÀI CHÍNH
+   VI                                                                                                     VI
+        OFF BALANCE SHEET ITEMS
+        1. Tài sản nhận thế chấp
+   1                                                                                                      001                                                      -                                 -
+        Assets received as pledge
+        2. Nợ khó đòi đã xử lý
+   2                                                                                                      002                                                      -                                 -
+        Written off bad debts
+        3. Ngoại tệ các loại
+   3                                                                                                      003                                                      -                                 -
+        Foreign currencies
+        4. Số lượng Chứng chỉ quỹ đang lưu hành
+   4                                                                                                      004                                       30,910,339.90                      30,521,844.46
+        Number of outstanding fund certificates
+
+
+                                                 Người lập:                                                                                    Người duyệt:
+
+
+
+
+                                     _____________________________                                               _______________________________________               _____________________
+CONFIDENTIAL   #
+
+
+
+
+                                                                                                                                                                                   Phụ lục XXVI. Mẫu báo cáo về hoạt động của Quỹ
+                                                                                                                                                                                        Appendix XXVI. Report on Fund's Operation
+
+                                                                     (Ban hành kèm theo Thông tư số 98/2020/TT-BTC ngày 16 tháng 11 năm 2020 của Bộ trưởng Bộ Tài Chính về hướng dẫn hoạt động và quản lý quỹ đầu tư chứng khoán)
+                                                        (Issued in association with Circular 98/2020/TT-BTC dated 16 November 2020 of the Minister of Finance on guiding the operation and management of the securities investment funds)
+
+
+                                                                                         BÁO CÁO HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ MỞ
+                                                                                   REPORT ON OPEN ENDED FUND'S INVESTMENT ACTIVITIES
+                                                                                                    Tháng 06 năm 2026/ Jun 2026
+
+Tên Công ty quản lý quỹ:                                                           Công Ty TNHH Quản Lý Quỹ SSI
+Fund Management Company:                                                           SSI Asset Management Company Limited
+Tên ngân hàng giám sát:                                                            Ngân hàng TNHH Một thành viên Standard Chartered (Việt Nam)
+Supervising bank:                                                                  Standard Chartered Bank (Vietnam) Limited
+Tên Quỹ:                                                                           Quỹ Đầu tư Lợi thế Cạnh tranh Bền vững SSI (SSISCA)
+Fund name:                                                                         SSI Sustainable Competitive Advantage Fund (SSISCA)
+Ngày lập báo cáo:                                                                Ngày 03 tháng 07 năm 2026
+Reporting Date:                                                                    03 Jul 2026
+ A. BÁO CÁO CHUNG VỀ HOẠT ĐỘNG ĐẦU TƯ CỦA QUỸ/GENERAL INFORMATION ON FUND'S INVESTMENT ACTIVITIES
+ IV BÁO CÁO HOẠT ĐỘNG VAY, GIAO DỊCH MUA BÁN LẠI / REPORT ON BORROWING OPERATION, REPO/REVERSE REPO TRANSACTIONS
+                                                                                                                            Thời điểm giao dịch                                        Thời điểm báo cáo
+                                                                                                                           As at transaction date                                      As at reporting date
+                                                                                                    Giá trị
+                                                                    Mục tiêu/
+          Nội dung hoạt động (nên chi tiết                                                        khoản vay                          Tỷ lệ giá trị hợp
+ STT                                                  Đối tác       Tài sản        Kỳ hạn
+               theo mục tiêu và đối tác)                                                        hoặc khoản
+ No.                                                Counterparty    đảm bảo          Term                                          đồng/giá trị tài sản                             Tỷ lệ giá trị hợp đồng/ giá trị tài sản ròng của
+                    Description                                                                    cho vay         Ngày tháng năm                             Ngày tháng năm
+                                                                    Collateral                                                     ròng của quỹ/công                                                  quỹ/ công ty (%)
+                                                                                                   Amount               Date                                        Date
+                                                                                                                                          ty (%)                                                      Balance/NAV (%)
+                                                                                                                                    Balance/NAV (%)
+
+
+        Các khoản vay tiền (nêu chi tiết từng hợp
+  1
+                         đồng)
+
+  ...                      ...                           ...            ...            ...                   ...          ...                            ...          ...                                                             ...
+       Tổng giá trị các khoản vay tiền/giá
+  I                                                                                                            -                                    0.00%                                                                        0.00%
+                   trị tài sản ròng
+        Hợp đồng Repo (nêu chi tiết từng hợp
+   2
+                         đồng)
+  ...                      ...                           ...            ...            ...                   ...          ...                            ...          ...                                                             ...
+       Tổng giá trị các hợp đồng Repo/giá
+  II                                                                                                           -                                    0.00%                                                                        0.00%
+                   trị tài sản ròng
+      Tổng giá trị các khoản vay/giá trị tài
+  A                                                                                                            -                                    0.00%                                                                        0.00%
+                 sản ròng (=I+II)
+       Cho vay chứng khoán (nêu chi tiết từng
+   3
+                       hợp đồng)
+  ...                      ...                           ...            ...            ...                   ...          ...                            ...          ...                                                             ...
+       Tổng giá trị các hợp đồng/giá trị tài
+ III                                                                                                           -                                    0.00%                                                                        0.00%
+                       sản ròng
+      Hợp đồng Reverse Repo (nêu chi tiết từng
+   4
+                       hợp đồng)
+  ...                      ...                           ...            ...            ...                   ...          ...                            ...          ...                                                             ...
+      Tổng giá trị các hợp đồng/ giá trị tài
+ IV                                                                                                            -                                    0.00%                                                                        0.00%
+                       sản ròng
+       Tổng giá trị các khoản cho vay/giá
+  B                                                                                                            -                                    0.00%                                                                        0.00%
+           trị tài sản ròng (=III + IV)
+CONFIDENTIAL #
+
+
+
+
+Đại diện có thẩm quyền của Ngân hàng giám sát    Đại diện có thẩm quyền của Công ty quản lý Quỹ
+Authorised Representative of Supervisory Bank      Authorised Representative of Fund Management Company
+
+
+
+
+Ngân hàng TNHH MTV Standard Chartered (Việt Nam)   Công Ty TNHH Quản Lý Quỹ SSI
+Vũ Quang Phan
+Phó phòng Dịch vụ nghiệp vụ giám sát Quỹ
+
