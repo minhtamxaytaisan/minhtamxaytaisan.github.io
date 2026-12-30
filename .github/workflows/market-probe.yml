@@ -1,5 +1,7 @@
 name: Tham do nguon
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   p:
     runs-on: ubuntu-24.04
@@ -7,6 +9,9 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with: {node-version: "22"}
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - run: node scripts/market_probe.mjs
-      - uses: actions/upload-artifact@v4
-        with: {name: pdf, path: pdf/, if-no-files-found: ignore, retention-days: 3}
+      - name: Luu chu trich tu PDF vao nhanh bao-cao-quy
+        run: |
+          mkdir -p /tmp/out && for f in pdf/*.pdf; do pdftotext -layout "$f" "/tmp/out/$(basename "$f" .pdf).txt" || true; done
+          cd /tmp/out && git init -q && git checkout -q -b bao-cao-quy && git add . && git -c user.name=robot -c user.email=robot@users.noreply.github.com commit -qm "chu tu bao cao quy" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" bao-cao-quy
