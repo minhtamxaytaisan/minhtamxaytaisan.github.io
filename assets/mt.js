@@ -2,7 +2,7 @@
 (function(){
 const me=document.currentScript,BASE=me.dataset.base||'',ON=me.dataset.on||'';
 const LOGO='<svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#006A44"/><path d="M27 86V40l33 30 33-42" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M93 28v58" stroke="#fff" stroke-width="12" stroke-linecap="round"/><circle cx="93" cy="28" r="7" fill="#7FE0B5"/></svg>';
-const L=[['home','index.html','Trang chủ','Điểm nổi bật hôm nay'],['tt','thi-truong.html','Thị trường','Diễn biến phiên, bàn làm việc, bản tin'],['dt','dong-tien.html','Dòng tiền','Việt Nam, toàn cầu, lãi suất'],['bv','bai-viet.html','Bài viết','Theo chủ đề'],['nm','nguoi-moi.html','Người mới','Bắt đầu từ đâu'],['cc','cong-cu.html','Công cụ','Tra cứu, tính toán']];
+const L=[['home','index.html','Trang chủ','Điểm nổi bật hôm nay'],['tt','thi-truong.html','Thị trường','Diễn biến phiên, vĩ mô, quỹ, bản tin'],['dt','dong-tien.html','Dòng tiền','Việt Nam, toàn cầu, lãi suất'],['bv','bai-viet.html','Bài viết','Theo chủ đề'],['nm','nguoi-moi.html','Người mới','Bắt đầu từ đâu'],['cc','cong-cu.html','Công cụ','Tra cứu, tính toán']];
 const NG=[['ngan-hang.html','Ngân hàng','28 ngân hàng niêm yết','M3 10h18M5 10v8M19 10v8M9 10v8M15 10v8M3 20h18M12 3l9 5H3z'],['chung-khoan.html','Chứng khoán','43 công ty chứng khoán','M3 17l6-6 4 4 8-8M14 7h7v7'],['bds-dan-dung.html','BĐS dân dụng','12 chủ đầu tư nhà ở','M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6'],['bds-kcn.html','BĐS khu công nghiệp','13 doanh nghiệp, quỹ đất, giá thuê','M3 21V10l6 3V10l6 3V6l6 3v12zM3 21h18']];
 const here=location.pathname.split('/').pop()||'index.html';
 const EMB=self!==top;if(EMB)document.documentElement.classList.add('m-embed');

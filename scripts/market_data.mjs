@@ -121,9 +121,9 @@ out.liqHist = days.map((d) => [d, r1(tot(d) / B, 0)]);
 
 // 8) Thống kê toàn thị trường HOSE theo ngày: khối ngoại (từ 2018), tự doanh (từ 2022)
 const fm = await j(`${V}foreigns?q=code:VNINDEX&sort=tradingDate:desc&size=3000&fields=tradingDate,buyVal,sellVal,netVal`);
-out.foreignMkt = (fm?.data || []).map((x) => [x.tradingDate, r1(x.buyVal / B, 1), r1(x.sellVal / B, 1), r1(x.netVal / B, 1)]).reverse();
+out.foreignMkt = (fm?.data || []).filter((x) => x.tradingDate <= D0).map((x) => [x.tradingDate, r1(x.buyVal / B, 1), r1(x.sellVal / B, 1), r1(x.netVal / B, 1)]).reverse();
 const pm = await j(`${V}proprietary_trading?q=code:VNINDEX&sort=date:desc&size=3000&fields=date,buyingVal,sellingVal,netVal`);
-out.propMkt = (pm?.data || []).map((x) => [x.date, r1(x.buyingVal / B, 1), r1(x.sellingVal / B, 1), r1(x.netVal / B, 1)]).reverse();
+out.propMkt = (pm?.data || []).filter((x) => x.date <= D0).map((x) => [x.date, r1(x.buyingVal / B, 1), r1(x.sellingVal / B, 1), r1(x.netVal / B, 1)]).reverse();
 
 // 9) Đối chiếu với SSI nếu có khoá
 if (process.env.SSI_API_KEY && process.env.SSI_API_SECRET) {

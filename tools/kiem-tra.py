@@ -50,7 +50,7 @@ async def main(page,out,sizes,js=None,full=True,wait=1500):
         await b.close()
     return bad
 
-ALL=['index.html','thi-truong.html#phien','thi-truong.html#ban','thi-truong.html#tin','dong-tien.html#tq','dong-tien.html#vn/phien','dong-tien.html#vn/nganh','dong-tien.html#vn/ngoai','dong-tien.html#vn/doanh','dong-tien.html#tg','dong-tien.html#ls','bai-viet.html','bai-viet.html#thanh-khoan-va-gia','nguoi-moi.html','cong-cu.html','ngan-hang.html','chung-khoan.html','bds-dan-dung.html','bds-kcn.html','ban-lam-viec/']
+ALL=['index.html','thi-truong.html#phien','thi-truong.html#vi-mo','thi-truong.html#quy','thi-truong.html#tin','dong-tien.html#tq','dong-tien.html#vn/phien','dong-tien.html#vn/nganh','dong-tien.html#vn/ngoai','dong-tien.html#vn/doanh','dong-tien.html#tg','dong-tien.html#ls','bai-viet.html','bai-viet.html#thanh-khoan-va-gia','nguoi-moi.html','cong-cu.html','ngan-hang.html','chung-khoan.html','bds-dan-dung.html','bds-kcn.html','ban-lam-viec/']
 if __name__=='__main__':
     os.makedirs(OUT,exist_ok=True)
     if not os.path.exists(ROOT+'chart.js'): subprocess.run('npm init -y >/dev/null && npm i --silent @fontsource/be-vietnam-pro @fontsource/poppins chart.js@4.4.1 lightweight-charts@4',shell=True,cwd=OUT,check=True)
