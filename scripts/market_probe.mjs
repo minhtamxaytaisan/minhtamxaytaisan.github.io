@@ -1,4 +1,0 @@
-const UA={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36','accept-language':'vi-VN,vi;q=0.9'};
-const U=['https://dragoncapital.com.vn/quy-dau-tu-trai-phieu-gia-tang-thu-nhap-co-dinh-dc-dcip/dcip-thong-tin-quy/','https://dragoncapital.com.vn/quy-dau-tu-chung-khoan-nang-dong-dc-dcds/dcds-thong-tin-quy/','https://dragoncapital.com.vn/quy-dau-tu-chung-khoan-nang-dong-dc-dcds/dcds-bao-cao-quy/','https://dragoncapital.com.vn/quy-dau-tu-co-phieu-tap-trung-co-tuc-dc-dcde/dcde-bao-cao-quy/'];
-for(const u of U){try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000)});const t=await r.text();const ls=[...new Set([...t.matchAll(/href="([^"]+)"/gi)].map(m=>m[1]))];
-console.log('\n=== '+r.status+' '+r.url+' len '+t.length);for(const x of ls.filter(x=>/pdf|bao-cao|report|dcds|dcde/i.test(x)).slice(0,50))console.log('   '+x.slice(0,220));}catch(e){console.log('\n=== ERR '+u+' '+e.message)}}
