@@ -1,9 +1,10 @@
-const H={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36',accept:'application/json','content-type':'application/json',origin:'https://fmarket.vn',referer:'https://fmarket.vn/'};
-const list=await (await fetch('https://api.fmarket.vn/res/products/filter',{method:'POST',headers:H,body:JSON.stringify({types:['NEW_FUND','TRADING_FUND'],issuerIds:[],sortOrder:'DESC',sortField:'navTo6Months',page:1,pageSize:200,isIpo:false,fundAssetTypes:[],bondRemainPeriods:[],searchField:'',isBuyByReward:false,thirdAppIds:[]})})).json();
-const types={};
-for(const r of list.data.rows){const d=(await (await fetch('https://api.fmarket.vn/res/products/'+r.id,{headers:H})).json()).data;
- const docs=(d.productDocuments||[]).map(x=>[x.documentType?.code,x.fileName,x.applyAt,x.url]);for(const x of docs)types[x[0]]=(types[x[0]]||0)+1;
- console.log('=== '+d.shortName+' | '+d.owner?.shortName+' | '+(d.websiteURL||d.website||'')+' | docs '+docs.length);for(const x of docs.filter(x=>!/PROSPECTUS|CHARTER/.test(x[0]||'')))console.log('   '+x.slice(0,3).join(' | ')+' | '+x[3].slice(0,140));}
-console.log('=== types',JSON.stringify(types));
-// thử trang báo cáo của vài công ty quỹ
-for(const u of ['https://wm.vinacapital.com/vi/bao-cao-quy/','https://www.dragoncapital.com.vn/vi/bao-cao-dinh-ky/','https://www.ssi.com.vn/ssiam/bao-cao-quy','https://www.vcbf.com/quan-he-nha-dau-tu/','https://api.fmarket.vn/res/products/23/documents']){try{const r=await fetch(u,{headers:{'user-agent':H['user-agent']},signal:AbortSignal.timeout(25000)});const t=await r.text();console.log('=== WEB '+r.status+' '+u+' len '+t.length+' pdf '+(t.match(/https?:[^"' ]+\.pdf/gi)||[]).slice(0,8).join(' '));}catch(e){console.log('=== WEB ERR '+u+' '+e.message)}}
+const UA={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36',accept:'text/html,application/json,*/*'};
+const r=await fetch('https://smoney.com.vn/quy-dau-tu/DCDS',{headers:UA});const t=await r.text();
+console.log('=== status',r.status,t.length);
+const nd=t.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);console.log('=== nextdata',nd?nd[1].length:0, nd?nd[1].slice(0,3000):'');
+console.log('=== scripts',(t.match(/<script[^>]+src="[^"]+"/g)||[]).slice(0,40).join('\n'));
+console.log('=== api',[...new Set(t.match(/https?:\/\/[a-z0-9.\-]*\/(api|v1|v2)[^"'\s<>]*/gi)||[])].slice(0,40).join('\n'));
+const i=t.indexOf('Lịch sử cơ cấu');console.log('=== around',t.slice(i,i+4000).replace(/\s+/g,' '));
+for(const m of t.matchAll(/self\.__next_f\.push\(\[1,"([\s\S]{0,300})/g)){}
+console.log('=== nextf count',(t.match(/__next_f\.push/g)||[]).length);
+const k=t.indexOf('SLCP');console.log('=== slcp',t.slice(Math.max(0,k-1500),k+3000).replace(/\s+/g,' '));
