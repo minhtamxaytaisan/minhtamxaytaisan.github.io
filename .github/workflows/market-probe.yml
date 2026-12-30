@@ -8,3 +8,5 @@ jobs:
       - uses: actions/setup-node@v5
         with: {node-version: "22"}
       - run: node scripts/market_probe.mjs
+      - uses: actions/upload-artifact@v4
+        with: {name: pdf, path: pdf/, if-no-files-found: ignore, retention-days: 3}
