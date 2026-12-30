@@ -1,0 +1,24 @@
+name: Bao cao thang cua quy
+on:
+  schedule:
+    - cron: "17 3 6-15 * *"   # 10:17 giờ VN, ngày 6–15 hằng tháng (quỹ công bố đầu tháng)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fund-reports
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: {node-version: "22"}
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Lay ban da co
+        run: git clone -q --depth 1 -b bao-cao-quy "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" out || (mkdir -p out && cd out && git init -q && git checkout -q -b bao-cao-quy)
+      - run: node scripts/fund_reports.mjs out
+      - name: Luu
+        run: |
+          cd out && git add -A && (git diff --cached --quiet || git -c user.name=robot -c user.email=robot@users.noreply.github.com commit -qm "Bao cao thang cua quy") && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:bao-cao-quy -f
