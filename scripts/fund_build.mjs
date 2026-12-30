@@ -73,6 +73,11 @@ for (const [f, d] of Object.entries(F)) {
   const gone = Object.keys(P).filter((c) => !H[c]).map((c) => [c, P[c][0]]);
   out.funds[f] = { mgr: NAME[f] || '', kind: KIND[f] || 'stock', from: ms[0], last: lm, prev: pm || null, series, hold, gone, px: PX[hold[0]?.[0]]?.d || null };
 }
+// Tỷ trọng gộp: chỉ tính từ tháng mọi quỹ đã có số; tháng quỹ nào thiếu báo cáo thì dùng số tháng gần nhất trước đó của quỹ ấy
+{ const start = Object.values(out.funds).map((x) => x.from).sort().at(-1); const all = Object.keys(out.flow).sort().filter((m) => m >= start);
+  for (const m of all) { const x = out.flow[m]; x.stock = 0; x.cash = 0; x.total = 0;
+    for (const f of Object.values(out.funds)) { const s = f.series.filter((r) => r[0] <= m).at(-1); if (!s) continue; x.stock += s[1] * s[4] / 100; x.cash += s[2] * s[4] / 100; x.total += s[4]; } }
+  for (const m of Object.keys(out.flow)) if (m < start) delete out.flow[m]; }
 for (const k of Object.keys(out.flow)) { const x = out.flow[k]; for (const z of ['buy', 'sell', 'stock', 'cash', 'total']) x[z] = r1(x[z]); }
 fs.writeFileSync('mk/fund-holdings.json', JSON.stringify(out));
 console.log('ghi xong', Object.entries(out.funds).map(([f, x]) => `${f} ${x.from}→${x.last} ${x.hold.length} mã`).join(' | '));
