@@ -1,6 +1,9 @@
-const UA={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36',accept:'text/html,*/*','accept-language':'vi-VN,vi;q=0.9'};
-const U=['https://www.vcbf.com/quan-he-nha-dau-tu/bao-cao-cua-cac-quy-mo/bao-cao-hoat-dong/','https://fundmanagement-miraeasset.com.vn/thong-tin-ve-quy','https://fundmanagement-miraeasset.com.vn/cong-bo-thong-tin','https://www.eastspring.com/vn/funds/evesg/funddetails?fundcode=V00EVESG','https://www.eastspring.com/vn/funds/enf/funddetails?fundcode=V00ENF','https://www.dragoncapital.com.vn/vi/','https://www.uobam.com.vn/','https://mbcapital.com.vn/quan-ly-quy/BMFF'];
-for(const u of U){try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000),redirect:'follow'});const t=await r.text();
-const ls=[...t.matchAll(/href="([^"]+\.pdf[^"]*)"/gi)].map(m=>m[1]);const ls2=[...t.matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]{0,200}?)<\/a>/gi)].map(m=>[m[2].replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim(),m[1]]).filter(x=>/ho[ạa]t đ[ộo]ng|th[áa]ng|monthly|bao-cao-hoat/i.test(x[0]+x[1]));
-console.log('\n=== '+r.status+' '+r.url+' len '+t.length+' pdf '+ls.length);for(const x of ls.slice(0,30))console.log('   PDF '+x.slice(0,220));for(const x of ls2.slice(0,25))console.log('   A '+x[0].slice(0,80)+' | '+x[1].slice(0,200));
-const k=t.search(/B[áa]o c[áa]o ho[ạa]t đ[ộo]ng/i);if(k>0)console.log('   CTX '+t.slice(k,k+1500).replace(/\s+/g,' '));}catch(e){console.log('\n=== ERR '+u+' '+e.message)}}
+import {execSync} from 'node:child_process';import fs from 'node:fs';
+const UA={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36'};
+const P=['https://www.eastspring.com/docs/librariesprovider21/financial-reports-documents/enf_fms_form_working_thang_112026.pdf'];
+// BMFF: tìm link pdf thật của báo cáo tháng trong trang (livewire)
+const t=await (await fetch('https://mbcapital.com.vn/quan-ly-quy/BMFF',{headers:UA})).text();
+const k=t.indexOf('BMFF_BAOCAOTHANG_T11.2026');console.log('=== BMFF ctx',t.slice(k-1500,k+400).replace(/\s+/g,' '));
+const all=[...new Set(t.match(/https?:\/\/mbcapital\.com\.vn\/storage\/[^"'\s]+\.pdf/g)||[])];console.log('=== BMFF pdfs',all.join('\n'));
+for(const u of P){const b=Buffer.from(await (await fetch(u,{headers:UA})).arrayBuffer());fs.writeFileSync('/tmp/a.pdf',b);console.log('=== PDF',u,b.length);
+try{console.log(execSync('pdftotext -layout /tmp/a.pdf - | head -c 9000').toString())}catch(e){console.log('pdftotext lỗi',e.message)}}
