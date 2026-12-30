@@ -1,11 +1,11 @@
-import fs from 'node:fs';
-const UA={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36','accept-language':'vi-VN,vi;q=0.9'};
-fs.mkdirSync('pdf',{recursive:true});
-async function page(u){try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000)});const t=await r.text();const ls=[...new Set([...t.matchAll(/href="([^"]+)"/gi)].map(m=>m[1]))];
- const f=ls.filter(x=>/fms|form|bao-cao|baocao|report|\.pdf/i.test(x));console.log('\n=== '+r.status+' '+r.url+' len '+t.length+' n '+f.length);for(const x of f.slice(0,60))console.log('   '+x.slice(0,220));return ls}catch(e){console.log('=== ERR '+u+' '+e.message);return[]}}
-const home=await page('https://ssiam.com.vn/');
-for(const x of home.filter(x=>/quy|fund|bao-cao|cong-bo|thong-tin/i.test(x)&&!/\.pdf/i.test(x)).slice(0,12)) await page(new URL(x,'https://ssiam.com.vn/').href);
-const dh=await page('https://www.dragoncapital.com.vn/vi/');
-for(const x of dh.filter(x=>/quy|fund|bao-cao|cong-bo|nha-dau-tu|dcds/i.test(x)&&!/\.pdf/i.test(x)).slice(0,12)) await page(new URL(x,'https://www.dragoncapital.com.vn/').href);
-// thử tải mẫu SSIAM
-for(const [n,u] of [['vlgf_112025.pdf','https://ssiam.com.vn/upload/files/QuanLyQuy/VLGF_FMS%20FORM_KY%20SO_Thang_112025%20-%20signed.pdf']]){const r=await fetch(u,{headers:UA});const b=Buffer.from(await r.arrayBuffer());console.log('DL',r.status,n,b.length);if(b.slice(0,4).toString()==='%PDF')fs.writeFileSync('pdf/'+n,b)}
+const UA={'user-agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36',accept:'application/json,*/*'};
+const U=['https://vinacapital.com/wp-content/uploads/2026/06/20260615-VINACAPITAL-VESAF_Monthly-Factsheet_May-2026-VN.pdf',
+'https://vinacapital.com/wp-json/wp/v2/media?search=fms&per_page=100&_fields=source_url,date',
+'https://wm.vinacapital.com/wp-json/wp/v2/media?search=fms&per_page=100&_fields=source_url,date',
+'https://wm.vinacapital.com/wp-content/uploads/2026/06/20260615-VINACAPITAL-VESAF_Monthly-Factsheet_May-2026-VN.pdf',
+'https://www.dragoncapital.com.vn/wp-json/wp/v2/media?search=DCDS&per_page=100&_fields=source_url,date',
+'https://www.dragoncapital.com.vn/wp-json/','https://cdn.dragoncapital.com/media/2026/07/13083221/VEF_MR_202606.pdf',
+'https://www.vcbf.com/quan-he-nha-dau-tu/bao-cao-cua-cac-quy-mo/bao-cao-hoat-dong/?p=2',
+'https://www.uobam.com.vn/uobam/funds-and-services/funds/uveef/index.page','https://fundmanagement-miraeasset.com.vn/thong-tin-ve-quy/magef'];
+for(const u of U){try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000)});const t=await r.text();console.log('\n=== '+r.status+' '+u+' len '+t.length+' '+(r.headers.get('content-type')||''));
+ if(/json/.test(r.headers.get('content-type')||''))console.log(t.slice(0,3000));else{const ls=[...new Set([...t.matchAll(/href="([^"]+\.pdf[^"]*)"/gi)].map(m=>m[1]))];for(const x of ls.slice(0,40))console.log('   '+x.slice(0,200));}}catch(e){console.log('\n=== ERR '+u+' '+e.message)}}
