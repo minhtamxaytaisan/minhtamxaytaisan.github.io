@@ -44,7 +44,7 @@ Nguồn: carbondesignsystem.com (spacing, 2x grid, dashboards) · developer.appl
 
 ## 4. Sáu mục của trang
 
-Trang chủ `index.html` · Thị trường `thi-truong.html` · Dòng tiền `dong-tien.html` · Bài viết `bai-viet.html` (nội dung ở `bai-viet/bai.json`) · Người mới `nguoi-moi.html` · Công cụ `cong-cu.html`. Menu và chân trang vẽ từ `assets/mt.js`: sửa một chỗ, mọi trang đổi theo.
+Trang chủ `index.html` · Thị trường `thi-truong.html` (3 thẻ: Diễn biến phiên gồm chỉ số, thanh khoản, mã tác động, khối ngoại, tự doanh · Bàn làm việc đầu tư mở ngay trong trang · Bản tin) · Dòng tiền `dong-tien.html` · Bài viết `bai-viet.html` (nội dung ở `bai-viet/bai.json`) · Người mới `nguoi-moi.html` · Công cụ `cong-cu.html`. Cạnh Công cụ là nút **Dữ liệu ngành** (chốt 30/12/2026): bấm vào thì Ngân hàng, Chứng khoán, BĐS dân dụng, BĐS khu công nghiệp xếp ngang ngay dưới thanh menu; trên điện thoại nằm cuối menu, 2 cột. Bàn làm việc đầu tư không thuộc Dữ liệu ngành. Menu và chân trang vẽ từ `assets/mt.js`: sửa một chỗ, mọi trang đổi theo.
 
 Khuyến cáo dùng nguyên văn: "Nội dung mang tính chia sẻ kiến thức, nhà đầu tư tự chịu trách nhiệm với quyết định của mình."
 
