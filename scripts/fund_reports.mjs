@@ -25,4 +25,19 @@ for (const f of ['EVESG', 'ENF']) for (const [y, m] of months) {
   const tag = String(m).padStart(2, '0') + y; if (have.has(key(f, y, m))) continue;
   for (const sub of ['', y + '/', (y + 1) + '/']) if (await save(f, y, m, `https://www.eastspring.com/docs/librariesprovider21/financial-reports-documents/${sub}${f.toLowerCase()}_fms_form_working_thang_${tag}.pdf`)) break;
 }
+
+// VinaCapital: không có trang liệt kê công khai → thử tên file theo mẫu họ dùng (ngày công bố 1–14 tháng sau)
+for (const f of ['VESAF', 'VEOF', 'VMEEF', 'VIBF']) for (const [y, m] of months) {
+  if (have.has(key(f, y, m))) continue;
+  const mm = String(m).padStart(2, '0'), ny = m === 12 ? y + 1 : y, nm = String(m === 12 ? 1 : m + 1).padStart(2, '0');
+  const cands = [];
+  for (let d = 1; d <= 14; d++) { const dd = `${ny}${nm}${String(d).padStart(2, '0')}`;
+    for (const host of ['https://vinacapital.com', 'https://wm.vinacapital.com']) for (const nmf of [`${dd}-${f}-FMS-Form-Working-Thang-${mm}-${y}-Ky-so-for-filing.pdf`, `${dd}-${f}-FMS-Form-Working-Thang-${mm}-${y}-Ky-so.pdf`, `${dd}-${f}-FMS-Form-Working-Thang-${mm}-${y}.pdf`]) cands.push(`${host}/wp-content/uploads/${ny}/${nm}/${nmf}`); }
+  let hit = null;
+  for (let i = 0; i < cands.length && !hit; i += 12) {
+    const r = await Promise.all(cands.slice(i, i + 12).map(async (u) => { try { const x = await fetch(u, { method: 'HEAD', headers: UA, signal: AbortSignal.timeout(20000) }); return x.ok && /pdf/.test(x.headers.get('content-type') || '') ? u : null; } catch { return null; } }));
+    hit = r.find(Boolean);
+  }
+  if (hit) await save(f, y, m, hit); else console.log('không thấy', f, y, mm);
+}
 console.log('tải mới', got, 'tổng', have.size);
